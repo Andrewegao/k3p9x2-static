@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 1797614313,
- "generatedAt": "2026-12-18T17:18:33Z",
+ "revision": 1797615944,
+ "generatedAt": "2026-12-18T17:45:44Z",
  "config": {
   "adsOn": false,
   "adFirst": 3,
@@ -39,6 +39,26 @@
     "Complete the shared undergraduate form",
     "Submit by Mar 15"
    ]
+  },
+  {
+   "id": "lansing-general",
+   "name": "Lansing Community College general application",
+   "deadline": "2027-01-31"
+  },
+  {
+   "id": "uccs-general",
+   "name": "University of Colorado Colorado Springs general application",
+   "deadline": "2027-02-01"
+  },
+  {
+   "id": "towson-general",
+   "name": "Towson University general application",
+   "deadline": "2027-02-09"
+  },
+  {
+   "id": "waub-general",
+   "name": "Waubonsee Community College general application",
+   "deadline": "2027-05-03"
   }
  ],
  "scholarships": [
@@ -828,6 +848,2326 @@
    "expiresAt": "2026-12-26T17:18:33Z",
    "dateAdded": "2026-12-17",
    "sensitive": false
+  },
+  {
+   "id": "towson9708",
+   "title": "Department of English General Scholarship",
+   "sponsor": "Towson University",
+   "award": "$500",
+   "awardKind": "fixed",
+   "awardMin": 500,
+   "awardMax": 500,
+   "deadline": "2026-12-23",
+   "portalUrl": "https://towson.academicworks.com/",
+   "sourceUrl": "https://towson.academicworks.com/opportunities/9708",
+   "eligibility": [
+    "Students studying English at Towson."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "expiresAt": "2026-12-24T09:59:59Z"
+  },
+  {
+   "id": "towson11630",
+   "title": "Michael A. Pizzi Wellness Scholarship",
+   "sponsor": "Towson University",
+   "award": "$1,500",
+   "awardKind": "fixed",
+   "awardMin": 1500,
+   "awardMax": 1500,
+   "deadline": "2026-12-31",
+   "portalUrl": "https://towson.academicworks.com/",
+   "sourceUrl": "https://towson.academicworks.com/opportunities/11630",
+   "eligibility": [
+    "Occupational therapy doctoral students whose capstone explores wellness and quality of life."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "levels": [
+    "gr"
+   ],
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "msstate97149",
+   "title": "Phi Theta Kappa Officer Scholarship",
+   "sponsor": "Mississippi State University",
+   "award": "$1,000",
+   "awardKind": "fixed",
+   "awardMin": 1000,
+   "awardMax": 1000,
+   "deadline": "2027-01-01",
+   "portalUrl": "https://msstate.academicworks.com/",
+   "sourceUrl": "https://msstate.academicworks.com/opportunities/97149",
+   "eligibility": [
+    "Incoming spring 2027 transfer students with PTK officer verification, 48 transferable hours and a 3.25 GPA."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "towson10478",
+   "title": "Stephanie Easter Internship Scholarship for Health Care Management Majors",
+   "sponsor": "Towson University",
+   "award": "$500",
+   "awardKind": "fixed",
+   "awardMin": 500,
+   "awardMax": 500,
+   "deadline": "2027-01-15",
+   "portalUrl": "https://towson.academicworks.com/",
+   "sourceUrl": "https://towson.academicworks.com/opportunities/10478",
+   "eligibility": [
+    "Full-time Health Care Management undergraduates preparing for an internship."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "levels": [
+    "ug"
+   ],
+   "essay": {
+    "kind": "required"
+   },
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "lansing8410",
+   "title": "A. Irene (Merva) Smith, Wife of Raymond, Memorial Scholarship in Nursing",
+   "sponsor": "Lansing Community College",
+   "award": "$2,500",
+   "awardKind": "fixed",
+   "awardMin": 2500,
+   "awardMax": 2500,
+   "deadline": "2027-01-31",
+   "portalUrl": "https://lansing.academicworks.com/",
+   "sourceUrl": "https://lansing.academicworks.com/opportunities/8410",
+   "eligibility": [
+    "Nursing students. Military and community service receive preference."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "group": "lansing-general",
+   "levels": [
+    "cc"
+   ],
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "lansing8128",
+   "title": "Abel and Sylvia Sykes Endowed Scholarship",
+   "sponsor": "Lansing Community College",
+   "award": "$2,500",
+   "awardKind": "fixed",
+   "awardMin": 2500,
+   "awardMax": 2500,
+   "deadline": "2027-01-31",
+   "portalUrl": "https://lansing.academicworks.com/",
+   "sourceUrl": "https://lansing.academicworks.com/opportunities/8128",
+   "eligibility": [
+    "Any program with six or more credits and at least a 2.0 GPA. Financial need considered."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "group": "lansing-general",
+   "levels": [
+    "cc"
+   ],
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "lansing8278",
+   "title": "Accounting Scholarship",
+   "sponsor": "Lansing Community College",
+   "award": "$2,000",
+   "awardKind": "fixed",
+   "awardMin": 2000,
+   "awardMax": 2000,
+   "deadline": "2027-01-31",
+   "portalUrl": "https://lansing.academicworks.com/",
+   "sourceUrl": "https://lansing.academicworks.com/opportunities/8278",
+   "eligibility": [
+    "Accounting students enrolled for at least six credits with a 3.0 GPA."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "group": "lansing-general",
+   "levels": [
+    "cc"
+   ],
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "lansing8344",
+   "title": "Advani Scholarship",
+   "sponsor": "Lansing Community College",
+   "award": "$1,000",
+   "awardKind": "fixed",
+   "awardMin": 1000,
+   "awardMax": 1000,
+   "deadline": "2027-01-31",
+   "portalUrl": "https://lansing.academicworks.com/",
+   "sourceUrl": "https://lansing.academicworks.com/opportunities/8344",
+   "eligibility": [
+    "Technical Careers students with a 2.5 GPA and at least six credits."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "group": "lansing-general",
+   "levels": [
+    "cc"
+   ],
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "lansing8157",
+   "title": "Albert White Residential Building Program Scholarship",
+   "sponsor": "Lansing Community College",
+   "award": "$1,500-$2,000",
+   "awardKind": "range",
+   "awardMin": 1500,
+   "awardMax": 2000,
+   "deadline": "2027-01-31",
+   "portalUrl": "https://lansing.academicworks.com/",
+   "sourceUrl": "https://lansing.academicworks.com/opportunities/8157",
+   "eligibility": [
+    "Construction pathway students with at least six credits and a 2.0 GPA."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "group": "lansing-general",
+   "levels": [
+    "cc"
+   ],
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1197",
+   "title": "Alice W. Rooke",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "$5,000",
+   "awardKind": "fixed",
+   "awardMin": 5000,
+   "awardMax": 5000,
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1197",
+   "eligibility": [
+    "Medical or osteopathic students with admission or enrollment. No pre-med, PA, NP or veterinary programs.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "levels": [
+    "gr"
+   ],
+   "renewal": {
+    "kind": "once",
+    "text": "No automatic renewal. Check the rules for reapplying."
+   },
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "lansing8431",
+   "title": "Alice and Roy Erickson Scholarship",
+   "sponsor": "Lansing Community College",
+   "award": "$2,500",
+   "awardKind": "fixed",
+   "awardMin": 2500,
+   "awardMax": 2500,
+   "deadline": "2027-01-31",
+   "portalUrl": "https://lansing.academicworks.com/",
+   "sourceUrl": "https://lansing.academicworks.com/opportunities/8431",
+   "eligibility": [
+    "District residents studying child development with a 3.0 GPA and at least six credits."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "group": "lansing-general",
+   "levels": [
+    "cc"
+   ],
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "lansing8436",
+   "title": "Allan Maar Endowed Scholarship",
+   "sponsor": "Lansing Community College",
+   "award": "$2,000",
+   "awardKind": "fixed",
+   "awardMin": 2000,
+   "awardMax": 2000,
+   "deadline": "2027-01-31",
+   "portalUrl": "https://lansing.academicworks.com/",
+   "sourceUrl": "https://lansing.academicworks.com/opportunities/8436",
+   "eligibility": [
+    "Developmental or GED preparation students enrolled for six or more credits with a 2.0 GPA."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "group": "lansing-general",
+   "levels": [
+    "cc"
+   ],
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "lansing8220",
+   "title": "Allegra Print and Imaging of Okemos Scholarship",
+   "sponsor": "Lansing Community College",
+   "award": "$1,500",
+   "awardKind": "fixed",
+   "awardMin": 1500,
+   "awardMax": 1500,
+   "deadline": "2027-01-31",
+   "portalUrl": "https://lansing.academicworks.com/",
+   "sourceUrl": "https://lansing.academicworks.com/opportunities/8220",
+   "eligibility": [
+    "District residents taking at least six credits with a 2.0 GPA or higher."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "levels": [
+    "cc"
+   ],
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "lansing8411",
+   "title": "Alton and Jan Granger Scholarship",
+   "sponsor": "Lansing Community College",
+   "award": "$4,500",
+   "awardKind": "fixed",
+   "awardMin": 4500,
+   "awardMax": 4500,
+   "deadline": "2027-01-31",
+   "portalUrl": "https://lansing.academicworks.com/",
+   "sourceUrl": "https://lansing.academicworks.com/opportunities/8411",
+   "eligibility": [
+    "Engineering-Physics students who graduated in Ingham, Eaton or Clinton County. Minimum 12 credits and 2.5 GPA."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "group": "lansing-general",
+   "levels": [
+    "cc"
+   ],
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1237",
+   "title": "American Indians",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "$4,000",
+   "awardKind": "fixed",
+   "awardMin": 4000,
+   "awardMax": 4000,
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1237",
+   "eligibility": [
+    "American Indian students with documented tribal affiliation, financial need and a 3.25 GPA. Includes vocational programs.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "levels": [
+    "ug",
+    "gr"
+   ],
+   "region": "US",
+   "where": "United States",
+   "renewal": {
+    "kind": "once",
+    "text": "One-time award."
+   },
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "lansing8133",
+   "title": "American Institute of Banking Scholarship for Business/Finance",
+   "sponsor": "Lansing Community College",
+   "award": "$1,500",
+   "awardKind": "fixed",
+   "awardMin": 1500,
+   "awardMax": 1500,
+   "deadline": "2027-01-31",
+   "portalUrl": "https://lansing.academicworks.com/",
+   "sourceUrl": "https://lansing.academicworks.com/opportunities/8133",
+   "eligibility": [
+    "In-district business or finance students taking at least 12 credits."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "group": "lansing-general",
+   "levels": [
+    "cc"
+   ],
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1206",
+   "title": "Arthur Lockwood Beneventi Law",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "preferred amount of $2,000",
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1206",
+   "eligibility": [
+    "Accredited law school students with at least a 3.25 GPA.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "levels": [
+    "gr"
+   ],
+   "renewal": {
+    "kind": "once",
+    "text": "No automatic renewal. Check the rules for reapplying."
+   },
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1232",
+   "title": "DAR Caroline E. Holt Nursing",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "$2,500",
+   "awardKind": "fixed",
+   "awardMin": 2500,
+   "awardMax": 2500,
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1232",
+   "eligibility": [
+    "Nursing students with financial need. Include acceptance or enrollment records.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "renewal": {
+    "kind": "once",
+    "text": "One-time award."
+   },
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1202",
+   "title": "DAR Centennial",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "$2,500",
+   "awardKind": "fixed",
+   "awardMin": 2500,
+   "awardMax": 2500,
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1202",
+   "eligibility": [
+    "Graduate students majoring in historic preservation.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "levels": [
+    "gr"
+   ],
+   "renewal": {
+    "kind": "once",
+    "text": "One-time award."
+   },
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1241",
+   "title": "DAR Marian Anderson Legacy Scholarship",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "$5,000",
+   "awardKind": "fixed",
+   "awardMin": 5000,
+   "awardMax": 5000,
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1241",
+   "eligibility": [
+    "Undergraduate or graduate music students with at least a 3.0 GPA and a personal statement about service.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "levels": [
+    "ug",
+    "gr"
+   ],
+   "renewal": {
+    "kind": "once",
+    "text": "No automatic renewal. Check the rules for reapplying."
+   },
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1236",
+   "title": "DAR Occupational/Physical Therapy",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "$5,000",
+   "awardKind": "fixed",
+   "awardMin": 5000,
+   "awardMax": 5000,
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1236",
+   "eligibility": [
+    "Students with financial need in eligible therapy programs, including physical or occupational therapy.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "renewal": {
+    "kind": "once",
+    "text": "One-time award."
+   },
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1307",
+   "title": "David and Laura Miceli Business Scholarship",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "$5,000",
+   "awardKind": "fixed",
+   "awardMin": 5000,
+   "awardMax": 5000,
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1307",
+   "eligibility": [
+    "Business-related majors or graduating seniors planning an eligible major. Minimum 3.25 unweighted GPA and 40 documented service hours in the prior 12 months.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "levels": [
+    "ug"
+   ],
+   "renewal": {
+    "kind": "once",
+    "text": "One-time award."
+   },
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1310",
+   "title": "David and Laura Miceli Tennessee Scholarship",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "$5,000",
+   "awardKind": "fixed",
+   "awardMin": 5000,
+   "awardMax": 5000,
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1310",
+   "eligibility": [
+    "Tennessee high school graduates entering college. Minimum 3.25 unweighted GPA and 40 documented volunteer hours in the prior 12 months.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "levels": [
+    "hs"
+   ],
+   "renewal": {
+    "kind": "once",
+    "text": "One-time award."
+   },
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1234",
+   "title": "Dr. Aura-Lee A. and James Hobbs Pittenger American History",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "$2,000",
+   "awardKind": "fixed",
+   "awardMin": 2000,
+   "awardMax": 2000,
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1234",
+   "eligibility": [
+    "Seniors planning at least 24 undergraduate credits in American history or American government.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "levels": [
+    "hs"
+   ],
+   "renewal": {
+    "kind": "conditional",
+    "text": "Up to four consecutive years, subject to grades and transcript review."
+   },
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1210",
+   "title": "Dr. Francis Anthony Beneventi Medical",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "$5,000",
+   "awardKind": "fixed",
+   "awardMin": 5000,
+   "awardMax": 5000,
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1210",
+   "eligibility": [
+    "Students admitted to or pursuing an MD or DO degree. Pre-med is excluded.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "levels": [
+    "gr"
+   ],
+   "renewal": {
+    "kind": "once",
+    "text": "No automatic renewal. Check the rules for reapplying."
+   },
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1240",
+   "title": "Edward G. and Helen A. Borgens Elementary Teacher Education",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "preferred amount of up to $1,500",
+   "awardKind": "upTo",
+   "awardMax": 1500,
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1240",
+   "eligibility": [
+    "Future elementary school teachers age 25 or older with at least a 3.5 GPA.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university.",
+    "At least a college sophomore."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "renewal": {
+    "kind": "once",
+    "text": "No automatic renewal. Check the rules for reapplying."
+   },
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1204",
+   "title": "Edward G. and Helen A. Borgens Secondary Teacher Education Scholarship",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "preferred amount of up to $1,500",
+   "awardKind": "upTo",
+   "awardMax": 1500,
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1204",
+   "eligibility": [
+    "Future secondary school teachers age 25 or older with at least a 3.5 GPA.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university.",
+    "At least a college sophomore."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "renewal": {
+    "kind": "once",
+    "text": "No automatic renewal. Check the rules for reapplying."
+   },
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1247",
+   "title": "Enid Hall Griswold Memorial Scholarship",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "$5,000",
+   "awardKind": "fixed",
+   "awardMin": 5000,
+   "awardMax": 5000,
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1247",
+   "eligibility": [
+    "College juniors or seniors majoring in government, political science, history or economics.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "renewal": {
+    "kind": "once",
+    "text": "One-time award."
+   },
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1209",
+   "title": "Frances Crawford Marvin American Indian",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "Varies",
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1209",
+   "eligibility": [
+    "Full-time American Indian undergraduates at two- or four-year schools. Tribal documentation required.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "levels": [
+    "ug"
+   ],
+   "renewal": {
+    "kind": "once",
+    "text": "One-time award."
+   },
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1213",
+   "title": "Irene and Daisy MacGregor Memorial",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "$5,000",
+   "awardKind": "fixed",
+   "awardMin": 5000,
+   "awardMax": 5000,
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1213",
+   "eligibility": [
+    "Future MDs or DOs and graduate students in psychiatric nursing.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "levels": [
+    "gr"
+   ],
+   "renewal": {
+    "kind": "conditional",
+    "text": "Up to four consecutive years, subject to grades and transcript review."
+   },
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1198",
+   "title": "Leslie Andree Hanna Medical",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "preferred amount of $5,000",
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1198",
+   "eligibility": [
+    "Women in medical or osteopathic school with a 3.25 or higher GPA.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "levels": [
+    "gr"
+   ],
+   "renewal": {
+    "kind": "once",
+    "text": "One-time award."
+   },
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1208",
+   "title": "Lillian and Arthur Dunn",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "$2,500",
+   "awardKind": "fixed",
+   "awardMin": 2500,
+   "awardMax": 2500,
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1208",
+   "eligibility": [
+    "Children and stepchildren of current dues-paying DAR members. Membership number required.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "renewal": {
+    "kind": "conditional",
+    "text": "Up to four consecutive years, subject to grades and transcript review."
+   },
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1242",
+   "title": "Madeline Pickett (Halbert) Cogswell Nursing",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "$2,500",
+   "awardKind": "fixed",
+   "awardMin": 2500,
+   "awardMax": 2500,
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1242",
+   "eligibility": [
+    "Admitted or enrolled nursing students who meet DAR membership, descent or eligibility requirements.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "renewal": {
+    "kind": "once",
+    "text": "One-time award."
+   },
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1203",
+   "title": "Mary Elizabeth Lockwood Beneventi MBA",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "preferred amount of up to $2,000",
+   "awardKind": "upTo",
+   "awardMax": 2000,
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1203",
+   "eligibility": [
+    "Full-time graduate business administration students with at least a 3.25 GPA.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "levels": [
+    "gr"
+   ],
+   "renewal": {
+    "kind": "once",
+    "text": "No automatic renewal. Check the rules for reapplying."
+   },
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1246",
+   "title": "Michael T. and Mary L. Cloyd Scholarship",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "preferred amount of $3,000",
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1246",
+   "eligibility": [
+    "Third-year undergraduates or graduate students with a 3.0 GPA. The preferred field rotates by year.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "levels": [
+    "ug",
+    "gr"
+   ],
+   "renewal": {
+    "kind": "once",
+    "text": "One-time award."
+   },
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1201",
+   "title": "Mildred Nutting Nursing Scholarship",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "$2,000",
+   "awardKind": "fixed",
+   "awardMin": 2000,
+   "awardMax": 2000,
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1201",
+   "eligibility": [
+    "Nursing students with demonstrated need and proof of admission or enrollment. Greater Lowell applicants receive preference.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "renewal": {
+    "kind": "once",
+    "text": "One-time award."
+   },
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1212",
+   "title": "Nellie Love Butcher Music",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "preferred amount of up to $5,000",
+   "awardKind": "upTo",
+   "awardMax": 5000,
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1212",
+   "eligibility": [
+    "Music students concentrating on voice or piano.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "renewal": {
+    "kind": "once",
+    "text": "No automatic renewal. Check the rules for reapplying."
+   },
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1231",
+   "title": "Richard and Elizabeth Dean",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "$5,000",
+   "awardKind": "fixed",
+   "awardMin": 5000,
+   "awardMax": 5000,
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1231",
+   "eligibility": [
+    "Graduating high school students entering American Studies with a 4.0 GPA or equivalent.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "levels": [
+    "hs"
+   ],
+   "renewal": {
+    "kind": "conditional",
+    "text": "Up to four consecutive years, subject to grades and transcript review."
+   },
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "cpcc11542",
+   "title": "Teacher Residency Scholarship",
+   "sponsor": "Central Piedmont Community College",
+   "award": "Up to $1,250",
+   "awardKind": "upTo",
+   "awardMax": 1250,
+   "deadline": "2027-01-31",
+   "portalUrl": "https://cpcc.academicworks.com/",
+   "sourceUrl": "https://cpcc.academicworks.com/opportunities/11542",
+   "eligibility": [
+    "Elementary Education Residency Licensure students. Check the spring application deadline rules."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "levels": [
+    "cc"
+   ],
+   "renewal": {
+    "kind": "conditional",
+    "text": "Renewable while requirements are met."
+   },
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1207",
+   "title": "The Leo W. and Alberta V. Thomas Utz Science Scholarship",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "$4,000",
+   "awardKind": "fixed",
+   "awardMin": 4000,
+   "awardMax": 4000,
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1207",
+   "eligibility": [
+    "Natural science students at the undergraduate or graduate level. Check the accepted fields.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "levels": [
+    "ug",
+    "gr"
+   ],
+   "renewal": {
+    "kind": "conditional",
+    "text": "Renewal depends on continued academic eligibility."
+   },
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1233",
+   "title": "The Lucinda Beneventi Findley History",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "$2,000",
+   "awardKind": "fixed",
+   "awardMin": 2000,
+   "awardMax": 2000,
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1233",
+   "eligibility": [
+    "Graduating seniors planning college history studies with a GPA of at least 3.25.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "levels": [
+    "hs"
+   ],
+   "renewal": {
+    "kind": "once",
+    "text": "One-time award."
+   },
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1199",
+   "title": "The Robert Hunter Swadley Horticulture",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "Varies",
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1199",
+   "eligibility": [
+    "California high school seniors entering a horticulture degree with at least a 3.0 GPA.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "levels": [
+    "hs"
+   ],
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "d1235",
+   "title": "William Robert Findley Graduate Chemistry",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "preferred amount of $2,000",
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "portalUrl": "https://dar.academicworks.com/",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1235",
+   "eligibility": [
+    "Full-time chemistry graduate students with a 3.25 GPA or above.",
+    "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "essay": {
+    "kind": "statement",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Proof of citizenship",
+    "Two to four recommendations from non-relatives"
+   ],
+   "group": "dar-general",
+   "levels": [
+    "gr"
+   ],
+   "renewal": {
+    "kind": "once",
+    "text": "No automatic renewal. Check the rules for reapplying."
+   },
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "uccs6465",
+   "title": "50th Anniversary Beth-El Award",
+   "sponsor": "University of Colorado Colorado Springs",
+   "award": "$1,500.00",
+   "awardKind": "fixed",
+   "awardMin": 1500,
+   "awardMax": 1500,
+   "deadline": "2027-02-01",
+   "portalUrl": "https://uccs.academicworks.com/opportunities/",
+   "sourceUrl": "https://uccs.academicworks.com/opportunities/6465",
+   "eligibility": [
+    "Beth-El nursing and health sciences students aiming for healthcare careers."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "group": "uccs-general",
+   "levels": [
+    "ug",
+    "gr"
+   ],
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "uccs6550",
+   "title": "50th Anniversary College of Education Endowment",
+   "sponsor": "University of Colorado Colorado Springs",
+   "award": "$750.00",
+   "awardKind": "fixed",
+   "awardMin": 750,
+   "awardMax": 750,
+   "deadline": "2027-02-01",
+   "portalUrl": "https://uccs.academicworks.com/opportunities/",
+   "sourceUrl": "https://uccs.academicworks.com/opportunities/6550",
+   "eligibility": [
+    "Continuing College of Education undergraduates with at least a 3.5 GPA."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "group": "uccs-general",
+   "levels": [
+    "ug"
+   ],
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "uccs6432",
+   "title": "50th Anniversary College of Engineering and Applied Science Scholarship",
+   "sponsor": "University of Colorado Colorado Springs",
+   "award": "$1,000.00",
+   "awardKind": "fixed",
+   "awardMin": 1000,
+   "awardMax": 1000,
+   "deadline": "2027-02-01",
+   "portalUrl": "https://uccs.academicworks.com/opportunities/",
+   "sourceUrl": "https://uccs.academicworks.com/opportunities/6432",
+   "eligibility": [
+    "Full-time engineering and applied science students at undergraduate or graduate level. Minimum 3.3 GPA."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "group": "uccs-general",
+   "levels": [
+    "ug",
+    "gr"
+   ],
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "uccs6542",
+   "title": "50th Anniversary College of Public Service Endowed Scholarship",
+   "sponsor": "University of Colorado Colorado Springs",
+   "award": "$1,000",
+   "awardKind": "fixed",
+   "awardMin": 1000,
+   "awardMax": 1000,
+   "deadline": "2027-02-01",
+   "portalUrl": "https://uccs.academicworks.com/opportunities/",
+   "sourceUrl": "https://uccs.academicworks.com/opportunities/6542",
+   "eligibility": [
+    "Undergraduates and graduate students at the College of Public Service."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "group": "uccs-general",
+   "levels": [
+    "ug",
+    "gr"
+   ],
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "uccs6274",
+   "title": "Badger Family Scholarship",
+   "sponsor": "University of Colorado Colorado Springs",
+   "award": "Typical awards range from $1,500 to $2,000 per year",
+   "deadline": "2027-02-01",
+   "portalUrl": "https://uccs.academicworks.com/opportunities/",
+   "sourceUrl": "https://uccs.academicworks.com/opportunities/6274",
+   "eligibility": [
+    "Full-time junior or senior intercollegiate athletes with at least a 3.0 cumulative GPA."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "uccs6243",
+   "title": "Chancellor's Leadership Class (CLC)",
+   "sponsor": "University of Colorado Colorado Springs",
+   "award": "$4,000.00",
+   "awardKind": "fixed",
+   "awardMin": 4000,
+   "awardMax": 4000,
+   "deadline": "2027-02-01",
+   "portalUrl": "https://uccs.academicworks.com/opportunities/",
+   "sourceUrl": "https://uccs.academicworks.com/opportunities/6243",
+   "eligibility": [
+    "Undergraduates interested in a structured leadership, mentoring and service program."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "levels": [
+    "ug"
+   ],
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "uccs6303",
+   "title": "Ciletti Scholarship",
+   "sponsor": "University of Colorado Colorado Springs",
+   "award": "$8,000.00",
+   "awardKind": "fixed",
+   "awardMin": 8000,
+   "awardMax": 8000,
+   "deadline": "2027-02-01",
+   "portalUrl": "https://uccs.academicworks.com/opportunities/",
+   "sourceUrl": "https://uccs.academicworks.com/opportunities/6303",
+   "eligibility": [
+    "Electrical engineering undergraduates with at least a 3.0 GPA."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "group": "uccs-general",
+   "levels": [
+    "ug"
+   ],
+   "renewal": {
+    "kind": "once",
+    "text": "No automatic renewal. Check the rules for reapplying."
+   },
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "uccs6471",
+   "title": "ECE Faculty Scholarship",
+   "sponsor": "University of Colorado Colorado Springs",
+   "award": "$2,000.00",
+   "awardKind": "fixed",
+   "awardMin": 2000,
+   "awardMax": 2000,
+   "deadline": "2027-02-01",
+   "portalUrl": "https://uccs.academicworks.com/opportunities/",
+   "sourceUrl": "https://uccs.academicworks.com/opportunities/6471",
+   "eligibility": [
+    "High school students admitted to electrical or computer engineering."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "group": "uccs-general",
+   "levels": [
+    "hs"
+   ],
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "uccs6240",
+   "title": "Elizabeth Knowles Sevier Scholarship Fund",
+   "sponsor": "University of Colorado Colorado Springs",
+   "award": "$3,571.43",
+   "deadline": "2027-02-01",
+   "portalUrl": "https://uccs.academicworks.com/opportunities/",
+   "sourceUrl": "https://uccs.academicworks.com/opportunities/6240",
+   "eligibility": [
+    "Nursing students selected on academic merit."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "group": "uccs-general",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "towson10746",
+   "title": "Nina E. Hughes Memorial Scholarship Endowment",
+   "sponsor": "Towson University",
+   "award": "< $1,000",
+   "deadline": "2027-02-09",
+   "portalUrl": "https://towson.academicworks.com/",
+   "sourceUrl": "https://towson.academicworks.com/opportunities/10746",
+   "eligibility": [
+    "Fine Arts and Communication theatre majors. Department application required."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "group": "towson-general",
+   "extras": [
+    "Complete the Theater Arts departmental application"
+   ],
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "towson10542",
+   "title": "Walter F. Kramme Scholarship Endowment",
+   "sponsor": "Towson University",
+   "award": "< $1,000",
+   "deadline": "2027-02-09",
+   "portalUrl": "https://towson.academicworks.com/",
+   "sourceUrl": "https://towson.academicworks.com/opportunities/10542",
+   "eligibility": [
+    "Continuing theatre arts students in their second through fourth year. Complete the department application."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "group": "towson-general",
+   "extras": [
+    "Complete the Theater Arts departmental application"
+   ],
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "towson10545",
+   "title": "Wyllyn '76 & Marion '74 Hoffman Directing Scholarship",
+   "sponsor": "Towson University",
+   "award": "$500",
+   "awardKind": "fixed",
+   "awardMin": 500,
+   "awardMax": 500,
+   "deadline": "2027-02-09",
+   "portalUrl": "https://towson.academicworks.com/",
+   "sourceUrl": "https://towson.academicworks.com/opportunities/10545",
+   "eligibility": [
+    "Theatre majors interested in directing. Department application required."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "group": "towson-general",
+   "extras": [
+    "Complete the Theater Arts departmental application"
+   ],
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "msstate95939",
+   "title": "Adtran-Mark C. Smith Endowed Scholarship",
+   "sponsor": "Mississippi State University",
+   "award": "$10,000.00",
+   "awardKind": "fixed",
+   "awardMin": 10000,
+   "awardMax": 10000,
+   "deadline": "2027-03-01",
+   "portalUrl": "https://msstate.academicworks.com/",
+   "sourceUrl": "https://msstate.academicworks.com/opportunities/95939",
+   "eligibility": [
+    "ADTRAN employee dependents in specified engineering or computing programs. Minimum 3.0 GPA and ACT 25."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "msstate93342",
+   "title": "Baxter Barnes Memorial Endowed Scholarship",
+   "sponsor": "Mississippi State University",
+   "award": "$1,000.00",
+   "awardKind": "fixed",
+   "awardMin": 1000,
+   "awardMax": 1000,
+   "deadline": "2027-03-01",
+   "portalUrl": "https://msstate.academicworks.com/",
+   "sourceUrl": "https://msstate.academicworks.com/opportunities/93342",
+   "eligibility": [
+    "Full-time students with community or campus leadership. Fraternity preferences apply."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "msstate96613",
+   "title": "Brad and Holly Kennedy Annual Scholarship",
+   "sponsor": "Mississippi State University",
+   "award": "$1,000.00",
+   "awardKind": "fixed",
+   "awardMin": 1000,
+   "awardMax": 1000,
+   "deadline": "2027-03-01",
+   "portalUrl": "https://msstate.academicworks.com/",
+   "sourceUrl": "https://msstate.academicworks.com/opportunities/96613",
+   "eligibility": [
+    "Full-time students with an eligible documented disability and a 3.0 GPA."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "towson10438",
+   "title": "Hirschmann-McWilliams Award in Asian Studies",
+   "sponsor": "Towson University",
+   "award": "$500.00",
+   "awardKind": "fixed",
+   "awardMin": 500,
+   "awardMax": 500,
+   "deadline": "2027-03-01",
+   "portalUrl": "https://towson.academicworks.com/",
+   "sourceUrl": "https://towson.academicworks.com/opportunities/10438",
+   "eligibility": [
+    "Graduating seniors with an outstanding record in Asian Studies."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "towson10651",
+   "title": "Jamie Parker Memorial Endowed Scholarship",
+   "sponsor": "Towson University",
+   "award": "$800 - $1600",
+   "awardKind": "range",
+   "awardMin": 800,
+   "awardMax": 1600,
+   "deadline": "2027-03-01",
+   "portalUrl": "https://towson.academicworks.com/",
+   "sourceUrl": "https://towson.academicworks.com/opportunities/10651",
+   "eligibility": [
+    "Full-time communication studies or film, audio and media arts majors in years two to four. Minimum 2.25 GPA."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "renewal": {
+    "kind": "conditional",
+    "text": "Renewable for up to two years."
+   },
+   "essay": {
+    "kind": "required",
+    "maxWords": 500
+   },
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "towson10855",
+   "title": "J. Reg Murphy Scholarship Endowment in Mass Communication",
+   "sponsor": "Towson University",
+   "award": "< $1,000",
+   "deadline": "2027-03-09",
+   "portalUrl": "https://towson.academicworks.com/",
+   "sourceUrl": "https://towson.academicworks.com/opportunities/10855",
+   "eligibility": [
+    "Mass communication majors from sophomore through graduate level with a minimum 3.0 GPA."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "towson10682",
+   "title": "Kathryn Dudek Memorial Scholarship Endowment",
+   "sponsor": "Towson University",
+   "award": "< $1,000",
+   "deadline": "2027-03-09",
+   "portalUrl": "https://towson.academicworks.com/",
+   "sourceUrl": "https://towson.academicworks.com/opportunities/10682",
+   "eligibility": [
+    "Mass communication majors pursuing a career in photojournalism."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "macomb10302",
+   "title": "Allied Healthcare Scholarship Program",
+   "sponsor": "Macomb Community College",
+   "award": "$2000",
+   "awardKind": "fixed",
+   "awardMin": 2000,
+   "awardMax": 2000,
+   "deadline": "2027-03-31",
+   "portalUrl": "https://macomb.academicworks.com/",
+   "sourceUrl": "https://macomb.academicworks.com/opportunities/10302",
+   "eligibility": [
+    "Allied health students planning patient care careers. Review the eligible programs and enrollment requirements.",
+    "Winter 2027 cycle. Check remaining funds before applying."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "levels": [
+    "cc"
+   ],
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "macomb10021",
+   "title": "Curtis A. Cryderman Memorial Scholarship",
+   "sponsor": "Macomb Community College",
+   "award": "$1000",
+   "awardKind": "fixed",
+   "awardMin": 1000,
+   "awardMax": 1000,
+   "deadline": "2027-03-31",
+   "portalUrl": "https://macomb.academicworks.com/",
+   "sourceUrl": "https://macomb.academicworks.com/opportunities/10021",
+   "eligibility": [
+    "Automotive Technology students with a 2.5 GPA. Include photographs of completed work.",
+    "Winter 2027 cycle. Check remaining funds before applying."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "levels": [
+    "cc"
+   ],
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "macomb10007",
+   "title": "Edward L. Ebert Adult Education Endowed Scholarship",
+   "sponsor": "Macomb Community College",
+   "award": "$1000",
+   "awardKind": "fixed",
+   "awardMin": 1000,
+   "awardMax": 1000,
+   "deadline": "2027-03-31",
+   "portalUrl": "https://macomb.academicworks.com/",
+   "sourceUrl": "https://macomb.academicworks.com/opportunities/10007",
+   "eligibility": [
+    "Graduates of adult or alternative education programs. Check county rules and secure a recommendation.",
+    "Winter 2027 cycle. Check remaining funds before applying."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "levels": [
+    "cc"
+   ],
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "macomb9903",
+   "title": "First State Bank Scholarship for Foster Students",
+   "sponsor": "Macomb Community College",
+   "award": "$2000",
+   "awardKind": "fixed",
+   "awardMin": 2000,
+   "awardMax": 2000,
+   "deadline": "2027-03-31",
+   "portalUrl": "https://macomb.academicworks.com/",
+   "sourceUrl": "https://macomb.academicworks.com/opportunities/9903",
+   "eligibility": [
+    "Currently enrolled students with documentation of prior foster care.",
+    "Winter 2027 cycle. Check remaining funds before applying."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "levels": [
+    "cc"
+   ],
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "macomb10087",
+   "title": "Humane Society of Macomb Veterinary Technician Scholarship",
+   "sponsor": "Macomb Community College",
+   "award": "$2500",
+   "awardKind": "fixed",
+   "awardMin": 2500,
+   "awardMax": 2500,
+   "deadline": "2027-03-31",
+   "portalUrl": "https://macomb.academicworks.com/",
+   "sourceUrl": "https://macomb.academicworks.com/opportunities/10087",
+   "eligibility": [
+    "Veterinary technician students with a completed program semester, 2.5 GPA and a 250-word essay.",
+    "Winter 2027 cycle. Check remaining funds before applying."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "levels": [
+    "cc"
+   ],
+   "essay": {
+    "kind": "required",
+    "minWords": 250,
+    "maxWords": 250
+   },
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "macomb10060",
+   "title": "Jack-Jack Taylor Pay It Forward Veterinary Technician Scholarship",
+   "sponsor": "Macomb Community College",
+   "award": "up to $500",
+   "awardKind": "upTo",
+   "awardMax": 500,
+   "deadline": "2027-03-31",
+   "portalUrl": "https://macomb.academicworks.com/",
+   "sourceUrl": "https://macomb.academicworks.com/opportunities/10060",
+   "eligibility": [
+    "Returning adult veterinary technician students with a completed program semester, 3.0 GPA and a 250-word essay.",
+    "Winter 2027 cycle. Check remaining funds before applying."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "levels": [
+    "cc"
+   ],
+   "essay": {
+    "kind": "required",
+    "minWords": 250,
+    "maxWords": 250
+   },
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "macomb10165",
+   "title": "Kolping Society of Detroit Endowed Scholarship",
+   "sponsor": "Macomb Community College",
+   "award": "$462.00",
+   "awardKind": "fixed",
+   "awardMin": 462,
+   "awardMax": 462,
+   "deadline": "2027-03-31",
+   "portalUrl": "https://macomb.academicworks.com/",
+   "sourceUrl": "https://macomb.academicworks.com/opportunities/10165",
+   "eligibility": [
+    "Students with financial need pursuing qualifying skilled trades. Check Kolping Society preferences.",
+    "Winter 2027 cycle. Check remaining funds before applying."
+   ],
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "levels": [
+    "cc"
+   ],
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "waub3755",
+   "title": "Accurate Color & Compounding, Inc. Endowed Scholarship",
+   "sponsor": "Waubonsee Community College",
+   "award": "$1,100.00",
+   "awardKind": "fixed",
+   "awardMin": 1100,
+   "awardMax": 1100,
+   "deadline": "2027-05-03",
+   "portalUrl": "https://waubonsee.academicworks.com/",
+   "sourceUrl": "https://waubonsee.academicworks.com/opportunities/3755",
+   "eligibility": [
+    "Returning students in manufacturing-related fields with at least a 2.5 GPA."
+   ],
+   "checkedAt": "2026-12-18T17:18:14Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "group": "waub-general",
+   "levels": [
+    "cc"
+   ],
+   "expiresAt": "2026-12-26T17:18:14Z"
+  },
+  {
+   "id": "waub3577",
+   "title": "Akerlow Memorial Scholarship",
+   "sponsor": "Waubonsee Community College",
+   "award": "$500.00",
+   "awardKind": "fixed",
+   "awardMin": 500,
+   "awardMax": 500,
+   "deadline": "2027-05-03",
+   "portalUrl": "https://waubonsee.academicworks.com/",
+   "sourceUrl": "https://waubonsee.academicworks.com/opportunities/3577",
+   "eligibility": [
+    "Full-time English, business or technology majors with a minimum 3.0 GPA."
+   ],
+   "checkedAt": "2026-12-18T17:18:17Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "group": "waub-general",
+   "levels": [
+    "cc"
+   ],
+   "expiresAt": "2026-12-26T17:18:17Z"
+  },
+  {
+   "id": "waub3734",
+   "title": "Altrusa Scholarship",
+   "sponsor": "Waubonsee Community College",
+   "award": "$1,000.00",
+   "awardKind": "fixed",
+   "awardMin": 1000,
+   "awardMax": 1000,
+   "deadline": "2027-05-03",
+   "portalUrl": "https://waubonsee.academicworks.com/",
+   "sourceUrl": "https://waubonsee.academicworks.com/opportunities/3734",
+   "eligibility": [
+    "Women over 25 returning to school to improve employment skills."
+   ],
+   "checkedAt": "2026-12-18T17:18:20Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "group": "waub-general",
+   "levels": [
+    "cc"
+   ],
+   "expiresAt": "2026-12-26T17:18:20Z"
+  },
+  {
+   "id": "waub3766",
+   "title": "Alumni Legacy Scholarship",
+   "sponsor": "Waubonsee Community College",
+   "award": "$500.00",
+   "awardKind": "fixed",
+   "awardMin": 500,
+   "awardMax": 500,
+   "deadline": "2027-05-03",
+   "portalUrl": "https://waubonsee.academicworks.com/",
+   "sourceUrl": "https://waubonsee.academicworks.com/opportunities/3766",
+   "eligibility": [
+    "Students with a parent or sibling who completed a Waubonsee certificate or associate degree."
+   ],
+   "checkedAt": "2026-12-18T17:18:24Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "group": "waub-general",
+   "levels": [
+    "cc"
+   ],
+   "expiresAt": "2026-12-26T17:18:24Z"
+  },
+  {
+   "id": "waub3606",
+   "title": "Andrea Lynn Baker Memorial Humanities Scholarship",
+   "sponsor": "Waubonsee Community College",
+   "award": "$1,000.00",
+   "awardKind": "fixed",
+   "awardMin": 1000,
+   "awardMax": 1000,
+   "deadline": "2027-05-03",
+   "portalUrl": "https://waubonsee.academicworks.com/",
+   "sourceUrl": "https://waubonsee.academicworks.com/opportunities/3606",
+   "eligibility": [
+    "Returning communications or humanities students with at least a 2.5 GPA."
+   ],
+   "checkedAt": "2026-12-18T17:18:27Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "group": "waub-general",
+   "levels": [
+    "cc"
+   ],
+   "expiresAt": "2026-12-26T17:18:27Z"
+  },
+  {
+   "id": "waub3549",
+   "title": "Anna M. Oleson Memorial Endowed Scholarship",
+   "sponsor": "Waubonsee Community College",
+   "award": "$1,250.00",
+   "awardKind": "fixed",
+   "awardMin": 1250,
+   "awardMax": 1250,
+   "deadline": "2027-05-03",
+   "portalUrl": "https://waubonsee.academicworks.com/",
+   "sourceUrl": "https://waubonsee.academicworks.com/opportunities/3549",
+   "eligibility": [
+    "District residents with at least a 2.5 GPA."
+   ],
+   "checkedAt": "2026-12-18T17:18:30Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "group": "waub-general",
+   "levels": [
+    "cc"
+   ],
+   "expiresAt": "2026-12-26T17:18:30Z"
+  },
+  {
+   "id": "waub3644",
+   "title": "Arlene S. Hawks Fine Arts Scholarship",
+   "sponsor": "Waubonsee Community College",
+   "award": "$1,250.00",
+   "awardKind": "fixed",
+   "awardMin": 1250,
+   "awardMax": 1250,
+   "deadline": "2027-05-03",
+   "portalUrl": "https://waubonsee.academicworks.com/",
+   "sourceUrl": "https://waubonsee.academicworks.com/opportunities/3644",
+   "eligibility": [
+    "Fine arts majors from East Aurora, West Aurora, Marmion Academy or Rosary high schools."
+   ],
+   "checkedAt": "2026-12-18T17:18:34Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "group": "waub-general",
+   "levels": [
+    "cc"
+   ],
+   "expiresAt": "2026-12-26T17:18:34Z"
+  },
+  {
+   "id": "waub3758",
+   "title": "Ashley R. Souba Memorial Scholarship",
+   "sponsor": "Waubonsee Community College",
+   "award": "$300.00",
+   "awardKind": "fixed",
+   "awardMin": 300,
+   "awardMax": 300,
+   "deadline": "2027-05-03",
+   "portalUrl": "https://waubonsee.academicworks.com/",
+   "sourceUrl": "https://waubonsee.academicworks.com/opportunities/3758",
+   "eligibility": [
+    "Returning students registered with the college’s disability resource center."
+   ],
+   "checkedAt": "2026-12-18T17:18:37Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "portalLogin": true,
+   "group": "waub-general",
+   "levels": [
+    "cc"
+   ],
+   "expiresAt": "2026-12-26T17:18:37Z"
+  },
+  {
+   "id": "waub3735",
+   "title": "Aurora Elks Lodge 705 Endowed Scholarship",
+   "sponsor": "Waubonsee Community College",
+   "award": "$1,750.00",
+   "awardKind": "fixed",
+   "awardMin": 1750,
+   "awardMax": 1750,
+   "deadline": "2027-05-03",
+   "portalUrl": "https://waubonsee.academicworks.com/",
+   "sourceUrl": "https://waubonsee.academicworks.com/opportunities/3735",
+   "eligibility": [
+    "District residents with at least a 2.0 GPA. Check the preference for GED graduates."
+   ],
+   "checkedAt": "2026-12-18T17:18:41Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "levels": [
+    "cc"
+   ],
+   "expiresAt": "2026-12-26T17:18:41Z"
+  },
+  {
+   "id": "esa",
+   "title": "Legacy Awards",
+   "sponsor": "Elks National Foundation",
+   "sourceUrl": "https://www.elks.org/scholars/scholarships/legacy.cfm",
+   "checkedAt": "2026-12-18T17:45:44Z",
+   "deadline": "2027-02-01",
+   "dateAdded": "2026-12-18",
+   "eligibility": [
+    "High school seniors who are children, grandchildren, stepchildren, step-grandchildren or legal wards of a living Elk. Great-grandchildren are excluded.",
+    "The Elk must have joined by April 1, 2024 or meet the charter member rule, with continuous dues through March 31, 2027.",
+    "Check eligible schools and the lodge service requirement."
+   ],
+   "deadlineTime": "11:59 a.m. Pacific Time",
+   "deadlineTimeZone": "America/Los_Angeles",
+   "award": "$6,000",
+   "awardKind": "total",
+   "awardMin": 6000,
+   "awardMax": 6000,
+   "term": "$1,500 each year for four years",
+   "levels": [
+    "hs"
+   ],
+   "sensitive": false,
+   "deadlineAt": "2027-02-01T19:59:00Z",
+   "expiresAt": "2026-12-26T17:45:44Z"
+  },
+  {
+   "id": "nfb",
+   "title": "NFB Scholarship Program",
+   "sponsor": "National Federation of the Blind",
+   "sourceUrl": "https://nfb.org/programs-services/scholarships-and-awards/scholarship-program",
+   "checkedAt": "2026-12-18T17:18:42Z",
+   "deadline": "2027-03-31",
+   "dateAdded": "2026-12-18",
+   "eligibility": [
+    "Legally blind in both eyes. Live in a U.S. state, DC or Puerto Rico.",
+    "Be 18 by July 2, 2027 and attend the entire July 2–7 convention in Austin.",
+    "Enroll in an accredited degree program in fall 2027. Full-time enrollment is standard with limited part-time exceptions."
+   ],
+   "award": "$10,000",
+   "awardKind": "fixed",
+   "awardMin": 10000,
+   "awardMax": 10000,
+   "deadlineTime": "before midnight",
+   "portalUrl": "https://scholarships.nfb.org/",
+   "essay": {
+    "kind": "required",
+    "maxWords": 700
+   },
+   "materials": [
+    "Letter of recommendation",
+    "Documentation of legal blindness",
+    "Affiliate interview"
+   ],
+   "sensitive": true,
+   "region": "US",
+   "where": "50 states, DC and Puerto Rico",
+   "portalLogin": true,
+   "expiresAt": "2026-12-26T17:18:42Z"
+  },
+  {
+   "id": "ffa",
+   "title": "National FFA Scholarship",
+   "sponsor": "National FFA Organization",
+   "sourceUrl": "https://www.ffa.org/participate/grants-and-scholarships/scholarships/",
+   "checkedAt": "2026-12-18T17:18:24Z",
+   "deadline": "2027-01-14",
+   "dateAdded": "2026-12-18",
+   "eligibility": [
+    "High school seniors who are FFA members or college students who are FFA Alumni.",
+    "One application covers multiple opportunities, including trade school, vocational certificates and two- and four-year programs."
+   ],
+   "levels": [
+    "hs",
+    "cc",
+    "ug"
+   ],
+   "portalUrl": "https://apply.mykaleidoscope.com/program/NationalFFA2627",
+   "sensitive": false,
+   "expiresAt": "2026-12-26T17:18:24Z"
   }
  ]
 }
