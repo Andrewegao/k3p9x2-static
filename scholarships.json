@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 1797618529,
- "generatedAt": "2026-12-18T18:28:49Z",
+ "revision": 1797618807,
+ "generatedAt": "2026-12-18T18:33:27Z",
  "config": {
   "adsOn": false,
   "adFirst": 3,
@@ -5982,7 +5982,7 @@
    "eligibility": [
     "English or communications majors."
    ],
-   "checkedAt": "2026-12-18T17:47:41Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -5993,7 +5993,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T17:47:41Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "uccs6341",
@@ -6097,7 +6097,7 @@
    "eligibility": [
     "Visual Art students in Visual and Performing Arts selected on artistic merit. Women over 30 and applicants with financial need are encouraged."
    ],
-   "checkedAt": "2026-12-18T17:47:39Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "renewal": {
@@ -6112,7 +6112,7 @@
    "awardMin": 1000,
    "awardMax": 1000,
    "award": "$1,000.00",
-   "expiresAt": "2026-12-26T17:47:39Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "waub3741",
@@ -6125,7 +6125,7 @@
    "eligibility": [
     "Education majors, especially those interested in working in higher education."
    ],
-   "checkedAt": "2026-12-18T17:47:45Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6136,7 +6136,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T17:47:45Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "waub3873",
@@ -6149,7 +6149,7 @@
    "eligibility": [
     "Returning students with a cumulative GPA of 2.5 or higher."
    ],
-   "checkedAt": "2026-12-18T17:47:49Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6165,7 +6165,7 @@
    "awardMin": 1000,
    "awardMax": 1000,
    "award": "$1,000.00",
-   "expiresAt": "2026-12-26T17:47:49Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "waub3868",
@@ -6178,7 +6178,7 @@
    "eligibility": [
     "Kendall County residents with a GPA of 2.5 or higher."
    ],
-   "checkedAt": "2026-12-18T17:47:52Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6189,7 +6189,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T17:47:52Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "waub3859",
@@ -6202,7 +6202,7 @@
    "eligibility": [
     "Students living in the Waubonsee district who show academic potential."
    ],
-   "checkedAt": "2026-12-18T17:47:56Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6213,7 +6213,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T17:47:56Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "waub3522",
@@ -6226,7 +6226,7 @@
    "eligibility": [
     "Fire science, EMT or paramedic, and law enforcement majors."
    ],
-   "checkedAt": "2026-12-18T17:47:59Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6237,7 +6237,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T17:47:59Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "waub3622",
@@ -6250,7 +6250,7 @@
    "eligibility": [
     "Returning criminal justice students living in the Waubonsee district with at least a 3.0 GPA."
    ],
-   "checkedAt": "2026-12-18T17:48:04Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6261,7 +6261,7 @@
    "awardMax": 700,
    "award": "$700.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T17:48:04Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "waub3530",
@@ -6274,7 +6274,7 @@
    "eligibility": [
     "Single mothers returning to Waubonsee with a GPA of 3.0 or higher."
    ],
-   "checkedAt": "2026-12-18T17:48:08Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6285,7 +6285,7 @@
    "awardMax": 600,
    "award": "$600.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T17:48:08Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "waub3775",
@@ -6298,7 +6298,7 @@
    "eligibility": [
     "District residents with community service and a GPA of 2.5 or higher planning a career helping people with hearing or vision disabilities."
    ],
-   "checkedAt": "2026-12-18T17:48:12Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6309,7 +6309,7 @@
    "awardMax": 500,
    "award": "$500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T17:48:12Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "waub3814",
@@ -6322,7 +6322,7 @@
    "eligibility": [
     "Women living in the district with U.S. citizenship and a 3.0 GPA or higher. West Aurora High graduates get preference."
    ],
-   "checkedAt": "2026-12-18T17:48:16Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6333,7 +6333,7 @@
    "awardMax": 500,
    "award": "$500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T17:48:16Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "waub3532",
@@ -6346,7 +6346,7 @@
    "eligibility": [
     "Returning students planning full-time study and a four-year transfer with at least a 2.5 GPA and participation in student government, clubs or outside groups. Need and student leadership participation are preferred."
    ],
-   "checkedAt": "2026-12-18T17:48:19Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6357,7 +6357,7 @@
    "awardMax": 500,
    "award": "$500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T17:48:19Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "waub3589",
@@ -6370,7 +6370,7 @@
    "eligibility": [
     "Students who identify as Hispanic or Latinx and have financial need."
    ],
-   "checkedAt": "2026-12-18T17:48:22Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6381,7 +6381,7 @@
    "awardMax": 500,
    "award": "$500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T17:48:22Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "waub3557",
@@ -6394,7 +6394,7 @@
    "eligibility": [
     "Women of Latin American or African American descent living in Kendall County and pursuing education or STEM. Preference for a GPA of at least 2.0 and for 10 or more community service hours."
    ],
-   "checkedAt": "2026-12-18T17:48:26Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6405,7 +6405,7 @@
    "awardMax": 500,
    "award": "$500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T17:48:26Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "waub3610",
@@ -6418,7 +6418,7 @@
    "eligibility": [
     "Engineering or nursing majors planning a transfer to a four-year institution."
    ],
-   "checkedAt": "2026-12-18T17:48:29Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6429,7 +6429,7 @@
    "awardMax": 500,
    "award": "$500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T17:48:29Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "waub3625",
@@ -6442,7 +6442,7 @@
    "eligibility": [
     "High school graduates with a GPA of at least 3.0 in Waubonsee Automotive Technology who completed a high school or vocational automotive program."
    ],
-   "checkedAt": "2026-12-18T17:48:33Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6453,7 +6453,7 @@
    "awardMax": 500,
    "award": "$500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T17:48:33Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "waub3551",
@@ -6466,7 +6466,7 @@
    "eligibility": [
     "Local district high school seniors graduating or returning Waubonsee students with need and a GPA of at least 2.0. Preference for Black or African American students. Campus service is considered."
    ],
-   "checkedAt": "2026-12-18T17:48:38Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6477,7 +6477,7 @@
    "awardMax": 250,
    "award": "$250.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T17:48:38Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8320",
@@ -6490,7 +6490,7 @@
    "eligibility": [
     "District residents with a cumulative GPA of at least 2.5. Financial need is considered."
    ],
-   "checkedAt": "2026-12-18T17:48:43Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6501,7 +6501,7 @@
    "awardMax": 3500,
    "award": "$3,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:48:43Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8186",
@@ -6514,7 +6514,7 @@
    "eligibility": [
     "Students in kinesiology, dental, MRI, pre-nursing, health, nursing or EMS with a 2.5 cumulative GPA and six or more credits per semester. Work or volunteer experience preferred."
    ],
-   "checkedAt": "2026-12-18T17:48:47Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6525,7 +6525,7 @@
    "awardMax": 2500,
    "award": "$2,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:48:47Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8419",
@@ -6538,7 +6538,7 @@
    "eligibility": [
     "Dental hygiene students with a cumulative GPA of at least 2.5. Need is considered."
    ],
-   "checkedAt": "2026-12-18T17:48:50Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6549,7 +6549,7 @@
    "awardMax": 2500,
    "award": "$2,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:48:50Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8282",
@@ -6562,7 +6562,7 @@
    "eligibility": [
     "District residents in education or social science with a 3.0 cumulative GPA and six or more credits. Need is considered."
    ],
-   "checkedAt": "2026-12-18T17:48:53Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6573,7 +6573,7 @@
    "awardMax": 2000,
    "award": "$2,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:48:53Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8245",
@@ -6586,7 +6586,7 @@
    "eligibility": [
     "Health Careers students in the district taking 12 or more credits with a cumulative GPA of at least 3.0. Need is considered and applicants 25 or older receive preference."
    ],
-   "checkedAt": "2026-12-18T17:48:56Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6597,7 +6597,7 @@
    "awardMax": 2000,
    "award": "$2,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:48:56Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8277",
@@ -6610,7 +6610,7 @@
    "eligibility": [
     "Mathematics/physics, engineering or computer science students with at least six credits and a 3.0 cumulative GPA or higher. Need is considered."
    ],
-   "checkedAt": "2026-12-18T17:49:03Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6621,7 +6621,7 @@
    "awardMax": 2000,
    "award": "$2,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:49:03Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8223",
@@ -6634,7 +6634,7 @@
    "eligibility": [
     "Returning students continuing in their field or retraining with six or more credits, a cumulative GPA of at least 2.0 and a commitment to social justice and community service. Need is considered."
    ],
-   "checkedAt": "2026-12-18T17:49:07Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6644,7 +6644,7 @@
    "awardMin": 2000,
    "awardMax": 2000,
    "award": "$2,000",
-   "expiresAt": "2026-12-26T17:49:07Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8225",
@@ -6657,7 +6657,7 @@
    "eligibility": [
     "Veterans and dependent children of honorably discharged or deceased U.S. veterans in the district or service area studying criminal justice, EMS or fire or police academy programs with at least a 2.5 cumulative GPA. Need considered. Vietnam-era veterans and their legal dependents get preference."
    ],
-   "checkedAt": "2026-12-18T17:49:10Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6667,7 +6667,7 @@
    "awardMin": 1500,
    "awardMax": 1500,
    "award": "$1,500",
-   "expiresAt": "2026-12-26T17:49:10Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8365",
@@ -6680,7 +6680,7 @@
    "eligibility": [
     "District residents in a four-year transfer program with six or more credits and at least a 2.5 cumulative GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-18T17:49:14Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6691,7 +6691,7 @@
    "awardMin": 1500,
    "awardMax": 1500,
    "award": "$1,500",
-   "expiresAt": "2026-12-26T17:49:14Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8441",
@@ -6704,7 +6704,7 @@
    "eligibility": [
     "Business students pursuing their first degree with six or more credits and at least a 2.5 cumulative GPA who live in Clinton, Eaton or Ingham County."
    ],
-   "checkedAt": "2026-12-18T17:49:17Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6715,7 +6715,7 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:49:17Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8363",
@@ -6728,7 +6728,7 @@
    "eligibility": [
     "Automotive, aviation or heavy equipment maintenance students taking nine or more credits with a cumulative GPA of 2.0 or higher and pursuing a first degree or a new career. Need is considered."
    ],
-   "checkedAt": "2026-12-18T17:49:20Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6738,7 +6738,7 @@
    "awardMin": 1500,
    "awardMax": 1500,
    "award": "$1,500",
-   "expiresAt": "2026-12-26T17:49:20Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8402",
@@ -6751,7 +6751,7 @@
    "eligibility": [
     "Full- or part-time Arts and Sciences students with a cumulative GPA of at least 3.0 and strong volunteer service. K–12 teaching plans and district residency receive preference. Need is considered."
    ],
-   "checkedAt": "2026-12-18T17:49:24Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6761,7 +6761,7 @@
    "awardMin": 1250,
    "awardMax": 1250,
    "award": "$1,250",
-   "expiresAt": "2026-12-26T17:49:24Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8407",
@@ -6774,7 +6774,7 @@
    "eligibility": [
     "District residents taking at least six credits per semester with a GPA of 2.0 or higher. Need is considered."
    ],
-   "checkedAt": "2026-12-18T17:49:27Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6785,7 +6785,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:49:27Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8222",
@@ -6798,7 +6798,7 @@
    "eligibility": [
     "Health and Human Careers students with six or more credits and a GPA of at least 3.0 whose parents, grandparents and siblings have no bachelor’s or higher degree. Women and minority applicants receive preference. Need is considered."
    ],
-   "checkedAt": "2026-12-18T17:49:30Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6808,7 +6808,7 @@
    "awardMin": 1000,
    "awardMax": 1000,
    "award": "$1,000",
-   "expiresAt": "2026-12-26T17:49:30Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8155",
@@ -6821,7 +6821,7 @@
    "eligibility": [
     "Full-time Airframe Technology students with at least a 2.5 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-18T17:49:33Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6832,7 +6832,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:49:33Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8386",
@@ -6845,7 +6845,7 @@
    "eligibility": [
     "Full-time nursing students. Shiawassee County residents receive preference. Need is considered."
    ],
-   "checkedAt": "2026-12-18T17:49:37Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6856,7 +6856,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:49:37Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8427",
@@ -6869,7 +6869,7 @@
    "eligibility": [
     "Full-time nursing pre-admission students taking 12 billable hours with at least a 3.0 GPA. Preference for students starting the fall after high school. Need is considered."
    ],
-   "checkedAt": "2026-12-18T17:49:40Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6880,7 +6880,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:49:40Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8440",
@@ -6893,7 +6893,7 @@
    "eligibility": [
     "First-generation students with six or more credits and a GPA of at least 2.5. Need is considered."
    ],
-   "checkedAt": "2026-12-18T17:49:43Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6904,7 +6904,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:49:43Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8193",
@@ -6917,7 +6917,7 @@
    "eligibility": [
     "District residents who graduated from Grand Ledge, Eastern, Everett, Sexton or Waverly High School with six or more college credits per semester and at least a 2.5 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-18T17:49:47Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6928,7 +6928,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:49:47Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8166",
@@ -6941,7 +6941,7 @@
    "eligibility": [
     "Performing arts majors with a cumulative GPA of 2.5 or higher."
    ],
-   "checkedAt": "2026-12-18T17:49:50Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6952,7 +6952,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:49:50Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8370",
@@ -6965,7 +6965,7 @@
    "eligibility": [
     "Students on a business pathway with a cumulative GPA of at least 2.4 who have volunteered to help their community. Need is considered."
    ],
-   "checkedAt": "2026-12-18T17:49:53Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6976,7 +6976,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:49:53Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8129",
@@ -6989,7 +6989,7 @@
    "eligibility": [
     "District residents in Automotive Technologies taking at least six credits with a 2.0 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-18T17:49:56Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7000,7 +7000,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:49:56Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8182",
@@ -7013,7 +7013,7 @@
    "eligibility": [
     "Automotive Systems or Technology associate degree students with a year completed, at least six credits and a GPA of 2.5 or higher. Financial aid is considered."
    ],
-   "checkedAt": "2026-12-18T17:49:59Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -7024,7 +7024,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:49:59Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8314",
@@ -7037,7 +7037,7 @@
    "eligibility": [
     "First-generation students with at least six credits each semester and a 2.5 GPA or higher. Preference for ESOL, Health Careers, STEM or business. Need is considered."
    ],
-   "checkedAt": "2026-12-18T17:50:04Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7048,7 +7048,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:50:04Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8378",
@@ -7061,7 +7061,7 @@
    "eligibility": [
     "In-district second-year nursing students taking at least nine credits with a GPA of 3.2 or higher. Clinton County residents preferred. Need is considered."
    ],
-   "checkedAt": "2026-12-18T17:50:09Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7072,7 +7072,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:50:09Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8124",
@@ -7085,7 +7085,7 @@
    "eligibility": [
     "Leslie High graduates studying accounting, computers, business, quality assurance, building maintenance, math, nursing, health care and medical technology, science or technology with six or more credits and a GPA of 2.0–3.3. Maintain a 2.0 cumulative GPA. Part-time students and graduating seniors preferred."
    ],
-   "checkedAt": "2026-12-18T17:50:12Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -7096,7 +7096,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:50:12Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "waub3866",
@@ -7109,7 +7109,7 @@
    "eligibility": [
     "Full-time students. Past recipients receive preference."
    ],
-   "checkedAt": "2026-12-18T17:50:39Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -7120,7 +7120,7 @@
    "awardMax": 5000,
    "award": "$5,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T17:50:39Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "waub3826",
@@ -7133,7 +7133,7 @@
    "eligibility": [
     "Returning students accepted to Waubonsee nursing with financial need. Preference for plans to specialize in hospice care."
    ],
-   "checkedAt": "2026-12-18T17:50:42Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7144,7 +7144,7 @@
    "awardMax": 3500,
    "award": "$3,500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T17:50:42Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "waub3683",
@@ -7157,7 +7157,7 @@
    "eligibility": [
     "Returning students with 30 or more completed credits and a GPA of 2.0 or higher. Leadership, service and campus involvement are considered."
    ],
-   "checkedAt": "2026-12-18T17:50:50Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -7168,7 +7168,7 @@
    "awardMax": 2500,
    "award": "$2,500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T17:50:50Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "waub3552",
@@ -7181,7 +7181,7 @@
    "eligibility": [
     "Education majors who plan to transfer to a four-year institution."
    ],
-   "checkedAt": "2026-12-18T17:50:54Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -7192,7 +7192,7 @@
    "awardMax": 2500,
    "award": "$2,500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T17:50:54Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "waub3706",
@@ -7205,7 +7205,7 @@
    "eligibility": [
     "Students with financial need pursuing an applied science associate degree in Industry and Manufacturing."
    ],
-   "checkedAt": "2026-12-18T17:50:57Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7216,7 +7216,7 @@
    "awardMax": 2000,
    "award": "$2,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T17:50:57Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "waub3643",
@@ -7229,7 +7229,7 @@
    "eligibility": [
     "Waubonsee district residents with financial need and at least a 3.0 GPA."
    ],
-   "checkedAt": "2026-12-18T17:51:01Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7240,7 +7240,7 @@
    "awardMax": 1950,
    "award": "$1,950.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T17:51:01Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "waub3591",
@@ -7253,7 +7253,7 @@
    "eligibility": [
     "Residents of the Waubonsee district."
    ],
-   "checkedAt": "2026-12-18T17:51:04Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -7264,7 +7264,7 @@
    "awardMax": 1925,
    "award": "$1,925.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T17:51:04Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "waub3520",
@@ -7277,7 +7277,7 @@
    "eligibility": [
     "Nursing students with a cumulative GPA of 3.4 or higher. Service and extracurricular involvement are considered."
    ],
-   "checkedAt": "2026-12-18T17:51:08Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -7288,7 +7288,7 @@
    "awardMax": 1900,
    "award": "$1,900.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T17:51:08Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "waub3769",
@@ -7301,7 +7301,7 @@
    "eligibility": [
     "Returning fine arts majors living in the district who have completed 15 or more semester hours at Waubonsee and earned at least a 3.0 GPA."
    ],
-   "checkedAt": "2026-12-18T17:51:11Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -7312,7 +7312,7 @@
    "awardMax": 1750,
    "award": "$1,750.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T17:51:11Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "waub3768",
@@ -7325,7 +7325,7 @@
    "eligibility": [
     "Kane County women over 25 who have dependents."
    ],
-   "checkedAt": "2026-12-18T17:51:15Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7336,7 +7336,7 @@
    "awardMax": 1750,
    "award": "$1,750.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T17:51:15Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "waub3781",
@@ -7349,7 +7349,7 @@
    "eligibility": [
     "Returning district residents with at least 12 completed Waubonsee credits, a GPA of 3.0 or higher and financial need."
    ],
-   "checkedAt": "2026-12-18T17:51:18Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7360,7 +7360,7 @@
    "awardMax": 1500,
    "award": "$1,500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T17:51:18Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "waub3809",
@@ -7613,7 +7613,7 @@
    "eligibility": [
     "First-year students in Ingham County. Need weighs heavily. Rural backgrounds and students showing potential after a modest academic start get preference."
    ],
-   "checkedAt": "2026-12-18T17:50:52Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7624,7 +7624,7 @@
    "awardMax": 3000,
    "award": "$3,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:50:52Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8280",
@@ -7637,7 +7637,7 @@
    "eligibility": [
     "In-district Health Careers students carrying at least 12 credits or billable hours with a cumulative GPA of 3.0 or higher. Nontraditional students preferred. Need is considered."
    ],
-   "checkedAt": "2026-12-18T17:50:56Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7648,7 +7648,7 @@
    "awardMax": 3000,
    "award": "$3,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:50:56Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8216",
@@ -7661,7 +7661,7 @@
    "eligibility": [
     "In-district Health Careers students with at least 12 credits or billable hours and a minimum 3.0 cumulative GPA. Preference for immigrants to the United States. Need is considered."
    ],
-   "checkedAt": "2026-12-18T17:51:01Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7672,7 +7672,7 @@
    "awardMax": 3000,
    "award": "$3,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:51:01Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8269",
@@ -7685,7 +7685,7 @@
    "eligibility": [
     "District residents studying Health Careers or education with at least a 2.0 GPA. Demonstrated need receives priority."
    ],
-   "checkedAt": "2026-12-18T17:51:04Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7696,7 +7696,7 @@
    "awardMax": 2500,
    "award": "$2,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:51:04Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8340",
@@ -7709,7 +7709,7 @@
    "eligibility": [
     "District residents in business or Technology Careers with at least a 2.5 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-18T17:51:08Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7720,7 +7720,7 @@
    "awardMax": 2500,
    "award": "$2,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:51:08Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8466",
@@ -7733,7 +7733,7 @@
    "eligibility": [
     "District residents pursuing a certificate or associate degree at the Center for Manufacturing Excellence with six or more credits and a cumulative GPA of 2.0 or higher. Need is considered."
    ],
-   "checkedAt": "2026-12-18T17:51:11Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7744,7 +7744,7 @@
    "awardMax": 2000,
    "award": "$2,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:51:11Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8393",
@@ -7757,7 +7757,7 @@
    "eligibility": [
     "Clinton, Eaton or Ingham County residents at the Center for Manufacturing Excellence taking at least six credits per semester with a 2.7 GPA or higher. Lansing district students and graduates preferred. Need is considered."
    ],
-   "checkedAt": "2026-12-18T17:51:15Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7768,7 +7768,7 @@
    "awardMax": 2000,
    "award": "$2,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:51:15Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8472",
@@ -7781,7 +7781,7 @@
    "eligibility": [
     "Marketing or sales students pursuing a first degree with at least 12 credits and a minimum cumulative GPA of 2.5. Need is considered."
    ],
-   "checkedAt": "2026-12-18T17:51:18Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7792,7 +7792,7 @@
    "awardMax": 2000,
    "award": "$2,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T17:51:18Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "lansing8332",
@@ -11004,7 +11004,7 @@
    "sourceUrl": "https://www.agfuture.org/scholarships",
    "portalUrl": "https://agfuture.my.site.com/s/login/?ec=302&startURL=%2Fs%2F",
    "deadline": "2027-03-04",
-   "checkedAt": "2026-12-18T17:49:40Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -11022,7 +11022,7 @@
    "awardKind": "range",
    "awardMin": 1600,
    "awardMax": 3200,
-   "expiresAt": "2026-12-26T17:49:40Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "scholars-dream",
@@ -11031,7 +11031,7 @@
    "sourceUrl": "https://www.thedream.us/scholarships/opportunity-scholarship/",
    "portalUrl": "https://dream.applyists.net/dreamopportunity",
    "deadline": "2027-01-31",
-   "checkedAt": "2026-12-18T17:47:51Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -11055,7 +11055,7 @@
     "text": "Renew each summer for up to four years while meeting the full-time enrollment and other requirements."
    },
    "deadlineAt": "2027-02-01T07:59:00Z",
-   "expiresAt": "2026-12-26T17:47:51Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "ala-brody",
@@ -12095,7 +12095,7 @@
    "title": "Lawrence S. and Mabel Cooke Scholarship",
    "sponsor": "National Eagle Scout Association",
    "deadline": "2027-02-01",
-   "checkedAt": "2026-12-18T17:47:57Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://nesa.org/scholarships/",
    "eligibility": [
@@ -12133,14 +12133,14 @@
    "deadlineTimeZone": "America/Chicago",
    "deadlineTime": "11:59 p.m. CST",
    "deadlineAt": "2027-02-02T05:59:00Z",
-   "expiresAt": "2026-12-26T17:47:57Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "nesa-hall",
    "title": "Hansen & Mary Hall Scholarship",
    "sponsor": "National Eagle Scout Association",
    "deadline": "2027-02-01",
-   "checkedAt": "2026-12-18T17:47:57Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://nesa.org/scholarships/",
    "eligibility": [
@@ -12163,14 +12163,14 @@
    "deadlineTimeZone": "America/Chicago",
    "deadlineTime": "11:59 p.m. CST",
    "deadlineAt": "2027-02-02T05:59:00Z",
-   "expiresAt": "2026-12-26T17:47:57Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "nesa-endowment",
    "title": "National Eagle Scout Association Scholarship Endowment",
    "sponsor": "National Eagle Scout Association",
    "deadline": "2027-02-01",
-   "checkedAt": "2026-12-18T17:47:57Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://nesa.org/scholarships/",
    "eligibility": [
@@ -12193,14 +12193,14 @@
    "deadlineTimeZone": "America/Chicago",
    "deadlineTime": "11:59 p.m. CST",
    "deadlineAt": "2027-02-02T05:59:00Z",
-   "expiresAt": "2026-12-26T17:47:57Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "nesa-tappan",
    "title": "Tappan Scholarship",
    "sponsor": "National Eagle Scout Association",
    "deadline": "2027-02-01",
-   "checkedAt": "2026-12-18T17:47:57Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://nesa.org/scholarships/",
    "eligibility": [
@@ -12223,14 +12223,14 @@
    "deadlineTimeZone": "America/Chicago",
    "deadlineTime": "11:59 p.m. CST",
    "deadlineAt": "2027-02-02T05:59:00Z",
-   "expiresAt": "2026-12-26T17:47:57Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
   },
   {
    "id": "nesa-hutchinson",
    "title": "Ross Hutchinson NESA Scholarship",
    "sponsor": "National Eagle Scout Association",
    "deadline": "2027-02-01",
-   "checkedAt": "2026-12-18T17:47:57Z",
+   "checkedAt": "2026-12-18T18:33:27Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://nesa.org/scholarships/",
    "eligibility": [
@@ -12253,7 +12253,130 @@
    "deadlineTimeZone": "America/Chicago",
    "deadlineTime": "11:59 p.m. CST",
    "deadlineAt": "2027-02-02T05:59:00Z",
-   "expiresAt": "2026-12-26T17:47:57Z"
+   "expiresAt": "2026-12-26T18:33:27Z"
+  },
+  {
+   "id": "dcf-74",
+   "title": "Steven Wesley Beheler Memorial Scholarship",
+   "sponsor": "Delaware Community Foundation",
+   "award": "One-time award of $750",
+   "awardKind": "fixed",
+   "awardMin": 750,
+   "awardMax": 750,
+   "renewal": {
+    "kind": "once",
+    "text": "One-time award."
+   },
+   "deadline": "2027-03-15",
+   "portalUrl": "https://www.grantinterface.com/Home/Logon?urlkey=dcfs",
+   "sourceUrl": "https://delcf.b-cdn.net/wp-content/uploads/2026/12/DCF-26-08-266-Design-Scholarship-Compendium-Aug-26_Final_web-1.pdf#page=22",
+   "eligibility": [
+    "Graduating seniors at Delcastle Technical High School who demonstrate financial need and played at least one varsity sport there."
+   ],
+   "checkedAt": "2026-12-18T17:12:30Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "levels": [
+    "hs"
+   ],
+   "region": "DE",
+   "portalLogin": true,
+   "steps": [
+    "Choose the undergraduate or trades and certifications application for your program.",
+    "Use the DCF online portal and check for follow-up requirements.",
+    "See pages 9 and 22 of the guide for the same award."
+   ],
+   "expiresAt": "2026-12-26T17:12:30Z"
+  },
+  {
+   "id": "sweapply",
+   "title": "2027 Society of Women Engineers Collegiate/Graduate Scholars Application",
+   "sponsor": "Society of Women Engineers",
+   "sourceUrl": "https://apply.mykaleidoscope.com/program/SWECollegiateApp27",
+   "checkedAt": "2026-12-18T18:33:27Z",
+   "deadline": "2027-02-01",
+   "dateAdded": "2026-12-18",
+   "eligibility": [
+    "Engineering, engineering technology and computing students from sophomore year through graduate study. SWE lists a minimum 3.0 GPA on a 4.0 scale.",
+    "Community college and undergraduate applicants need a qualifying ABET-accredited program. Master’s and PhD students must be accepted or enrolled in a related program at a school with ABET-accredited programs.",
+    "Plan full-time study unless a re-entry or nontraditional exception applies. Some awards require membership. There are separate applications for incoming first-year students and students in India."
+   ],
+   "levels": [
+    "cc",
+    "ug",
+    "gr"
+   ],
+   "portalUrl": "https://apply.mykaleidoscope.com/program/SWECollegiateApp27",
+   "portalLogin": true,
+   "sensitive": false,
+   "region": "US",
+   "deadlineTime": "5:00 PM CT",
+   "deadlineTimeZone": "America/Chicago",
+   "materials": [
+    "Recommendation submitted by the application deadline",
+    "Transcript in English from the most recent institution"
+   ],
+   "deadlineAt": "2027-02-01T23:00:00Z",
+   "expiresAt": "2026-12-26T18:33:27Z"
+  },
+  {
+   "id": "d1200",
+   "title": "Margaret Howard Hamilton",
+   "sponsor": "Daughters of the American Revolution",
+   "award": "$1,000",
+   "awardKind": "fixed",
+   "awardMin": 1000,
+   "awardMax": 1000,
+   "deadline": "2027-01-31",
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1200",
+   "eligibility": [
+    "U.S. citizens graduating from high school who have been accepted into the Jones Learning Center at the University of the Ozarks in Clarksville, Arkansas.",
+    "Applicants must attend or plan to attend an accredited U.S. college or university."
+   ],
+   "checkedAt": "2026-12-18T18:33:27Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "levels": [
+    "hs"
+   ],
+   "renewal": {
+    "kind": "conditional",
+    "text": "Renewal for up to four consecutive years requires an annual review of your official transcript."
+   },
+   "steps": [
+    "Request the application forms directly from the Learning Center after acceptance. Confirm delivery instructions and the closing time with the center."
+   ],
+   "expiresAt": "2026-12-26T18:33:27Z"
+  },
+  {
+   "id": "macomb9785",
+   "title": "DTE - Mike Chriss Scholarship",
+   "sponsor": "Macomb Community College",
+   "award": "up to $500",
+   "awardKind": "upTo",
+   "awardMax": 500,
+   "deadline": "2027-03-31",
+   "portalUrl": "https://macomb.academicworks.com/",
+   "sourceUrl": "https://macomb.academicworks.com/opportunities/9785",
+   "eligibility": [
+    "New and continuing Macomb Community College students enrolled in Global Supply Chain Management. Maintain a GPA of at least 2.5 and take at least six credits each semester of the award.",
+    "For winter 2027, check that funds remain before applying."
+   ],
+   "checkedAt": "2026-12-18T18:33:27Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false,
+   "portalLogin": true,
+   "levels": [
+    "cc"
+   ],
+   "steps": [
+    "After admission, use your My Macomb account to complete the scholarship application for matching."
+   ],
+   "renewal": {
+    "kind": "conditional",
+    "text": "Reapply each year. Renewal depends on continued eligibility and available funding."
+   },
+   "expiresAt": "2026-12-26T18:33:27Z"
   }
  ]
 }
