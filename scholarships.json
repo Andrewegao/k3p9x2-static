@@ -1,0 +1,833 @@
+{
+ "schema": 1,
+ "revision": 1797614313,
+ "generatedAt": "2026-12-18T17:18:33Z",
+ "config": {
+  "adsOn": false,
+  "adFirst": 3,
+  "adGap": 4,
+  "detailAdSlots": 0,
+  "adRefreshSeconds": 31,
+  "adPool": 0
+ },
+ "groups": [
+  {
+   "id": "dar-general",
+   "name": "DAR general application",
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 pm Hawaii time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "note": "One general application gives automatic consideration for each DAR award you qualify for. Extra requirements and decisions stay separate.",
+   "steps": [
+    "Sign in to the DAR portal",
+    "Confirm U.S. citizenship and accredited-school rules",
+    "Complete the general application",
+    "Write your personal statement",
+    "Upload transcripts",
+    "Upload proof of U.S. citizenship and two to four non-family recommendation letters",
+    "Submit by Jan 31, 11:59 pm Hawaii time"
+   ]
+  },
+  {
+   "id": "dcf-undergraduate",
+   "name": "DCF undergraduate shared form",
+   "deadline": "2027-03-15",
+   "note": "Delaware Community Foundation reviews one shared undergraduate form for these awards. Check each award’s additional materials after submitting.",
+   "steps": [
+    "Sign in to the DCF grant portal",
+    "Complete the shared undergraduate form",
+    "Submit by Mar 15"
+   ]
+  }
+ ],
+ "scholarships": [
+  {
+   "id": "live-mas",
+   "title": "Live Más Scholarship",
+   "sponsor": "Taco Bell Foundation",
+   "mono": "TB",
+   "hue": "#7C3AED",
+   "imageKey": "video",
+   "award": "$5,000, $10,000, and $25,000",
+   "awardKind": "range",
+   "awardMin": 5000,
+   "awardMax": 25000,
+   "term": "One of three award levels",
+   "tiers": [
+    {
+     "amount": "$5,000",
+     "note": "possible award"
+    },
+    {
+     "amount": "$10,000",
+     "note": "possible award"
+    },
+    {
+     "amount": "$25,000",
+     "note": "top award"
+    }
+   ],
+   "deadline": "2027-01-05",
+   "deadlineTime": "5 PM PST",
+   "deadlineTimeZone": "America/Los_Angeles",
+   "deadlineAt": "2027-01-06T01:00:00Z",
+   "levels": [
+    "hs",
+    "cc",
+    "ug"
+   ],
+   "levelText": "Ages 16–26",
+   "levelShort": "Ages 16–26",
+   "region": "US",
+   "where": "United States",
+   "whereNote": "U.S. residency or military-dependent provision",
+   "eligibility": [
+    "First-time recipients only",
+    "Ages 16–26 on the deadline",
+    "U.S. residency, or the military-dependent provision",
+    "Pursuing or planning eligible postsecondary education",
+    "Minors need written permission from a parent or guardian"
+   ],
+   "essay": {
+    "kind": "choice",
+    "minWords": 250,
+    "maxWords": 500,
+    "videoSeconds": "30–120",
+    "prompt": "Tell the sponsor about your passion, your community and your impact."
+   },
+   "materials": [
+    "Essay (250–500 words) or video (30–120 seconds)",
+    "Written permission for minors"
+   ],
+   "steps": [
+    "Sign in to the sponsor portal",
+    "Choose an essay or a video",
+    "Write the essay or record the video",
+    "Get written permission if you are a minor",
+    "Submit by Jan 5, 5 pm PT"
+   ],
+   "category": {
+    "label": "Passion & community",
+    "icon": "heart"
+   },
+   "portalUrl": "https://apply.mykaleidoscope.com/program/livemas2027",
+   "portalLogin": true,
+   "sourceUrl": "https://tacobellfoundation.org/live-mas-scholarship/",
+   "credit": "Lead from Open Scholarships by Grudged LLC (CC BY 4.0). Summary adapted from sponsor information.",
+   "checkedAt": "2026-12-18T17:18:33Z",
+   "expiresAt": "2026-12-26T17:18:33Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true
+  },
+  {
+   "id": "ge-reagan",
+   "title": "GE-Reagan Foundation Scholarship",
+   "sponsor": "Reagan Foundation & Institute",
+   "mono": "RF",
+   "hue": "#2563EB",
+   "imageKey": "flag",
+   "award": "$10,000 scholarship renewable for up to an additional three years - up to $40,000 total per recipient.",
+   "awardKind": "perYear",
+   "awardMin": 10000,
+   "awardMax": 10000,
+   "term": "Per year · up to $40,000 total",
+   "tiers": [
+    {
+     "amount": "$10,000",
+     "note": "per year"
+    },
+    {
+     "amount": "$40,000",
+     "note": "maximum total"
+    }
+   ],
+   "deadline": "2027-01-07",
+   "deadlineTime": "3:00 p.m. EST",
+   "deadlineTimeZone": "America/New_York",
+   "deadlineAt": "2027-01-07T20:00:00Z",
+   "levels": [
+    "hs"
+   ],
+   "levelText": "High school senior",
+   "levelShort": "HS senior",
+   "region": "US",
+   "where": "United States",
+   "whereNote": "U.S. citizens",
+   "eligibility": [
+    "U.S. citizen",
+    "Graduating from a qualifying high school in winter 2026 or spring 2027",
+    "Minimum 3.0 GPA on a 4.0 scale, or equivalent",
+    "Plans to attend a U.S. four-year institution full time",
+    "Show leadership, integrity, drive and citizenship in your school, work or community"
+   ],
+   "essay": {
+    "kind": "required",
+    "prompt": "Describe your leadership and service in your own words.",
+    "note": "Length not stated"
+   },
+   "materials": [
+    "Leadership and service essay",
+    "Statement about goals"
+   ],
+   "renewal": {
+    "kind": "yes",
+    "text": "Renewable up to $40,000 total. Renewal depends on continued eligibility."
+   },
+   "steps": [
+    "Sign in to the sponsor portal",
+    "Check eligibility and prepare a statement about your goals",
+    "Write your leadership and service essay",
+    "Submit by Jan 7, 3 pm ET"
+   ],
+   "category": {
+    "label": "Leadership & service",
+    "icon": "flag"
+   },
+   "portalUrl": "https://apply.mykaleidoscope.com/program/GEReagan2027Scholarship",
+   "portalLogin": true,
+   "sourceUrl": "https://www.reaganfoundation.org/education/ge-reagan-foundation-scholarship",
+   "credit": "Lead from Open Scholarships by Grudged LLC (CC BY 4.0). Summary adapted from sponsor information.",
+   "checkedAt": "2026-12-18T17:18:33Z",
+   "expiresAt": "2026-12-26T17:18:33Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true
+  },
+  {
+   "id": "apia",
+   "title": "APIA Scholarship",
+   "sponsor": "APIA Scholars",
+   "mono": "AS",
+   "hue": "#EA580C",
+   "imageKey": "graduation",
+   "award": "$2,500 one-year awards to $20,000 multi-year awards",
+   "awardKind": "range",
+   "awardMin": 2500,
+   "awardMax": 20000,
+   "term": "One-year to multi-year awards",
+   "tiers": [
+    {
+     "amount": "$2,500",
+     "note": "one year"
+    },
+    {
+     "amount": "$20,000",
+     "note": "multi-year"
+    }
+   ],
+   "deadline": "2027-01-15",
+   "deadlineTime": "11:59pm ET",
+   "deadlineTimeZone": "America/New_York",
+   "deadlineAt": "2027-01-16T04:59:00Z",
+   "levels": [
+    "hs",
+    "cc",
+    "ug"
+   ],
+   "levelText": "Associate or bachelor’s",
+   "levelShort": "College",
+   "region": "US",
+   "where": "United States",
+   "whereNote": "U.S.-accredited institutions",
+   "eligibility": [
+    "High financial need",
+    "Entering or continuing an associate or bachelor’s degree at a U.S.-accredited institution",
+    "No prior bachelor’s degree",
+    "Meets the citizenship, nationality or permanent residency criteria"
+   ],
+   "essay": {
+    "kind": "required",
+    "minWords": 250,
+    "maxWords": 500,
+    "prompt": "In your own words, connect a formative experience to your perspective and explain how the scholarship would advance your goals."
+   },
+   "materials": [
+    "Essay (250–500 words)"
+   ],
+   "renewal": {
+    "kind": "multi",
+    "text": "Awards range from $2,500 for one year to $20,000 over multiple years."
+   },
+   "steps": [
+    "Create an account on the sponsor portal",
+    "Write your essay (250–500 words)",
+    "Submit by Jan 15, 11:59 pm ET"
+   ],
+   "category": {
+    "label": "Financial need",
+    "icon": "coins"
+   },
+   "portalUrl": "https://apiascholars.scholarshipapps.org/",
+   "portalLogin": true,
+   "sourceUrl": "https://apiascholars.org/scholarships/",
+   "credit": "Lead from Open Scholarships by Grudged LLC (CC BY 4.0). Summary adapted from sponsor information.",
+   "checkedAt": "2026-12-18T17:18:33Z",
+   "expiresAt": "2026-12-26T17:18:33Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true
+  },
+  {
+   "id": "dar-1304",
+   "group": "dar-general",
+   "title": "David and Laura Miceli Nevada Scholarship",
+   "sponsor": "Daughters of the American Revolution",
+   "mono": "DAR",
+   "hue": "#4F46E5",
+   "imageKey": "community",
+   "award": "$5,000",
+   "awardKind": "fixed",
+   "awardMin": 5000,
+   "awardMax": 5000,
+   "tiers": [
+    {
+     "amount": "$5,000",
+     "note": "award"
+    }
+   ],
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "levels": [
+    "hs"
+   ],
+   "levelText": "Entering college",
+   "levelShort": "HS senior",
+   "region": "NV",
+   "where": "Nevada",
+   "whereNote": "Nevada high school graduates",
+   "eligibility": [
+    "Graduating Nevada high school student pursuing an undergraduate degree",
+    "Minimum 3.25 unweighted GPA",
+    "40 documented volunteer hours in the prior 12 months",
+    "U.S. citizenship and accredited U.S. school rules apply"
+   ],
+   "essay": {
+    "kind": "statement",
+    "prompt": "Describe your career plans and the degree you are pursuing.",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Personal statement",
+    "Transcripts",
+    "Record of 40 volunteer hours",
+    "Proof of U.S. citizenship",
+    "Two to four recommendation letters from non-relatives"
+   ],
+   "extras": [
+    "Document 40 volunteer hours from the past 12 months",
+    "Confirm a 3.25 unweighted GPA"
+   ],
+   "category": {
+    "label": "Volunteer service",
+    "icon": "heart"
+   },
+   "portalUrl": "https://dar.academicworks.com/",
+   "portalLogin": true,
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1304",
+   "checkedAt": "2026-12-18T17:18:33Z",
+   "expiresAt": "2026-12-26T17:18:33Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true,
+   "renewal": {
+    "kind": "once",
+    "text": "One-time award. You may apply again."
+   }
+  },
+  {
+   "id": "dar-1205",
+   "group": "dar-general",
+   "title": "The Leo W. and Alberta V. Thomas Utz English Scholarship",
+   "sponsor": "Daughters of the American Revolution",
+   "mono": "DAR",
+   "hue": "#4F46E5",
+   "imageKey": "library",
+   "award": "$4,000",
+   "awardKind": "fixed",
+   "awardMin": 4000,
+   "awardMax": 4000,
+   "term": "Conditional renewal",
+   "tiers": [
+    {
+     "amount": "$4,000",
+     "note": "award"
+    }
+   ],
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "levels": [
+    "ug",
+    "gr"
+   ],
+   "levelText": "Undergrad or graduate",
+   "levelShort": "College",
+   "region": "US",
+   "where": "United States",
+   "whereNote": "Accredited U.S. schools",
+   "eligibility": [
+    "Undergraduate or graduate student",
+    "Studying English",
+    "U.S. citizenship and accredited U.S. school rules apply"
+   ],
+   "essay": {
+    "kind": "statement",
+    "prompt": "Describe your career plans and the degree you are pursuing.",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Personal statement",
+    "Transcripts",
+    "Proof of U.S. citizenship",
+    "Two to four recommendation letters from non-relatives"
+   ],
+   "renewal": {
+    "kind": "conditional",
+    "text": "Up to four consecutive years with a 3.25 GPA or equivalent and an official transcript by June 15 each year."
+   },
+   "extras": [
+    "Check English award requirements",
+    "Check transcript rules for renewal"
+   ],
+   "category": {
+    "label": "English",
+    "icon": "book"
+   },
+   "portalUrl": "https://dar.academicworks.com/",
+   "portalLogin": true,
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1205",
+   "checkedAt": "2026-12-18T17:18:33Z",
+   "expiresAt": "2026-12-26T17:18:33Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true
+  },
+  {
+   "id": "dar-1230",
+   "group": "dar-general",
+   "title": "The Leo W. and Alberta V. Thomas Utz Mathematics",
+   "sponsor": "Daughters of the American Revolution",
+   "mono": "DAR",
+   "hue": "#4F46E5",
+   "imageKey": "math",
+   "award": "$4,000",
+   "awardKind": "fixed",
+   "awardMin": 4000,
+   "awardMax": 4000,
+   "term": "Conditional renewal",
+   "tiers": [
+    {
+     "amount": "$4,000",
+     "note": "award"
+    }
+   ],
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 p.m. Hawaii Time",
+   "deadlineTimeZone": "Pacific/Honolulu",
+   "deadlineAt": "2027-02-01T09:59:00Z",
+   "levels": [
+    "ug",
+    "gr"
+   ],
+   "levelText": "Undergrad or graduate",
+   "levelShort": "College",
+   "region": "US",
+   "where": "United States",
+   "whereNote": "Accredited U.S. schools",
+   "eligibility": [
+    "Undergraduate or graduate student",
+    "Studying mathematics",
+    "U.S. citizenship and accredited U.S. school rules apply"
+   ],
+   "essay": {
+    "kind": "statement",
+    "prompt": "Describe your career plans and the degree you are pursuing.",
+    "maxWords": 1000
+   },
+   "materials": [
+    "Personal statement",
+    "Transcripts",
+    "Proof of U.S. citizenship",
+    "Two to four recommendation letters from non-relatives"
+   ],
+   "renewal": {
+    "kind": "conditional",
+    "text": "Up to four consecutive years with a 3.25 GPA or equivalent and an official transcript by June 15 each year."
+   },
+   "extras": [
+    "Check mathematics award requirements"
+   ],
+   "category": {
+    "label": "Mathematics",
+    "icon": "sigma"
+   },
+   "portalUrl": "https://dar.academicworks.com/",
+   "portalLogin": true,
+   "sourceUrl": "https://dar.academicworks.com/opportunities/1230",
+   "checkedAt": "2026-12-18T17:18:33Z",
+   "expiresAt": "2026-12-26T17:18:33Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true
+  },
+  {
+   "id": "davidson-fellows",
+   "title": "Davidson Fellows",
+   "sponsor": "Davidson Institute",
+   "mono": "DI",
+   "hue": "#0891B2",
+   "imageKey": "lab",
+   "award": "$100,000, $50,000 or $25,000",
+   "awardKind": "range",
+   "awardMin": 25000,
+   "awardMax": 100000,
+   "term": "One of three award levels",
+   "tiers": [
+    {
+     "amount": "$25,000",
+     "note": "possible award"
+    },
+    {
+     "amount": "$50,000",
+     "note": "possible award"
+    },
+    {
+     "amount": "$100,000",
+     "note": "top award"
+    }
+   ],
+   "deadline": "2027-02-17",
+   "deadlineTime": "11:59pm Pacific Time",
+   "deadlineTimeZone": "America/Los_Angeles",
+   "deadlineAt": "2027-02-18T07:59:00Z",
+   "levels": [
+    "hs"
+   ],
+   "levelText": "Age 18 or younger",
+   "levelShort": "18 or younger",
+   "region": "US",
+   "where": "United States",
+   "whereNote": "Citizenship and residence conditions apply",
+   "eligibility": [
+    "Age 18 or younger at the deadline",
+    "U.S. citizenship and residence conditions, or the military exemption",
+    "Submit a qualifying project or portfolio. Community service projects are excluded.",
+    "Able to attend an event with a parent or guardian"
+   ],
+   "essay": {
+    "kind": "portfolio",
+    "prompt": "Submit an initial project description early, then allow time for review, nominators and the full portfolio. Essay requirements aren’t stated in this summary."
+   },
+   "materials": [
+    "Initial project description",
+    "Nominators",
+    "Full portfolio of original work"
+   ],
+   "steps": [
+    "Submit an initial project description early",
+    "Line up your nominators",
+    "Build the full portfolio",
+    "Submit by Feb 17, 11:59 pm PT"
+   ],
+   "category": {
+    "label": "Original work",
+    "icon": "bulb"
+   },
+   "portalUrl": "https://davidsoninstitutefellows.submittable.com/submit/df2c9f95-7794-4c1a-ab46-5ef6941bdc20/2027-davidson-fellows-scholarship-application",
+   "portalLogin": false,
+   "sourceUrl": "https://www.davidsongifted.org/gifted-programs/fellows-scholarship/eligibility/how-to-apply/",
+   "credit": "Lead from Open Scholarships by Grudged LLC (CC BY 4.0). Summary adapted from sponsor information.",
+   "checkedAt": "2026-12-18T17:18:33Z",
+   "expiresAt": "2026-12-26T17:18:33Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": true
+  },
+  {
+   "id": "thedream-national",
+   "title": "TheDream.US National Scholarship",
+   "sponsor": "TheDream.US",
+   "mono": "TD",
+   "hue": "#9333EA",
+   "imageKey": "road",
+   "award": "up to $18,000 for an associate degree and up to $36,000 for a bachelor's degree",
+   "awardKind": "total",
+   "awardMin": 18000,
+   "awardMax": 36000,
+   "term": "Total · $18,000 associate or $36,000 bachelor’s",
+   "tiers": [
+    {
+     "amount": "$18,000",
+     "note": "associate degree"
+    },
+    {
+     "amount": "$36,000",
+     "note": "bachelor’s degree"
+    }
+   ],
+   "deadline": "2027-02-28",
+   "levels": [
+    "hs",
+    "cc",
+    "ug"
+   ],
+   "levelText": "Associate or bachelor’s",
+   "levelShort": "College",
+   "region": "US",
+   "where": "United States",
+   "whereNote": "Eligible Partner Colleges only",
+   "eligibility": [
+    "First-generation Dreamer with significant unmet need",
+    "Arrived in the U.S. before age 16 and before Nov 1, 2021",
+    "Continuous residence, federal aid and tuition-status conditions apply",
+    "Full-time study at an eligible Partner College in fall 2027 or spring 2028",
+    "Meets the 2.5 minimum GPA"
+   ],
+   "renewal": {
+    "kind": "conditional",
+    "text": "Renew annually while you meet the continuing eligibility rules."
+   },
+   "steps": [
+    "Check the Partner College list",
+    "Read the eligibility guide",
+    "Sign in to the sponsor portal",
+    "Submit by Feb 28"
+   ],
+   "category": {
+    "label": "College access",
+    "icon": "cap"
+   },
+   "portalUrl": "https://dream.applyists.net/dream",
+   "portalLogin": true,
+   "sensitive": true,
+   "sourceUrl": "https://www.thedream.us/scholarships/national-scholarship/",
+   "credit": "Lead from Open Scholarships by Grudged LLC (CC BY 4.0). Summary adapted from sponsor information.",
+   "checkedAt": "2026-12-18T17:18:33Z",
+   "expiresAt": "2026-12-26T17:18:33Z",
+   "dateAdded": "2026-12-17"
+  },
+  {
+   "id": "dcf-cullen-brown",
+   "title": "Cullen Brown Scholarship",
+   "sponsor": "Delaware Community Foundation",
+   "mono": "DCF",
+   "hue": "#059669",
+   "imageKey": "engineering",
+   "award": "One-time award of $2,000.",
+   "awardKind": "fixed",
+   "awardMin": 2000,
+   "awardMax": 2000,
+   "term": "One-time",
+   "tiers": [
+    {
+     "amount": "$2,000",
+     "note": "one-time"
+    }
+   ],
+   "deadline": "2027-03-15",
+   "levels": [
+    "hs"
+   ],
+   "levelText": "High school senior",
+   "levelShort": "HS senior",
+   "region": "DE",
+   "where": "Delaware",
+   "whereNote": "Delaware high schools",
+   "eligibility": [
+    "Delaware high school senior",
+    "Planning a trade school or community college certificate or associate degree",
+    "Financial need"
+   ],
+   "materials": [
+    "DCF trades and certificates form"
+   ],
+   "renewal": {
+    "kind": "once",
+    "text": "One-time award."
+   },
+   "steps": [
+    "Read page 22 of the scholarship guide",
+    "Sign in to the DCF grant portal",
+    "Complete the trades and certificates form",
+    "Check for follow-up requirements"
+   ],
+   "category": {
+    "label": "Trades & certificates",
+    "icon": "wrench"
+   },
+   "portalUrl": "https://www.grantinterface.com/Home/Logon?urlkey=dcfs",
+   "portalLogin": true,
+   "sourceUrl": "https://delcf.b-cdn.net/wp-content/uploads/2026/12/DCF-26-08-266-Design-Scholarship-Compendium-Aug-26_Final_web-1.pdf#page=22",
+   "checkedAt": "2026-12-17T17:00:00Z",
+   "expiresAt": "2026-12-25T17:00:00Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false
+  },
+  {
+   "id": "dcf-fine-arts",
+   "group": "dcf-undergraduate",
+   "title": "Delaware Fine Arts Scholarship",
+   "sponsor": "Delaware Community Foundation",
+   "mono": "DCF",
+   "hue": "#059669",
+   "imageKey": "arts",
+   "award": "One-time award of $5,000. Students may reapply each year.",
+   "awardKind": "fixed",
+   "awardMin": 5000,
+   "awardMax": 5000,
+   "term": "One-time",
+   "tiers": [
+    {
+     "amount": "$5,000",
+     "note": "one-time"
+    }
+   ],
+   "deadline": "2027-03-15",
+   "levels": [
+    "hs",
+    "ug"
+   ],
+   "levelText": "HS senior or college",
+   "levelShort": "HS or college",
+   "region": "DE",
+   "where": "Delaware",
+   "whereNote": "Delaware residents",
+   "eligibility": [
+    "Delaware resident",
+    "High school senior or college student",
+    "Studying fine arts"
+   ],
+   "materials": [
+    "DCF undergraduate shared form"
+   ],
+   "renewal": {
+    "kind": "once",
+    "text": "One-time award. You may apply again each year."
+   },
+   "extras": [
+    "Read page 7 of the scholarship guide",
+    "Check fine arts materials after submitting"
+   ],
+   "category": {
+    "label": "Fine arts",
+    "icon": "palette"
+   },
+   "portalUrl": "https://www.grantinterface.com/Home/Logon?urlkey=dcfs",
+   "portalLogin": true,
+   "sourceUrl": "https://delcf.b-cdn.net/wp-content/uploads/2026/12/DCF-26-08-266-Design-Scholarship-Compendium-Aug-26_Final_web-1.pdf#page=7",
+   "checkedAt": "2026-12-17T17:00:00Z",
+   "expiresAt": "2026-12-25T17:00:00Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false
+  },
+  {
+   "id": "dcf-koziski",
+   "group": "dcf-undergraduate",
+   "title": "Michael J. & Hannah George Koziski College Scholarship",
+   "sponsor": "Delaware Community Foundation",
+   "mono": "DCF",
+   "hue": "#059669",
+   "imageKey": "campus",
+   "award": "4-year award of $10,000 each year, renewable if GPA of 3.0 is maintained.",
+   "awardKind": "perYear",
+   "awardMin": 10000,
+   "awardMax": 10000,
+   "term": "Per year · up to 4 years",
+   "tiers": [
+    {
+     "amount": "$10,000",
+     "note": "per year"
+    },
+    {
+     "amount": "4 years",
+     "note": "maximum length"
+    }
+   ],
+   "deadline": "2027-03-15",
+   "levels": [
+    "hs"
+   ],
+   "levelText": "Graduating senior",
+   "levelShort": "HS senior",
+   "region": "DE",
+   "where": "Delaware",
+   "whereNote": "Delaware ties · listed institutions",
+   "eligibility": [
+    "Graduating senior at a Delaware high school or a Delaware resident graduating this year",
+    "Financial need",
+    "Undergraduate or vocational training at a school listed on page 8"
+   ],
+   "materials": [
+    "DCF undergraduate shared form"
+   ],
+   "renewal": {
+    "kind": "yes",
+    "text": "Renewable for up to 4 years. Renewal requires a 3.0 GPA."
+   },
+   "extras": [
+    "Read guide pages 8, 9 and 12 for county and school variants",
+    "Confirm you’re heading to a listed institution"
+   ],
+   "category": {
+    "label": "Financial need",
+    "icon": "coins"
+   },
+   "portalUrl": "https://www.grantinterface.com/Home/Logon?urlkey=dcfs",
+   "portalLogin": true,
+   "sourceUrl": "https://delcf.b-cdn.net/wp-content/uploads/2026/12/DCF-26-08-266-Design-Scholarship-Compendium-Aug-26_Final_web-1.pdf#page=8",
+   "checkedAt": "2026-12-17T17:00:00Z",
+   "expiresAt": "2026-12-25T17:00:00Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false
+  },
+  {
+   "id": "waubonsee-dickson",
+   "title": "Anita and Richard “Shorty” Dickson Memorial Endowed Scholarship",
+   "sponsor": "Waubonsee Community College",
+   "mono": "WCC",
+   "hue": "#0D9488",
+   "imageKey": "classroom",
+   "award": "$1,100.00",
+   "awardKind": "fixed",
+   "awardMin": 1100,
+   "awardMax": 1100,
+   "tiers": [
+    {
+     "amount": "$1,100",
+     "note": "award"
+    }
+   ],
+   "deadline": "2027-05-03",
+   "levels": [
+    "cc"
+   ],
+   "levelText": "Waubonsee students",
+   "levelShort": "Comm. college",
+   "region": "IL",
+   "where": "Kendall County, IL",
+   "whereNote": "For use at Waubonsee",
+   "eligibility": [
+    "Lives in Kendall County",
+    "For use at Waubonsee Community College"
+   ],
+   "materials": [
+    "Waubonsee general application"
+   ],
+   "steps": [
+    "Sign in to the Waubonsee portal",
+    "Complete the general application",
+    "Check award-specific requirements",
+    "Submit by May 3"
+   ],
+   "category": {
+    "label": "Local award · Kendall County",
+    "icon": "pin"
+   },
+   "portalUrl": "https://waubonsee.academicworks.com/",
+   "portalLogin": true,
+   "sourceUrl": "https://waubonsee.academicworks.com/opportunities/3870",
+   "checkedAt": "2026-12-18T17:18:33Z",
+   "expiresAt": "2026-12-26T17:18:33Z",
+   "dateAdded": "2026-12-17",
+   "sensitive": false
+  }
+ ]
+}
