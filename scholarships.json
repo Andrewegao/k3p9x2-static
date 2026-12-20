@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 1797779422,
- "generatedAt": "2026-12-20T15:10:22Z",
+ "revision": 1797794949,
+ "generatedAt": "2026-12-20T19:29:09Z",
  "config": {
   "adsOn": false,
   "adFirst": 3,
@@ -93,7 +93,7 @@
    "sponsor": "Taco Bell Foundation",
    "mono": "TB",
    "hue": "#7C3AED",
-   "imageKey": "video",
+   "imageKey": "cover_2b8971d1e0f2d0985bc30056a0b30e824049051f0fe08e3b5c38270722f773a9",
    "award": "$5,000, $10,000, and $25,000",
    "awardKind": "range",
    "awardMin": 5000,
@@ -171,7 +171,7 @@
    "sponsor": "Reagan Foundation & Institute",
    "mono": "RF",
    "hue": "#2563EB",
-   "imageKey": "flag",
+   "imageKey": "cover_d626f8be2c318c1300392de5148931ed140aa980092196c7c430e2611ada29e8",
    "award": "$10,000 scholarship renewable for up to an additional three years - up to $40,000 total per recipient.",
    "awardKind": "perYear",
    "awardMin": 10000,
@@ -244,7 +244,7 @@
    "sponsor": "APIA Scholars",
    "mono": "AS",
    "hue": "#EA580C",
-   "imageKey": "graduation",
+   "imageKey": "cover_811e00e94a212403fcfff735736b0ed731063236002da45203c2291fa0f6a0af",
    "award": "$2,500 one-year awards to $20,000 multi-year awards",
    "awardKind": "range",
    "awardMin": 2500,
@@ -318,7 +318,7 @@
    "sponsor": "Daughters of the American Revolution",
    "mono": "DAR",
    "hue": "#4F46E5",
-   "imageKey": "community",
+   "imageKey": "cover_c30a0cb389955661a2538a9fa74159036874487164500e3ffd770a231ebf06ea",
    "award": "$5,000",
    "awardKind": "fixed",
    "awardMin": 5000,
@@ -386,7 +386,7 @@
    "sponsor": "Daughters of the American Revolution",
    "mono": "DAR",
    "hue": "#4F46E5",
-   "imageKey": "library",
+   "imageKey": "cover_18a78a83938d7b9234f07c03099c46db6d3714b4b11a93ac841f44f5903ce041",
    "award": "$4,000",
    "awardKind": "fixed",
    "awardMin": 4000,
@@ -454,7 +454,7 @@
    "sponsor": "Daughters of the American Revolution",
    "mono": "DAR",
    "hue": "#4F46E5",
-   "imageKey": "math",
+   "imageKey": "cover_f39f55c9b473a8fce2c07ced3ca1c787947bf5e4c847ae77942a73085eac1b7c",
    "award": "$4,000",
    "awardKind": "fixed",
    "awardMin": 4000,
@@ -520,7 +520,7 @@
    "sponsor": "Davidson Institute",
    "mono": "DI",
    "hue": "#0891B2",
-   "imageKey": "lab",
+   "imageKey": "cover_afce8a871eb0af683a92f6e4845d336ceabc862516ea83c89e613064380d9906",
    "award": "$100,000, $50,000 or $25,000",
    "awardKind": "range",
    "awardMin": 25000,
@@ -592,7 +592,7 @@
    "sponsor": "TheDream.US",
    "mono": "TD",
    "hue": "#9333EA",
-   "imageKey": "road",
+   "imageKey": "cover_c16c0e436627227ba4430befa7fe34b38cb4057ae3f1254463453eed4528d864",
    "award": "up to $18,000 for an associate degree and up to $36,000 for a bachelor's degree",
    "awardKind": "total",
    "awardMin": 18000,
@@ -655,7 +655,7 @@
    "sponsor": "Delaware Community Foundation",
    "mono": "DCF",
    "hue": "#059669",
-   "imageKey": "engineering",
+   "imageKey": "cover_2ed35b56318a2746381cc5f1da8c62f450ba949c5cc2328afb29d7b8f1c6e725",
    "award": "One-time award of $2,000.",
    "awardKind": "fixed",
    "awardMin": 2000,
@@ -713,7 +713,7 @@
    "sponsor": "Delaware Community Foundation",
    "mono": "DCF",
    "hue": "#059669",
-   "imageKey": "arts",
+   "imageKey": "cover_2f6ce2de740411a22502db5423437a110b8525bfd15d465a593a2a1c6a17cb8a",
    "award": "One-time award of $5,000. Students may reapply each year.",
    "awardKind": "fixed",
    "awardMin": 5000,
@@ -770,7 +770,7 @@
    "sponsor": "Delaware Community Foundation",
    "mono": "DCF",
    "hue": "#059669",
-   "imageKey": "campus",
+   "imageKey": "cover_ddf03466afc6a5dced1400e72d8a395c5c94cc261cebfeb4d482dd5e33d42be7",
    "award": "4-year award of $10,000 each year, renewable if GPA of 3.0 is maintained.",
    "awardKind": "perYear",
    "awardMin": 10000,
@@ -829,7 +829,7 @@
    "sponsor": "Waubonsee Community College",
    "mono": "WCC",
    "hue": "#0D9488",
-   "imageKey": "classroom",
+   "imageKey": "cover_5f201e96b6a414fc11c8fc776b0c83ec752d5a6f48372e2f1d3ce926ba61255e",
    "award": "$1,100.00",
    "awardKind": "fixed",
    "awardMin": 1100,
@@ -892,7 +892,8 @@
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
-   "expiresAt": "2026-12-24T09:59:59Z"
+   "expiresAt": "2026-12-24T09:59:59Z",
+   "imageKey": "cover_d4d158c0d9bcf22174722c71430e9e31f7dcf4aa19886e89fd8e22612836df8d"
   },
   {
    "id": "towson11630",
@@ -915,7 +916,8 @@
    "levels": [
     "gr"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_4e839b5f4a6115407ac37b90bf192872dd9ee721d7fa3ecf534bdf05ddeaa534"
   },
   {
    "id": "msstate97149",
@@ -935,7 +937,8 @@
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_9b8b9cd9ddb6f1c30a011c44138e46069bd162d291ffccf9146c3d4f9b288be3"
   },
   {
    "id": "towson10478",
@@ -961,7 +964,8 @@
    "essay": {
     "kind": "required"
    },
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_38443e642ad21a059779193ecb49e20b74c925924cf988b169ef3102fc0762ff"
   },
   {
    "id": "lansing8410",
@@ -985,7 +989,8 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_2ebc08a811042398966839df1b23e9a628fb3043e84586d5acb13c28ae9d7dbe"
   },
   {
    "id": "lansing8128",
@@ -1009,7 +1014,8 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_73d0c8e205b40ac34419ef13bd9bd1e911304b40f3f16e81da913cf2809490de"
   },
   {
    "id": "lansing8278",
@@ -1033,7 +1039,8 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_d2b096c6a1f28f57297893781afa4f6b7353fc4c533e356b49ea553ffff0a9b4"
   },
   {
    "id": "lansing8344",
@@ -1057,7 +1064,8 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_979c6ea60ba0209860e5f97a9e5045217da13883c603baf348ad3f4c35250001"
   },
   {
    "id": "lansing8157",
@@ -1081,7 +1089,8 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_0ba76a24f31ff06fd8ca739cdd365438c7abbb55c72679f18fe47a3c56f82fde"
   },
   {
    "id": "d1197",
@@ -1122,7 +1131,8 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_80176697ef151089ad81d5956da4941d952faef9416b13bccf9b6cffdd90729a"
   },
   {
    "id": "lansing8431",
@@ -1146,7 +1156,8 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_6fd4af5881010e9a95e6cbf1c3e0eefc4f15c439e7af56d2c2c1cb833e099ca0"
   },
   {
    "id": "lansing8436",
@@ -1170,7 +1181,8 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_cca630f4d41ab9eb71016c792955aa1e52eb4adae8cee4bbae60824e2fb1e7d1"
   },
   {
    "id": "lansing8220",
@@ -1193,7 +1205,8 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_66513f0eb0ea9c4b54bd3c46917fb257ae09711e0d29c0a0f6d0c63fcad92d54"
   },
   {
    "id": "lansing8411",
@@ -1217,7 +1230,8 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_c3f0b9108eb4f8d4745a1463165000452d95ab2d0e65e9ce76337120d559a5fb"
   },
   {
    "id": "d1237",
@@ -1260,7 +1274,8 @@
     "text": "One-time award."
    },
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_ed72ed376c928b276dc5421919ade4846342b28588cd3722c2fe6c0e270ad0c7"
   },
   {
    "id": "lansing8133",
@@ -1284,7 +1299,8 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_9660543d161e0db0ee32ba57fe846deceaa660f2d095be0530278c494602cf62"
   },
   {
    "id": "d1206",
@@ -1322,7 +1338,8 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_6dfe3eed5e680fc737d6c8d7c236e43a760a39ea457d8ddafa8dcb7676a59f9f"
   },
   {
    "id": "d1232",
@@ -1360,7 +1377,8 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_fe4bdf8f9e67344c4dc253c2a5dbff58d6bcd323e1c8c56946c23d24c631404e"
   },
   {
    "id": "d1202",
@@ -1401,7 +1419,8 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_ae246719c49f57e1aed9b6679bd23e8ea5ab28eb371155ce946cf4f60329fe02"
   },
   {
    "id": "d1241",
@@ -1443,7 +1462,8 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_cb7c24bc2afe5d2dfea017ab986f7adb57b0c46617cd251ef5fb853087cbd85d"
   },
   {
    "id": "d1236",
@@ -1481,7 +1501,8 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_56f630de4a3d1afcb35d28f4b2e1605b3cbdc26fbbaee1b0bdc66abee90e603b"
   },
   {
    "id": "d1307",
@@ -1522,7 +1543,8 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_b9daf1165173791c703ccb75e951e073f4cd1017583b44ef4a7c5c7d8c118a4c"
   },
   {
    "id": "d1310",
@@ -1562,7 +1584,8 @@
     "text": "One-time award."
    },
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_b3cc821af2990e070dfdff32da6cbfc02b729f5237c62275ce234de456afd10d"
   },
   {
    "id": "d1234",
@@ -1603,7 +1626,8 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_a83fc8bab4c17b0219f332a4e6813791ea3c031e383e3a032f5e7fbe2432eb26"
   },
   {
    "id": "d1210",
@@ -1644,7 +1668,8 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_e9f6b133c34fe862fda8507e8d3a7e6464d023062d680e2fc3bacb6cdf69aa4c"
   },
   {
    "id": "d1240",
@@ -1682,7 +1707,8 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_685e251b1db0a5b10c8f8edf014e7e5418c98580741ce0c4741a8a5c9a7df371"
   },
   {
    "id": "d1204",
@@ -1720,7 +1746,8 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_933ea1c7399020e7657a4f03ef1fc9baf3e5875cb33e7532857b3a44a63fab61"
   },
   {
    "id": "d1247",
@@ -1758,7 +1785,8 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_2c00d21e6d59021f0f3bf0a0b73f8a5b566a0e196214eb98a57f3f0d81103a3b"
   },
   {
    "id": "d1209",
@@ -1796,7 +1824,8 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_9a984354e89935b2084871c5d2384d0e4ea57cac2833784b8b772cdad4f3f7ee"
   },
   {
    "id": "d1213",
@@ -1837,7 +1866,8 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_b64bea3eabed6bd0797057a3cea157a373d7a524d153f0274a1d9fe8822a51ab"
   },
   {
    "id": "d1198",
@@ -1875,7 +1905,8 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_fe54f788797b22a6b0803758625380780d76fc9b486214d6b34cc4ad88409bc5"
   },
   {
    "id": "d1208",
@@ -1913,7 +1944,8 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_c93767e5d13acc8222831990e0b59b2f744fbfc12fb484081ea4cabe9d7099bb"
   },
   {
    "id": "d1242",
@@ -1951,7 +1983,8 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_cc80a11aa3847e23277097b34d79103e7d6a8932b458f83123e2fa368d2c8c38"
   },
   {
    "id": "d1203",
@@ -1991,7 +2024,8 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_40b3a97ffecabeafefd81914ae0dde97e4a3332273bb8d4a94e66590280794fb"
   },
   {
    "id": "d1246",
@@ -2030,7 +2064,8 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_80d11992d7e43d0a65beee60a4d5f06e35e2aad30def775a7288411f3b626a02"
   },
   {
    "id": "d1201",
@@ -2068,7 +2103,8 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_f7a5b4925142f0bc2dc216046dc2cbb9ff5ac0ce1597458366bbb8eccb00a220"
   },
   {
    "id": "d1212",
@@ -2105,7 +2141,8 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_aa2e372a487258ada06fb3383751ba280971433a5612e49047b8a1f74c7444dd"
   },
   {
    "id": "d1231",
@@ -2146,7 +2183,8 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_1d5affc39c664dba48f435bddb5a57c5986509617c31403089cfdf60f90ce724"
   },
   {
    "id": "cpcc11542",
@@ -2172,7 +2210,8 @@
     "kind": "conditional",
     "text": "Renewable while requirements are met."
    },
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_b301c72b7505c483ca4926add5eb3bd07ec43a80e1ee57000c5eabbb2cd59b2c"
   },
   {
    "id": "d1207",
@@ -2214,7 +2253,8 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_b5642e2057d570235b8e9c98ed713d9581a620d095b858bcd16824c943755a45"
   },
   {
    "id": "d1233",
@@ -2255,7 +2295,8 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_235a398000ce5641aa63f451b84c63e45a0b96954af88e2802818cb50e0787f3"
   },
   {
    "id": "d1199",
@@ -2288,7 +2329,8 @@
     "hs"
    ],
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_4de101e717144d3ca8a712901a9e01a50dbf217fb64c612e695c3dca96a9be9e"
   },
   {
    "id": "d1235",
@@ -2326,7 +2368,8 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_75e0d18d7873d9da970029384d3635e5e7e2a36036d29f4f376b9ba632543efc"
   },
   {
    "id": "uccs6465",
@@ -2351,7 +2394,8 @@
     "ug",
     "gr"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_47aafa5a931bb414f0216c6f53821cbb973f751b84a30eeb3d49daf8c8bb1fe5"
   },
   {
    "id": "uccs6550",
@@ -2375,7 +2419,8 @@
    "levels": [
     "ug"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_d373cbaf0ae1dd8fb917932b51fca6b8030f29eefecebeb5c5ce6d0d8b22b4a3"
   },
   {
    "id": "uccs6432",
@@ -2400,7 +2445,8 @@
     "ug",
     "gr"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_7637d919446bde392448c96604658ad8775585c47e039f34dae04dd0603f67dd"
   },
   {
    "id": "uccs6542",
@@ -2425,7 +2471,8 @@
     "ug",
     "gr"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_02a4fc0d9656577d27f0f43736841eb8544605af4afaf382de6b3fd82ac9b30b"
   },
   {
    "id": "uccs6274",
@@ -2442,7 +2489,8 @@
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_5ced423f3230fe326a1966d8f391d7f2368fb40a5b69dbdb6b2c3ba41499e352"
   },
   {
    "id": "uccs6243",
@@ -2465,7 +2513,8 @@
    "levels": [
     "ug"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_6f1df9fc8d939f638be5fe381135b4ac746941d4c52c8a73f517aa70bc238cd3"
   },
   {
    "id": "uccs6303",
@@ -2493,7 +2542,8 @@
     "kind": "once",
     "text": "No automatic renewal. Check the rules for reapplying."
    },
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_19401762c180896ec4c716b6da584f4d3c1dd4280caf86f945a0fccd8238d23d"
   },
   {
    "id": "uccs6471",
@@ -2517,7 +2567,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_73bc71e2536ac9a392b5feba85abcac3c38a777e7da21c8c977c6d215780bcd7"
   },
   {
    "id": "uccs6240",
@@ -2535,7 +2586,8 @@
    "sensitive": false,
    "portalLogin": true,
    "group": "uccs-general",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_7de970806cf402de130c1066cac21f8109dc817ef24cd2ff2f88b2a168633878"
   },
   {
    "id": "towson10746",
@@ -2556,7 +2608,8 @@
    "extras": [
     "Complete the Theater Arts departmental application"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_0d25e4301b0de1fd00030f888528a2ab54c0693d89cbf8ec9d814b67f1adc35b"
   },
   {
    "id": "towson10542",
@@ -2577,7 +2630,8 @@
    "extras": [
     "Complete the Theater Arts departmental application"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_31599a63a0c38102957a5909eec9396082fbb83ad1fdcab5dbbf51c5e28a6d6a"
   },
   {
    "id": "towson10545",
@@ -2601,7 +2655,8 @@
    "extras": [
     "Complete the Theater Arts departmental application"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_8764a6e88e87b340b4fc03e7cc99e8ed77608b7e770a3f4f1fa32e40503f5282"
   },
   {
    "id": "msstate95939",
@@ -2621,7 +2676,8 @@
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_9c6c8188af88855eb82201e1800bcdb12191bb0c8f3e6bd3e51e35f802741c73"
   },
   {
    "id": "msstate93342",
@@ -2641,7 +2697,8 @@
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_2228ad2ec39f4cfc09ffca371c913321461d15a9317ab6faa2bbc0478711b8a9"
   },
   {
    "id": "msstate96613",
@@ -2661,7 +2718,8 @@
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_4489d8388d96ed79ad9261f87b24bb8532f0cbb813c7acdc5e688fb34487dcc0"
   },
   {
    "id": "towson10438",
@@ -2681,7 +2739,8 @@
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_d6c6784f286a7229e6a13159c171ed75da106e0f554710b2deb7424eb916ba15"
   },
   {
    "id": "towson10651",
@@ -2709,7 +2768,8 @@
     "kind": "required",
     "maxWords": 500
    },
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_342e2ce05194fe1e14bb596c4a5985a1041e3609ff02af626d539ac2aec15d84"
   },
   {
    "id": "towson10855",
@@ -2726,7 +2786,8 @@
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_0979aa2e86f9ef8e5a089f0b487e822ee3e738ded99406f28ba2a06a5ed4a981"
   },
   {
    "id": "towson10682",
@@ -2743,7 +2804,8 @@
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_0c7360ae1d2e91409fcbf6beeadeebca32ab0c03f72b9f01ef1e3ee49b716dcc"
   },
   {
    "id": "macomb10302",
@@ -2767,7 +2829,8 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_f308880650d42ff9bebcb2e4300659b2b699f34739597fc9d66faa6b68149afd"
   },
   {
    "id": "macomb10021",
@@ -2791,7 +2854,8 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_21db109b90a60b6f6582ca295dc6e49a7cd85efeeee4ae21746709c12b03ac1c"
   },
   {
    "id": "macomb10007",
@@ -2815,7 +2879,8 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_e77196e73e38605f972978059b73f9100e28fd73d00de5fbe87da22c75c0c355"
   },
   {
    "id": "macomb9903",
@@ -2839,7 +2904,8 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_9246d5621a61668d20ed05dac212a65c447a693085f5c8da5ff296e9e22f7413"
   },
   {
    "id": "macomb10087",
@@ -2868,7 +2934,8 @@
     "minWords": 250,
     "maxWords": 250
    },
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_64955c93660c76ab7190d55b44c6f141c81d4be7af41247ef8486a8d48fab7d2"
   },
   {
    "id": "macomb10060",
@@ -2896,7 +2963,8 @@
     "minWords": 250,
     "maxWords": 250
    },
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_eda9ca72b9b1ca168be03ce7abbb309ebc644703be5172d4fb50233c9ac9a831"
   },
   {
    "id": "macomb10165",
@@ -2920,7 +2988,8 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_359f8df79549ba7931cf7d330eddc56243e9da7116d0b1bd6eecbadaf9818f45"
   },
   {
    "id": "waub3755",
@@ -2944,7 +3013,8 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_20f9b904353734ecef5920602f917ae8f4c429164676abca5a4105cb83217a0b"
   },
   {
    "id": "waub3577",
@@ -2968,7 +3038,8 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_ab43bacaea56245363182d528546bd73f8210518f57061cd1593926610eb2646"
   },
   {
    "id": "waub3734",
@@ -2992,7 +3063,8 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_0a0389e0e68c70f07a5d5d9eb8b13bd8d76a4a37b8b35440b2b98a3a7a3a97b4"
   },
   {
    "id": "waub3766",
@@ -3016,7 +3088,8 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_1c80e8cfa09b721dfd2a84e5a07f6c3f62e4ea47fb8f56a1b591f2e19f7422a1"
   },
   {
    "id": "waub3606",
@@ -3040,7 +3113,8 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_58a65cd60469a9787aa4bbe4799d778687e0c2e51668cb6c1f4b2747870992e6"
   },
   {
    "id": "waub3549",
@@ -3064,7 +3138,8 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_0891f92bf2625ec352b66fc53da1137484c050098c505fc396dfd4603c42425f"
   },
   {
    "id": "waub3644",
@@ -3088,7 +3163,8 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_b183825d87358c812435c82bdc899b07108eb27eb30b481dcebb6428345b2d4d"
   },
   {
    "id": "waub3758",
@@ -3112,7 +3188,8 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_9f14c346fbaa5beca6a2f286303a6e06d03f5027f4cb5bc82b4544531e4a32ea"
   },
   {
    "id": "waub3735",
@@ -3135,7 +3212,8 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_1eb78900f7136c5e8940c417b2017e2261c35001136402c20e4a51146ca742f5"
   },
   {
    "id": "esa",
@@ -3163,7 +3241,8 @@
    "sensitive": false,
    "region": "US",
    "deadlineAt": "2027-02-01T19:59:00Z",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_e660ee39dea05ff75aca3ca835c27c1b38ad938940be4c91ce27b2ec27348caf"
   },
   {
    "id": "nfb",
@@ -3197,7 +3276,8 @@
    "region": "US",
    "where": "50 states, DC and Puerto Rico",
    "portalLogin": true,
-   "expiresAt": "2026-12-26T17:18:42Z"
+   "expiresAt": "2026-12-26T17:18:42Z",
+   "imageKey": "cover_c113d3c21d562941672f80bac4f390a85ac40f7c20fcb17c5253652721c457fc"
   },
   {
    "id": "ffa",
@@ -3219,7 +3299,8 @@
    "portalUrl": "https://apply.mykaleidoscope.com/program/NationalFFA2627",
    "sensitive": false,
    "region": "US",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_24b3f7975fb54e9adfdd41ac7daf56fd9b7dedb2b3c79491aa03ca8da5d0502a"
   },
   {
    "id": "dcf-0",
@@ -3246,7 +3327,8 @@
     "kind": "required"
    },
    "group": "dcf-undergraduate",
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_460e61faea4a91441ecc159fad694c9edebdcb3c9b99d09aecea71589813a19c"
   },
   {
    "id": "dcf-1",
@@ -3273,7 +3355,8 @@
    "levels": [
     "ug"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_bc9199224ffb9891b23bbe5d2f3052d96d08f8fe6030867127652588c776e3fd"
   },
   {
    "id": "dcf-73",
@@ -3297,7 +3380,8 @@
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "group": "dcf-postgraduate",
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_48a49d2421e195b3f9d35521b27f1f07f212f9c17a389068cca9375eeb5fe71e"
   },
   {
    "id": "dcf-44",
@@ -3324,7 +3408,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_f17c468f53042e08f2087f17c6107f0b9a1e3afcef56b95301ac0a38c46b0751"
   },
   {
    "id": "dcf-68",
@@ -3348,7 +3433,8 @@
    "levels": [
     "gr"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_18180e5a87eae73a5fc33d3527def5918588ad47553361c1146d08ed27862153"
   },
   {
    "id": "dcf-36",
@@ -3375,7 +3461,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_ae63a9011faa020ce476121c74db1d62c263288dac8750f1b4733446e7769413"
   },
   {
    "id": "dcf-14",
@@ -3399,7 +3486,8 @@
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "group": "dcf-undergraduate",
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_42cbd076d61c5f6160530b7652370b8d3199a2113c77f56833112d38bd8dde99"
   },
   {
    "id": "dcf-16",
@@ -3426,7 +3514,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_41a65176a0d92d57b2fa4303b4248d2a9ec8ff8559f7dd90cc7c68fb1a2d32f0"
   },
   {
    "id": "dcf-46",
@@ -3453,7 +3542,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_54f2f9313f04fd097c3ef6de1acc53ab69cfbe1b9340508d2f08a868aa051680"
   },
   {
    "id": "dcf-8",
@@ -3477,7 +3567,8 @@
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "group": "dcf-undergraduate",
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_f89c800b503663331464fa9cfc5b64e5759b4402ccb3cec6333db9097e1c442f"
   },
   {
    "id": "dcf-28",
@@ -3501,7 +3592,8 @@
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "group": "dcf-undergraduate",
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_8fee337f8e3274a980734a049a088537ff3fd468772021534eaba88849c2940c"
   },
   {
    "id": "dcf-49",
@@ -3528,7 +3620,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_82778c589b86eb382b74405462bd935b005fb18148e2c302a77f1b60b7bb1ee5"
   },
   {
    "id": "dcf-7",
@@ -3555,7 +3648,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_2fad3123b4b096b286fc5a579dab41c8459eab9a0254b9ad7051686bcfb6258f"
   },
   {
    "id": "dcf-17",
@@ -3582,7 +3676,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_ccba47e8075a8e7efa9d44ec23ee9de8effc67fcbff08c4f52dd71ba3e926523"
   },
   {
    "id": "dcf-50",
@@ -3609,7 +3704,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_1b720d0066f508f0ae4eba7c20baa48ae13ad3d6a2e67bb0f9d0425558388138"
   },
   {
    "id": "dcf-63",
@@ -3636,7 +3732,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_95c747eeebf770d67831e994a1e4a6b03b531f2eed9222a0ab80ae6dd4159d7c"
   },
   {
    "id": "dcf-10",
@@ -3664,7 +3761,8 @@
     "hs",
     "ug"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_63f527dfb87e8f9e56ec33dffcee35264079f9e563a8287487fecc5a79ba8b74"
   },
   {
    "id": "dcf-67",
@@ -3691,7 +3789,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_51621503bf9723bff4e8eedceeb3215bd030d6f369be83714452b3c9c1ff16cf"
   },
   {
    "id": "dcf-29",
@@ -3718,7 +3817,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_6843c0d7e2acec80716c952235680a46fd14b2f5a8012408fadd06a12bb94fd1"
   },
   {
    "id": "dcf-4",
@@ -3748,7 +3848,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_e9d0d2605bb41af4fad49bb91b5a7d59940f120eeeb4398ed65af1e9cd34d00d"
   },
   {
    "id": "dcf-5",
@@ -3775,7 +3876,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_3d8639217a0c9c0d4c12b04731220f4182fb88c8a2b2236df709e1ddc51d8492"
   },
   {
    "id": "dcf-71",
@@ -3802,7 +3904,8 @@
    "levels": [
     "gr"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_2c66fddfcd4cd7279b202c3a7053d1ac0a0e93f85601cbc0ec045cb5b51744af"
   },
   {
    "id": "dcf-65",
@@ -3829,7 +3932,8 @@
    "levels": [
     "ug"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_23528b720337473edd4a02d73dfbd2a2463185231d25545889cc57b4ac8268b7"
   },
   {
    "id": "dcf-24",
@@ -3859,7 +3963,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_9199ede5bc5cf942f005b427b4754a5c3297afba17efd642a0751967c9e3bd9e"
   },
   {
    "id": "dcf-30",
@@ -3886,7 +3991,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_f41e3e644bdd2766c16f95c040021c473508d791fe7f911a0239903b0484c5bc"
   },
   {
    "id": "dcf-51",
@@ -3916,7 +4022,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_1da8abb00919312065373ae5b827526f97b089f07a138af70ec3264fc95c54e5"
   },
   {
    "id": "dcf-31",
@@ -3943,7 +4050,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_9b9866e3faf7222b7939e4a03ff5a72461e43d8887d1b71c1999ea47c560d360"
   },
   {
    "id": "dcf-76",
@@ -3967,7 +4075,8 @@
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "group": "dcf-trades",
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_29aeafec3efb48902f64ea493a5e54ddb7c3611d255d66713003ca90d9be1318"
   },
   {
    "id": "dcf-54",
@@ -3994,7 +4103,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_fa59ff7aaef40e90e43b79e25ccccac06268f5c8fcc740400424f92ac0c57507"
   },
   {
    "id": "dcf-52",
@@ -4021,7 +4131,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_a337d7dacae9a15e069a3adb6d21045df15f49cb2437948f3973d1a21cf5a305"
   },
   {
    "id": "dcf-53",
@@ -4048,7 +4159,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_92f60c5ea2730168dfa40cdf0a6ab77447ea9d6cb57b0b80721926c7f1eb703a"
   },
   {
    "id": "dcf-43",
@@ -4078,7 +4190,8 @@
    "levels": [
     "ug"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_c481a3cd7f824c58a23c6c48143529e93744f476fdbf621dec58cc2c15809936"
   },
   {
    "id": "dcf-57",
@@ -4105,7 +4218,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_d8b25d0b3834843209845f07789926c45182a808940fafafc1ee347d3411a858"
   },
   {
    "id": "dcf-37",
@@ -4132,7 +4246,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_c8b0b3b7854c8cbb4c493594a17779b0477b685214aa278bece1c23249f3a922"
   },
   {
    "id": "dcf-26",
@@ -4159,7 +4274,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_67665531af2eab0ffb048501b605ea17e0f8d85a0203025c0d3d0917150b7542"
   },
   {
    "id": "dcf-55",
@@ -4189,7 +4305,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_05b3aa20b370576f49cbcd19be818ec892bcc50699e7bb42d2f08dc80d0b06f7"
   },
   {
    "id": "dcf-19",
@@ -4219,7 +4336,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_d6e5c51f5338cac772495366401b7bc0ad2733461882140c84ec9711afe52074"
   },
   {
    "id": "dcf-40",
@@ -4246,7 +4364,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_bdf744d53f7b9ad2634a26ed958ca33032d8f450340eacd6f3ed0c9a6fc60c3d"
   },
   {
    "id": "dcf-45",
@@ -4273,7 +4392,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_e202ca9d70a04c9f67e72133b142f1f58fc6d18b91319c01acfd4f74c9340ea1"
   },
   {
    "id": "dcf-38",
@@ -4300,7 +4420,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_2c0674aac60ae0042641bdb5b52e1eb9f43b4b8184d5693155dbb6877156fa39"
   },
   {
    "id": "dcf-62",
@@ -4327,7 +4448,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_2a4c0d22969f3a8b750a6c8403651cd80d8e69b31c1f6606ac3521c03a847f2a"
   },
   {
    "id": "dcf-61",
@@ -4351,7 +4473,8 @@
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "group": "dcf-undergraduate",
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_eb416f99ab17acd82a3d4d7b3bdb3cd8473442a0303beead460618ae3e738048"
   },
   {
    "id": "dcf-23",
@@ -4378,7 +4501,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_3c1cfb292e43777d9baf815e63d81c4c6edfc6307109621da09a163e6d960049"
   },
   {
    "id": "dcf-20",
@@ -4408,7 +4532,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_d1f68ea7c609d790f0baa035fcca4dd3d6456d6c9603c486c1364da2ec838377"
   },
   {
    "id": "dcf-32",
@@ -4432,7 +4557,8 @@
     "text": "Up to four years. Check continuing eligibility with the foundation."
    },
    "group": "dcf-undergraduate",
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_d132e68c8d804beb82ddf7edcf9ab573ede2f06827397d88838e22cdfa4764e9"
   },
   {
    "id": "dcf-6",
@@ -4459,7 +4585,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_1feaa1b9e3747ac3db69cd1759ef0b09344c8b907afca1411a947750e8710625"
   },
   {
    "id": "dcf-34",
@@ -4486,7 +4613,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_955b6b036907c433c6862d38f0fd02f078829c9a47ad4100dbcacc1fdaef2b17"
   },
   {
    "id": "dcf-77",
@@ -4510,7 +4638,8 @@
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "group": "dcf-trades",
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_01f73f13c85d76564f8f85f84c73f46f009ba0f7c779aac1d7835becf67eaf4b"
   },
   {
    "id": "dcf-66",
@@ -4540,7 +4669,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_19e974577db583bc6c29f73aa0a9286c3a4b04f03f2623939fa2de91fa09eb98"
   },
   {
    "id": "dcf-12",
@@ -4564,7 +4694,8 @@
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "group": "dcf-undergraduate",
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_51c5c7d23bf80d9d0d851b17e5f082cea29c7c529af72af994238e68378a1ca0"
   },
   {
    "id": "dcf-56",
@@ -4588,7 +4719,8 @@
     "text": "Up to four years. Check continuing eligibility with the foundation."
    },
    "group": "dcf-undergraduate",
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_6f0e63e892767e6a8cf6d6f4b73158bb890e1529b808fbc25d7e1b316338af4c"
   },
   {
    "id": "dcf-70",
@@ -4618,7 +4750,8 @@
    "levels": [
     "gr"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_e55a727d27f2d805894516d4526c1b91d4ff567852a859c0eb2ec3606d0929f7"
   },
   {
    "id": "dcf-69",
@@ -4645,7 +4778,8 @@
    "levels": [
     "gr"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_9b808adc2b39cd25bc7460c6c60f2be9ac4238a722ef19a2b054604b9fcc81a4"
   },
   {
    "id": "dcf-35",
@@ -4672,7 +4806,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_a98585e0306ae684e61235e17506b43cbfa964869c5b5ccc73451c72e7b28f19"
   },
   {
    "id": "dcf-58",
@@ -4699,7 +4834,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_2bf7da7ce945771eca1c1b1841d85a8cf27b12240697dfaab6b0244cdd65b84f"
   },
   {
    "id": "dcf-42",
@@ -4726,7 +4862,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_652233e9e97930f0c02a44cc2ae2622bd24d0fa60a029972dfbb1d71530f0e91"
   },
   {
    "id": "dcf-3",
@@ -4750,7 +4887,8 @@
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "group": "dcf-undergraduate",
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_e4aa7fab281173f537519797af3d06629736be55430e7b0e2399683cb6637872"
   },
   {
    "id": "dcf-60",
@@ -4777,7 +4915,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_7b3d78e503aaf012cb957b53d90391b1071b01a7f763af28686554839a74a13d"
   },
   {
    "id": "dcf-27",
@@ -4801,7 +4940,8 @@
     "text": "Up to four years. Check continuing eligibility with the foundation."
    },
    "group": "dcf-undergraduate",
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_c910d98c756616eda877ffe18e88f3f329ffab6fff70bda97ed884b2479e3d13"
   },
   {
    "id": "dcf-25",
@@ -4828,7 +4968,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_52d3ee88ca947481c891719d61dec6c17b7af70e12243179fc9995f4919faf90"
   },
   {
    "id": "dcf-72",
@@ -4855,7 +4996,8 @@
    "levels": [
     "gr"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_a4812c202ebe7fb321efbdb8a30054fa5524efc5ee6ef1c75b3f36df5d8e9381"
   },
   {
    "id": "dcf-64",
@@ -4885,7 +5027,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_faf85eb9c77900f93c5433cdcef69c66b44f9bb80354c430d169f522ad600cdf"
   },
   {
    "id": "dcf-13",
@@ -4913,7 +5056,8 @@
     "cc",
     "ug"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_766e8ba97af25a4d4c5eec6ee33e55cd92fb2017c700e9b7f332e91d5886de85"
   },
   {
    "id": "dcf-22",
@@ -4940,7 +5084,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_9ed62c8a4190f3d3429e4af2e11ad96333455d7ff0176b6bb5d1549b30725639"
   },
   {
    "id": "dcf-41",
@@ -4968,7 +5113,8 @@
     "hs",
     "ug"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_5d715f03c55f4650ef897eddec877e808c891ac207fc999c763884dd651c177d"
   },
   {
    "id": "dcf-47",
@@ -4995,7 +5141,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_c10e152f1174e485f3809221ddabe0a2a5b903e732184324efc442c266e2f8b7"
   },
   {
    "id": "dcf-21",
@@ -5022,7 +5169,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_7a34d060a2f907f477169788e609f10fbb1e75760f975047195cd545712c04de"
   },
   {
    "id": "dcf-59",
@@ -5049,7 +5197,8 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_6af4eb4442f337fa743a30437c3cf79fe0949578e1d8d230af40e419dd380d82"
   },
   {
    "id": "pattillman",
@@ -5085,7 +5234,8 @@
     "text": "A 3.0 GPA is required for renewal consideration. Check continuing commitments."
    },
    "region": "US",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_eb7ca59dbe438ddfac7cd3b4c6fa98c64de20f4837e37bfc338b4056caab5489"
   },
   {
    "id": "fisher",
@@ -5131,7 +5281,8 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-11T04:59:00Z",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_f04908ed9e4732adace85dd2b1899bd383ac964400b3aeb8a5c2565bad595836"
   },
   {
    "id": "dell",
@@ -5156,7 +5307,8 @@
    "region": "TX",
    "where": "Texas",
    "portalUrl": "https://apply.dellscholars.org/Eligibility/Quiz",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_31472fecd1aae07568ae29d35ee020910ebed23d8616955d1600d4b631a95edc"
   },
   {
    "id": "waub3526",
@@ -5180,7 +5332,8 @@
    "awardMax": 2500,
    "award": "$2,500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_4d752939fca1cce5d16e4afa089deb9c3ee1ab6a81b74cac076d487b31d47125"
   },
   {
    "id": "waub3630",
@@ -5193,7 +5346,7 @@
    "eligibility": [
     "Students participating in TRIO Student Support Services."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -5204,7 +5357,8 @@
    "awardMax": 2000,
    "award": "$2,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_12679c48c1126bac4989d43ca80061c31fc697c33bdb688df2d16b38104fb57b"
   },
   {
    "id": "waub3602",
@@ -5217,7 +5371,7 @@
    "eligibility": [
     "Single or pregnant mothers aged 18–24 with children aged 0–4 and a GPA of at least 2.0. TRIO participation and financial need receive preference."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5228,7 +5382,8 @@
    "awardMax": 1650,
    "award": "$1,650.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_5736ca7ddce74ae2451093fa4471f3fcb95bfca50a1cef3a4966f0dc84779c47"
   },
   {
    "id": "waub3627",
@@ -5241,7 +5396,7 @@
    "eligibility": [
     "Automotive technology or auto body repair students who graduated from Kaneland High, belong to the Elburn Leo Club or have a parent or grandparent in the Elburn Lions Club."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -5252,7 +5407,8 @@
    "awardMax": 1500,
    "award": "$1,500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_2af3f2b4b1c5ff6ddd1c588afd039f5c940ac93faa41dc6d3e10a9337029d89e"
   },
   {
    "id": "waub3519",
@@ -5276,7 +5432,8 @@
    "awardMax": 1250,
    "award": "$1,250.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_0486e35c9e2190cab7ed4de802b934a04f693b70a3006bcfddd107430b5525b6"
   },
   {
    "id": "waub3592",
@@ -5289,7 +5446,7 @@
    "eligibility": [
     "Returning U.S. citizens living in DuPage, Kane or Kendall County with financial need, a 2.75 GPA and the first nursing year completed by May. Single mothers receive preference."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5300,7 +5457,8 @@
    "awardMax": 1250,
    "award": "$1,250.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_735c11951ea30c0ea1a9b4c53d31e30b6c1abd037b78cf97cccd217d6a073a92"
   },
   {
    "id": "waub3675",
@@ -5313,7 +5471,7 @@
    "eligibility": [
     "Returning Latinx students with financial need and a GPA of 2.5 or higher. Extracurricular participation is preferred."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5324,7 +5482,8 @@
    "awardMax": 1250,
    "award": "$1,250.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_b7ae5007a8869e764dd3719c71489685147c1098f04504549332c3925ee0842e"
   },
   {
    "id": "waub3617",
@@ -5337,7 +5496,7 @@
    "eligibility": [
     "Students with financial need who are deaf, hard of hearing or have a physical disability."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5348,7 +5507,8 @@
    "awardMax": 1200,
    "award": "$1,200.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_f68985044b04f03400dca61a9808471e17b9035832234bdcd59f18671e1086c9"
   },
   {
    "id": "waub3550",
@@ -5371,7 +5531,8 @@
    "awardMin": 1200,
    "awardMax": 1200,
    "award": "$1,200.00",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_e2fd7bb907e08f0fca1464b5819854cd77714d9a16229c9582dead2cf37513b8"
   },
   {
    "id": "waub3635",
@@ -5384,7 +5545,7 @@
    "eligibility": [
     "Aurora residents who demonstrate financial need."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5395,7 +5556,8 @@
    "awardMax": 1100,
    "award": "$1,100.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_774d70ccbc0160a21db90477cd3ce48fd5fb30ec0f6c33830850bcea0e7ec520"
   },
   {
    "id": "waub3739",
@@ -5408,7 +5570,7 @@
    "eligibility": [
     "A GPA of 2.5 or higher is required. Preference goes to manufacturing majors and students with an interest in horticulture."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -5419,7 +5581,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_df32377de278acfbd98bffcb3326e9acbbfc0f21207c8274c6ec1d4ce06dd151"
   },
   {
    "id": "waub3555",
@@ -5443,7 +5606,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_014674aae3678e1b396b98de4464875a6ff625a84763f0f607bce8fa8cd5da31"
   },
   {
    "id": "uccs6543",
@@ -5467,7 +5631,8 @@
    "awardMax": 10000,
    "award": "$10,000.00",
    "group": "uccs-general",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_8e52da87b4408978b8a909eb353cee6784c3c7c134d295fdbe780ba9eb620180"
   },
   {
    "id": "uccs6407",
@@ -5491,7 +5656,8 @@
    "awardMin": 10000,
    "awardMax": 10000,
    "award": "$10,000.00",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_4e054f5231bd9c4ab7edd333aac81a7a303b08b67cf8acb8fe2ce34ca0e9eff4"
   },
   {
    "id": "uccs6493",
@@ -5512,7 +5678,8 @@
    "awardMax": 5000,
    "award": "$5,000.00",
    "group": "uccs-general",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_4d723f286a46d25ce5068add8340c988ac2436bf3b7e23de6bcd5da65f8b601a"
   },
   {
    "id": "uccs6378",
@@ -5536,7 +5703,8 @@
    "awardMax": 5000,
    "award": "$5,000.00",
    "group": "uccs-general",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_94c2d30a76865a025332ab337069c69d1871e1297d066b44cbea58c3e870bda9"
   },
   {
    "id": "uccs6445",
@@ -5560,7 +5728,8 @@
    },
    "award": "up to $20,000 over a four-year period if renewal criteria are met",
    "group": "uccs-general",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_a72b313da0fb60c7298345e66d4407168c9147b4f90f214482c0897d5f04a450"
   },
   {
    "id": "uccs6524",
@@ -5588,7 +5757,8 @@
    "awardMax": 5000,
    "award": "$5,000.00",
    "group": "uccs-general",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_f137f637cbc543a53b688760fedde2be228228849edcca5532dae0417a174211"
   },
   {
    "id": "uccs6325",
@@ -5608,7 +5778,8 @@
    "awardMin": 5000,
    "awardMax": 5000,
    "award": "$5,000.00",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_78e2f61536d56d1c51af010598772515281906810a6fd0795e2dfaf0494d0cb9"
   },
   {
    "id": "uccs6331",
@@ -5635,7 +5806,8 @@
    "awardMin": 4000,
    "awardMax": 4000,
    "award": "$4,000.00",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_a8e2ee075e4609efc5182fb9e0cd0492b902dd33d62ab5c717d9db2623624631"
   },
   {
    "id": "uccs6526",
@@ -5660,7 +5832,8 @@
    "awardMax": 3000,
    "award": "Typical awards range from $1,000 to $3,000",
    "group": "uccs-general",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_f53c397b9e12f38af77b93131483e72b3fd63642fdce80dff561092b14fd5910"
   },
   {
    "id": "uccs6241",
@@ -5681,7 +5854,8 @@
    "awardMax": 2500,
    "award": "$2,500.00",
    "group": "uccs-general",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_81b5f639da49c612639bc10aca74cfdec12aec0ebd8d3a69058c9c132f42ad24"
   },
   {
    "id": "uccs6551",
@@ -5704,7 +5878,8 @@
    "awardMin": 2500,
    "awardMax": 2500,
    "award": "$2,500.00",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_87620653b67ce72705d030acd46e1538f5128787fde3bbdf0f1a1c022dd0bf43"
   },
   {
    "id": "waub3528",
@@ -5728,7 +5903,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_d9812d16cd81f826877c7f635923c467cf95d3f16d8ab53a63e6121d54fa8b36"
   },
   {
    "id": "waub3527",
@@ -5752,7 +5928,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_6008a013a67f3b445490793785dcf541dd523ee60c111974ff96e46f278d1898"
   },
   {
    "id": "waub3525",
@@ -5776,7 +5953,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_5645e21c372d26d8650bb0a99e2b801ad8a1bba6ccf1e18799299369c1e0d2a8"
   },
   {
    "id": "waub3559",
@@ -5789,7 +5967,7 @@
    "eligibility": [
     "Returning women from Aurora majoring in communications, English or education."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5800,7 +5978,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_811594841055f9f0a5bfebff494f7cf8724a81e3ac6b1a72a3cf808152c6aaa1"
   },
   {
    "id": "waub3705",
@@ -5813,7 +5992,7 @@
    "eligibility": [
     "Graduating seniors from an Aurora high school entering Waubonsee as new students."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -5825,7 +6004,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_760238a42b6c370d8bcb51f518facf9855849448ef615566872a77ff2c040b84"
   },
   {
    "id": "waub3666",
@@ -5838,7 +6018,7 @@
    "eligibility": [
     "Kendall County residents with at least a 2.5 GPA."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -5849,7 +6029,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_cec8293c2c35fba4dfb79d062df3a273e5b93b76d5c1ab0f2b96b13dc58da87e"
   },
   {
    "id": "waub3875",
@@ -5862,7 +6043,7 @@
    "eligibility": [
     "Business or education majors. East Aurora and Aurora Central Catholic graduates receive preference."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -5873,7 +6054,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_abf2e9d84fcdcf89f898eaec63a16f04daaa9d87758b0476b9d0bbf741603e02"
   },
   {
    "id": "waub3517",
@@ -5897,7 +6079,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_187fc3bfc4f906181fcb699b3825705c41a176b2778a6d00945b2cd10659e9da"
   },
   {
    "id": "waub3611",
@@ -5910,7 +6093,7 @@
    "eligibility": [
     "Returning full-time business students who are U.S. citizens, have a 3.0 GPA and financial need, and plan a four-year transfer."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5921,7 +6104,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_e7cb583f2bfdb0d1a4964f33b5fee32a5b2838a340ec40a8cf4d7aac2ca8689b"
   },
   {
    "id": "waub3629",
@@ -5934,7 +6118,7 @@
    "eligibility": [
     "Nursing majors with financial need and at least a 2.5 GPA."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5945,7 +6129,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_4a768a60b2e54bb9a26616035dd6cb1f35dd77598078c7630c375d2c0538449f"
   },
   {
    "id": "waub3641",
@@ -5958,7 +6143,7 @@
    "eligibility": [
     "Career and technical education students supporting dependent children and demonstrating need."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5969,7 +6154,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_898d0a669d1944601220f8b323d41c631a5e1b3ac10afab89c28f40c4550b476"
   },
   {
    "id": "waub3603",
@@ -5982,7 +6168,7 @@
    "eligibility": [
     "English or communications majors."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -5993,7 +6179,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_dca1b5336e84634647e006e51dd8724bd6d9fb5e064a250f5bdcb59286d6e01f"
   },
   {
    "id": "uccs6341",
@@ -6013,7 +6200,8 @@
    "awardMin": 2500,
    "awardMax": 2500,
    "award": "$2,500.00",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_6e561aa7827cae2a8ceeb746c987e82a84aca98faf5b3a777a9fb9df3e718972"
   },
   {
    "id": "uccs6332",
@@ -6037,7 +6225,8 @@
    "awardMax": 2000,
    "award": "$2,000.00",
    "group": "uccs-general",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_cc07901edcb69825d9e380e6436a12d7975ba1b9a4d4e0a0cb98b56bdb3a919a"
   },
   {
    "id": "uccs6362",
@@ -6057,7 +6246,8 @@
    "awardMin": 2000,
    "awardMax": 2000,
    "award": "$2,000.00",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_83d658ac71bc29a3249943b8659e553296a1b6e06ecac23f9be2d58d96e87e79"
   },
   {
    "id": "uccs6304",
@@ -6084,7 +6274,8 @@
    "awardMin": 1250,
    "awardMax": 1250,
    "award": "$1,250.00",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_85a38b51b36bbb013cd0933f03880e285b64595a833769b09548ca9668a0a50d"
   },
   {
    "id": "uccs6301",
@@ -6097,7 +6288,7 @@
    "eligibility": [
     "Visual Art students in Visual and Performing Arts selected on artistic merit. Women over 30 and applicants with financial need are encouraged."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "renewal": {
@@ -6112,7 +6303,8 @@
    "awardMin": 1000,
    "awardMax": 1000,
    "award": "$1,000.00",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_bec3818074d81b12cc8ee99af7a24ef2ad9aaca96b68d8ece5bfe10b11ff2818"
   },
   {
    "id": "waub3741",
@@ -6136,7 +6328,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-26T18:33:27Z",
+   "imageKey": "cover_3b97349a35089639bdc469f1390ab39bf148afe9aeacca5fed2479f32d13a667"
   },
   {
    "id": "waub3873",
@@ -6165,7 +6358,8 @@
    "awardMin": 1000,
    "awardMax": 1000,
    "award": "$1,000.00",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-26T18:33:27Z",
+   "imageKey": "cover_5e719a95b0d3da0a480cf57ed1ef000fe3f9f8a45879e7c69b62e3e182edbbf1"
   },
   {
    "id": "waub3868",
@@ -6189,7 +6383,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-26T18:33:27Z",
+   "imageKey": "cover_1c4878fb634e8f4fdfad1fb86afe7c41e310a0678e7d7e3ba193ca526ba7076b"
   },
   {
    "id": "waub3859",
@@ -6213,7 +6408,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-26T18:33:27Z",
+   "imageKey": "cover_7243af4cd6061cf4ea1b9bf150143a4fb41c29a9b844770b9a5a54dce053032f"
   },
   {
    "id": "waub3522",
@@ -6226,7 +6422,7 @@
    "eligibility": [
     "Fire science, EMT or paramedic, and law enforcement majors."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6237,7 +6433,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_46b48bb761e461d86d66df76744e6e5982e802546040682a508090ba52212ff7"
   },
   {
    "id": "waub3622",
@@ -6250,7 +6447,7 @@
    "eligibility": [
     "Returning criminal justice students living in the Waubonsee district with at least a 3.0 GPA."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6261,7 +6458,8 @@
    "awardMax": 700,
    "award": "$700.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_78443aed59bcabe1e891aa9fa962c57a8a7e404dd3e33469bda1e8014352b049"
   },
   {
    "id": "waub3530",
@@ -6274,7 +6472,7 @@
    "eligibility": [
     "Single mothers returning to Waubonsee with a GPA of 3.0 or higher."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6285,7 +6483,8 @@
    "awardMax": 600,
    "award": "$600.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_d935fc8e920c4c58c34c0a39963149e80dcd8c6d73c3abe92e1cf111e8872281"
   },
   {
    "id": "waub3775",
@@ -6309,7 +6508,8 @@
    "awardMax": 500,
    "award": "$500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-26T18:33:27Z",
+   "imageKey": "cover_b4c6ae57df13673b4d56a4223893cbe6897059b0918b0903d62e014cf3278315"
   },
   {
    "id": "waub3814",
@@ -6333,7 +6533,8 @@
    "awardMax": 500,
    "award": "$500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-26T18:33:27Z",
+   "imageKey": "cover_b220cec152f9f9cb32b97e3784c5ca2526cfb36058e4e4f8cd701ee7887cba69"
   },
   {
    "id": "waub3532",
@@ -6346,7 +6547,7 @@
    "eligibility": [
     "Returning students planning full-time study and a four-year transfer with at least a 2.5 GPA and participation in student government, clubs or outside groups. Need and student leadership participation are preferred."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6357,7 +6558,8 @@
    "awardMax": 500,
    "award": "$500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_6a6f1d71f963ead52cb7097f44b6d8f42f2541b224085af2ba51cfe530d78efa"
   },
   {
    "id": "waub3589",
@@ -6370,7 +6572,7 @@
    "eligibility": [
     "Students who identify as Hispanic or Latinx and have financial need."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6381,7 +6583,8 @@
    "awardMax": 500,
    "award": "$500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_33d6542f8ed178a8c0c332d990e6a5edf8bf69db2f5289da5087f3b0cf43ef34"
   },
   {
    "id": "waub3557",
@@ -6394,7 +6597,7 @@
    "eligibility": [
     "Women of Latin American or African American descent living in Kendall County and pursuing education or STEM. Preference for a GPA of at least 2.0 and for 10 or more community service hours."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6405,7 +6608,8 @@
    "awardMax": 500,
    "award": "$500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_9c6920b736b96dd83ddd09d34da032e89851ae81fd1db481ca66dfb51f41ee47"
   },
   {
    "id": "waub3610",
@@ -6418,7 +6622,7 @@
    "eligibility": [
     "Engineering or nursing majors planning a transfer to a four-year institution."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6429,7 +6633,8 @@
    "awardMax": 500,
    "award": "$500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_884c829ae548598c6bcaf279841c7dc866f5c5e9a26676d6cd9223bfbe304247"
   },
   {
    "id": "waub3625",
@@ -6453,7 +6658,8 @@
    "awardMax": 500,
    "award": "$500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-26T18:33:27Z",
+   "imageKey": "cover_8ed48dab10fee82a1f0d6480c61fc913c3cb19159b6677e152b0f5d08e9112eb"
   },
   {
    "id": "waub3551",
@@ -6466,7 +6672,7 @@
    "eligibility": [
     "Local district high school seniors graduating or returning Waubonsee students with need and a GPA of at least 2.0. Preference for Black or African American students. Campus service is considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6477,7 +6683,8 @@
    "awardMax": 250,
    "award": "$250.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_85281fa00c000f50e6c9f00ab3310da7ed715f02f709b5424d0ce555f133df3a"
   },
   {
    "id": "lansing8320",
@@ -6490,7 +6697,7 @@
    "eligibility": [
     "District residents with a cumulative GPA of at least 2.5. Financial need is considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6501,7 +6708,8 @@
    "awardMax": 3500,
    "award": "$3,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_611a4d1e1583094f860f1f11b0bb72ad7f05184a0720acce8c321b57d45edcdc"
   },
   {
    "id": "lansing8186",
@@ -6514,7 +6722,7 @@
    "eligibility": [
     "Students in kinesiology, dental, MRI, pre-nursing, health, nursing or EMS with a 2.5 cumulative GPA and six or more credits per semester. Work or volunteer experience preferred."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6525,7 +6733,8 @@
    "awardMax": 2500,
    "award": "$2,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_a7fcd1586feb257288e71839aa9dcb5cb0377e019b94527b751a5058f390ff7a"
   },
   {
    "id": "lansing8419",
@@ -6538,7 +6747,7 @@
    "eligibility": [
     "Dental hygiene students with a cumulative GPA of at least 2.5. Need is considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6549,7 +6758,8 @@
    "awardMax": 2500,
    "award": "$2,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_dc25eb9a7eed879a0b2870173a7a2f72af210ccc9610f8b8f1564dd683e681d5"
   },
   {
    "id": "lansing8282",
@@ -6562,7 +6772,7 @@
    "eligibility": [
     "District residents in education or social science with a 3.0 cumulative GPA and six or more credits. Need is considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6573,7 +6783,8 @@
    "awardMax": 2000,
    "award": "$2,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_3621862b6a0a7b0e3fcf70c13e7f39cee4c8e3142e5f0ed7e6ea1b77d28e2058"
   },
   {
    "id": "lansing8245",
@@ -6586,7 +6797,7 @@
    "eligibility": [
     "Health Careers students in the district taking 12 or more credits with a cumulative GPA of at least 3.0. Need is considered and applicants 25 or older receive preference."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6597,7 +6808,8 @@
    "awardMax": 2000,
    "award": "$2,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_0c685db48d2ca5f61e71a972a05957b6d119b9d166afacf8d8e20b9462373b8f"
   },
   {
    "id": "lansing8277",
@@ -6610,7 +6822,7 @@
    "eligibility": [
     "Mathematics/physics, engineering or computer science students with at least six credits and a 3.0 cumulative GPA or higher. Need is considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6621,7 +6833,8 @@
    "awardMax": 2000,
    "award": "$2,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_996df6f6a79656ce2260085f39e946c7c89795310256dca59736d5c37cec8736"
   },
   {
    "id": "lansing8223",
@@ -6634,7 +6847,7 @@
    "eligibility": [
     "Returning students continuing in their field or retraining with six or more credits, a cumulative GPA of at least 2.0 and a commitment to social justice and community service. Need is considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6644,7 +6857,8 @@
    "awardMin": 2000,
    "awardMax": 2000,
    "award": "$2,000",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_b5d0273888c42b62b8b3d37dade418faaa0d84a2188deefde50625e723b82318"
   },
   {
    "id": "lansing8225",
@@ -6657,7 +6871,7 @@
    "eligibility": [
     "Veterans and dependent children of honorably discharged or deceased U.S. veterans in the district or service area studying criminal justice, EMS or fire or police academy programs with at least a 2.5 cumulative GPA. Need considered. Vietnam-era veterans and their legal dependents get preference."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6667,7 +6881,8 @@
    "awardMin": 1500,
    "awardMax": 1500,
    "award": "$1,500",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_2e916563622ebd873712a6803f9ad82805d0deec97c54cdd16da5b2f6ee5a81f"
   },
   {
    "id": "lansing8365",
@@ -6680,7 +6895,7 @@
    "eligibility": [
     "District residents in a four-year transfer program with six or more credits and at least a 2.5 cumulative GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6691,7 +6906,8 @@
    "awardMin": 1500,
    "awardMax": 1500,
    "award": "$1,500",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_93e37e360434e1872f3dc7e825ade9e15a2f45747507ec1bf3e36a9ccdb451a9"
   },
   {
    "id": "lansing8441",
@@ -6704,7 +6920,7 @@
    "eligibility": [
     "Business students pursuing their first degree with six or more credits and at least a 2.5 cumulative GPA who live in Clinton, Eaton or Ingham County."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6715,7 +6931,8 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_249ef9b049308d67b3bc28985ace9231bd37cb2422b8e36a27ad338a7e93fdaf"
   },
   {
    "id": "lansing8363",
@@ -6728,7 +6945,7 @@
    "eligibility": [
     "Automotive, aviation or heavy equipment maintenance students taking nine or more credits with a cumulative GPA of 2.0 or higher and pursuing a first degree or a new career. Need is considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6738,7 +6955,8 @@
    "awardMin": 1500,
    "awardMax": 1500,
    "award": "$1,500",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_9475ffa40eaa6b5b6ea47424618a544824f5a774fd373aeead6c2572ec8e7783"
   },
   {
    "id": "lansing8402",
@@ -6751,7 +6969,7 @@
    "eligibility": [
     "Full- or part-time Arts and Sciences students with a cumulative GPA of at least 3.0 and strong volunteer service. K–12 teaching plans and district residency receive preference. Need is considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6761,7 +6979,8 @@
    "awardMin": 1250,
    "awardMax": 1250,
    "award": "$1,250",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_9bdb08a8847455784e284240edf662146f0e501ae7d4a39e1b9f98ac51ef534a"
   },
   {
    "id": "lansing8407",
@@ -6774,7 +6993,7 @@
    "eligibility": [
     "District residents taking at least six credits per semester with a GPA of 2.0 or higher. Need is considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6785,7 +7004,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_36baa6c73d58f9a308ec4fddbd3604a4fe8b43ec9e41810613567efba198ed97"
   },
   {
    "id": "lansing8222",
@@ -6798,7 +7018,7 @@
    "eligibility": [
     "Health and Human Careers students with six or more credits and a GPA of at least 3.0 whose parents, grandparents and siblings have no bachelor’s or higher degree. Women and minority applicants receive preference. Need is considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6808,7 +7028,8 @@
    "awardMin": 1000,
    "awardMax": 1000,
    "award": "$1,000",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_b626bbe1213410b84d217c0435526e2f2c121861d8a7465beab45265e39a85b8"
   },
   {
    "id": "lansing8155",
@@ -6821,7 +7042,7 @@
    "eligibility": [
     "Full-time Airframe Technology students with at least a 2.5 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6832,7 +7053,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_8e60e624ff9e6c5649df9f71aee5fe7907b5bed3e546cbf3d191af9012a56428"
   },
   {
    "id": "lansing8386",
@@ -6845,7 +7067,7 @@
    "eligibility": [
     "Full-time nursing students. Shiawassee County residents receive preference. Need is considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6856,7 +7078,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_2f42291c6cc55651d385a3c4450ea0c23bd3861f7a9a4f88742432733e477d13"
   },
   {
    "id": "lansing8427",
@@ -6869,7 +7092,7 @@
    "eligibility": [
     "Full-time nursing pre-admission students taking 12 billable hours with at least a 3.0 GPA. Preference for students starting the fall after high school. Need is considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6880,7 +7103,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_d6acb501bbe3f5ab578636366a921bda8c0b7b6e90029a4060962c7e86377d8d"
   },
   {
    "id": "lansing8440",
@@ -6893,7 +7117,7 @@
    "eligibility": [
     "First-generation students with six or more credits and a GPA of at least 2.5. Need is considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6904,7 +7128,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_67144207ce0a3080a17f991b3dfa0c40edee038f372647419e78b2eac6ed9f0a"
   },
   {
    "id": "lansing8193",
@@ -6917,7 +7142,7 @@
    "eligibility": [
     "District residents who graduated from Grand Ledge, Eastern, Everett, Sexton or Waverly High School with six or more college credits per semester and at least a 2.5 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6928,7 +7153,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_770a3d0cac68dffd329e7c6ce34d2f3aa65cf3f0e673ab41bbd9fecaf1beac29"
   },
   {
    "id": "lansing8166",
@@ -6941,7 +7167,7 @@
    "eligibility": [
     "Performing arts majors with a cumulative GPA of 2.5 or higher."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6952,7 +7178,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_e6639adb49fd71ff507775fe325bae4a7d7cbfd0e90a6d3151f22e285f49cc2c"
   },
   {
    "id": "lansing8370",
@@ -6965,7 +7192,7 @@
    "eligibility": [
     "Students on a business pathway with a cumulative GPA of at least 2.4 who have volunteered to help their community. Need is considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6976,7 +7203,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_84f4f2cf772d36cb66ea3ef79d85d16a51c609f9e8340a34799cd10e852bd5d0"
   },
   {
    "id": "lansing8129",
@@ -6989,7 +7217,7 @@
    "eligibility": [
     "District residents in Automotive Technologies taking at least six credits with a 2.0 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7000,7 +7228,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_f21bd295616662cc756977bf7337a8c82e1b4ffbf50fc12de95b26c31fe6874e"
   },
   {
    "id": "lansing8182",
@@ -7013,7 +7242,7 @@
    "eligibility": [
     "Automotive Systems or Technology associate degree students with a year completed, at least six credits and a GPA of 2.5 or higher. Financial aid is considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -7024,7 +7253,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_d43dbca1bfa6cc5ad832387bc6bd3ecda59862ab4d257fed3d87a79d85f230f8"
   },
   {
    "id": "lansing8314",
@@ -7037,7 +7267,7 @@
    "eligibility": [
     "First-generation students with at least six credits each semester and a 2.5 GPA or higher. Preference for ESOL, Health Careers, STEM or business. Need is considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7048,7 +7278,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_687f7fbf3562ed04016bb562016cdaec96624906b98686e601a5cc3fdc2f9f37"
   },
   {
    "id": "lansing8378",
@@ -7061,7 +7292,7 @@
    "eligibility": [
     "In-district second-year nursing students taking at least nine credits with a GPA of 3.2 or higher. Clinton County residents preferred. Need is considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7072,7 +7303,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_79930de39b206742ed0bbd718269a3636a73bcbf9c8a54612dc88098591d526e"
   },
   {
    "id": "lansing8124",
@@ -7085,7 +7317,7 @@
    "eligibility": [
     "Leslie High graduates studying accounting, computers, business, quality assurance, building maintenance, math, nursing, health care and medical technology, science or technology with six or more credits and a GPA of 2.0–3.3. Maintain a 2.0 cumulative GPA. Part-time students and graduating seniors preferred."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -7096,7 +7328,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_0465c9e0a19379ac28b168328158fd78bbf971e38158df8cd54cee0b76756381"
   },
   {
    "id": "waub3866",
@@ -7120,7 +7353,8 @@
    "awardMax": 5000,
    "award": "$5,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-26T18:33:27Z",
+   "imageKey": "cover_6507016911ebc80e4b01187a78e661030bfb2b25992c3a2dbf57d03eb53cd765"
   },
   {
    "id": "waub3826",
@@ -7144,7 +7378,8 @@
    "awardMax": 3500,
    "award": "$3,500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-26T18:33:27Z",
+   "imageKey": "cover_e8c0b52ca5a6e21c40c245e3c4060c95f3e22d745fe00c557316fc59b4d0acbb"
   },
   {
    "id": "waub3683",
@@ -7168,7 +7403,8 @@
    "awardMax": 2500,
    "award": "$2,500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-26T18:33:27Z",
+   "imageKey": "cover_889e4b125008ea2b7a378941818d61b651c6d1bc7fbf909813e3f1a9adbf4961"
   },
   {
    "id": "waub3552",
@@ -7181,7 +7417,7 @@
    "eligibility": [
     "Education majors who plan to transfer to a four-year institution."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -7192,7 +7428,8 @@
    "awardMax": 2500,
    "award": "$2,500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_8203c362b0faaaca6363da599ace0cf3466452e0694b24556c11a5752db806c4"
   },
   {
    "id": "waub3706",
@@ -7216,7 +7453,8 @@
    "awardMax": 2000,
    "award": "$2,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-26T18:33:27Z",
+   "imageKey": "cover_7478162a07a79549615f8bef938623d9c5f60800bb0c0a5df89822b14e769b4b"
   },
   {
    "id": "waub3643",
@@ -7240,7 +7478,8 @@
    "awardMax": 1950,
    "award": "$1,950.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-26T18:33:27Z",
+   "imageKey": "cover_63c521fc5be7a4c15d4271d344c893615a6cb0613418eb4956a8e92ec28b53c9"
   },
   {
    "id": "waub3591",
@@ -7253,7 +7492,7 @@
    "eligibility": [
     "Residents of the Waubonsee district."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -7264,7 +7503,8 @@
    "awardMax": 1925,
    "award": "$1,925.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_273690ad2be04669bab74befae77865eea33a7a781d2a114c06ea98ca2470013"
   },
   {
    "id": "waub3520",
@@ -7277,7 +7517,7 @@
    "eligibility": [
     "Nursing students with a cumulative GPA of 3.4 or higher. Service and extracurricular involvement are considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -7288,7 +7528,8 @@
    "awardMax": 1900,
    "award": "$1,900.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_2454d077301a1466f69e722118dc5e8ed2be49554aa2d5d5ae8a8e09d660bacb"
   },
   {
    "id": "waub3769",
@@ -7312,7 +7553,8 @@
    "awardMax": 1750,
    "award": "$1,750.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-26T18:33:27Z",
+   "imageKey": "cover_6167f1893cfdc92d16e8df4f5275e1e971a7dc8bea80dde647b4c530fd4359cc"
   },
   {
    "id": "waub3768",
@@ -7336,7 +7578,8 @@
    "awardMax": 1750,
    "award": "$1,750.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-26T18:33:27Z",
+   "imageKey": "cover_b77c485bc6170ac6b7c8cc2f407074d031b11b014648671d91858d8baf12a252"
   },
   {
    "id": "waub3781",
@@ -7360,7 +7603,8 @@
    "awardMax": 1500,
    "award": "$1,500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-26T18:33:27Z",
+   "imageKey": "cover_163033f33e6a59ac32674efd8e01447067f273467f9bd95f680fcc8598fb11e4"
   },
   {
    "id": "waub3809",
@@ -7384,7 +7628,8 @@
    "awardMax": 1500,
    "award": "$1,500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_d893f8d0387af043036e9b13167aebd7ee5e7b523d1a2841bb59cf53e919fa97"
   },
   {
    "id": "waub3817",
@@ -7408,7 +7653,8 @@
    "awardMax": 1500,
    "award": "$1,500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_065ea15ee243bd011f89896be86c4fde6d636e7f37fed663cab3e05851b0375b"
   },
   {
    "id": "waub3779",
@@ -7432,7 +7678,8 @@
    "awardMax": 1500,
    "award": "$1,500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_371f254e9ac59eb0475f15e2f04769e5e2c8de732f3910158c6a37026f7050d5"
   },
   {
    "id": "waub3821",
@@ -7456,7 +7703,8 @@
    "awardMax": 1500,
    "award": "$1,500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_a6a79d50934bfc5836d1e8af2f7699a5da6bcc3ee2832161feda987578bb3757"
   },
   {
    "id": "waub3746",
@@ -7480,7 +7728,8 @@
    "awardMax": 1500,
    "award": "$1,500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_a59ddb408c3ae37cfc00aa20a8d9ca7cfa0c942e80e60beb79e80b2341a2a1d0"
   },
   {
    "id": "waub3776",
@@ -7504,7 +7753,8 @@
    "awardMax": 1500,
    "award": "$1,500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_4f3201cdfec133b77ad836de1338b2667b49fb8a2101c47d31eaf40234eec6b0"
   },
   {
    "id": "waub3595",
@@ -7528,7 +7778,8 @@
    "awardMax": 1375,
    "award": "$1,375.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_f37b1c19c5a5e573b58705ec0be11a47d83a51ec67d6aadd6721511a4bf1e4d2"
   },
   {
    "id": "waub3801",
@@ -7552,7 +7803,8 @@
    "awardMax": 1350,
    "award": "$1,350.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_7948d048295cb5fc9cf4d6034f2705d99eddfefd7494797d9f4423b8cf0a517c"
   },
   {
    "id": "waub3664",
@@ -7576,7 +7828,8 @@
    "awardMax": 1350,
    "award": "$1,350.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_9ac36ffa40417f5e84db06e7eba47ce5ae93a73c3f8381392f9119db28280715"
   },
   {
    "id": "waub3561",
@@ -7600,7 +7853,8 @@
    "awardMax": 1350,
    "award": "$1,350.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_dc25237c5624293545edde44972286a8725bd8252ae12fa55fcf24329304608c"
   },
   {
    "id": "lansing8330",
@@ -7613,7 +7867,7 @@
    "eligibility": [
     "First-year students in Ingham County. Need weighs heavily. Rural backgrounds and students showing potential after a modest academic start get preference."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7624,7 +7878,8 @@
    "awardMax": 3000,
    "award": "$3,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_13aed4d399f65079f4baed472c23d167208c58effe80c82b3cfc66bd99a39465"
   },
   {
    "id": "lansing8280",
@@ -7637,7 +7892,7 @@
    "eligibility": [
     "In-district Health Careers students carrying at least 12 credits or billable hours with a cumulative GPA of 3.0 or higher. Nontraditional students preferred. Need is considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7648,7 +7903,8 @@
    "awardMax": 3000,
    "award": "$3,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_fc1a2bd84c33d43d0e5d4bbd17e3717635ef5d1a6e488b2c9042423a3c5e1720"
   },
   {
    "id": "lansing8216",
@@ -7661,7 +7917,7 @@
    "eligibility": [
     "In-district Health Careers students with at least 12 credits or billable hours and a minimum 3.0 cumulative GPA. Preference for immigrants to the United States. Need is considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7672,7 +7928,8 @@
    "awardMax": 3000,
    "award": "$3,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_102d064c6ca58436b4161da739cbe10785f09e9d87f27159e4a3e2651595290c"
   },
   {
    "id": "lansing8269",
@@ -7685,7 +7942,7 @@
    "eligibility": [
     "District residents studying Health Careers or education with at least a 2.0 GPA. Demonstrated need receives priority."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7696,7 +7953,8 @@
    "awardMax": 2500,
    "award": "$2,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_340f32df8f4745a5dc18c4f3913be9f8ab28ee6657617e591614c5aba79d9f4f"
   },
   {
    "id": "lansing8340",
@@ -7709,7 +7967,7 @@
    "eligibility": [
     "District residents in business or Technology Careers with at least a 2.5 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7720,7 +7978,8 @@
    "awardMax": 2500,
    "award": "$2,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_791a26ab41fa4aa9bf5f205791cad95364b72f3bb849099d199c8a70d218af85"
   },
   {
    "id": "lansing8466",
@@ -7733,7 +7992,7 @@
    "eligibility": [
     "District residents pursuing a certificate or associate degree at the Center for Manufacturing Excellence with six or more credits and a cumulative GPA of 2.0 or higher. Need is considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7744,7 +8003,8 @@
    "awardMax": 2000,
    "award": "$2,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_487ce11776d9a5fafadaff112ae214bd93c88e79bdcee3556510acebd25751c3"
   },
   {
    "id": "lansing8393",
@@ -7757,7 +8017,7 @@
    "eligibility": [
     "Clinton, Eaton or Ingham County residents at the Center for Manufacturing Excellence taking at least six credits per semester with a 2.7 GPA or higher. Lansing district students and graduates preferred. Need is considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7768,7 +8028,8 @@
    "awardMax": 2000,
    "award": "$2,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_4ba97ec2872bb25a661ddbfa320e13baf6cb17bfd9d832b29aa606d2b3134a70"
   },
   {
    "id": "lansing8472",
@@ -7781,7 +8042,7 @@
    "eligibility": [
     "Marketing or sales students pursuing a first degree with at least 12 credits and a minimum cumulative GPA of 2.5. Need is considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7792,7 +8053,8 @@
    "awardMax": 2000,
    "award": "$2,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_ea37426bd3771237009ec9c48286d8f9a53725962d013ff2b71f2943456fdb0a"
   },
   {
    "id": "lansing8332",
@@ -7816,7 +8078,8 @@
    "awardMax": 2000,
    "award": "$2,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_78da76fbc6855c4b7668df9f78c29d69e0cc4176aecfab13e55759d76d509d71"
   },
   {
    "id": "lansing8391",
@@ -7840,7 +8103,8 @@
    "awardMax": 2000,
    "award": "$2,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_3289e46ba352fb2970ec4029a42554250f658566f2ebb9aaf0953141108559c4"
   },
   {
    "id": "lansing8379",
@@ -7864,7 +8128,8 @@
    "awardMax": 2000,
    "award": "$2,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_6c21b4151757026abdb1e419d81f8298e8e704b363719a5bba24112e362d0c66"
   },
   {
    "id": "lansing8231",
@@ -7887,7 +8152,8 @@
    "awardMin": 2000,
    "awardMax": 2000,
    "award": "$2,000",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_18e29ce02862bc00eb5932303d817b21a1ef6d1f2e793d35222cd6ab6e1dd5e3"
   },
   {
    "id": "waub3642",
@@ -7912,7 +8178,8 @@
    "awardMax": 1350,
    "award": "$1,350.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_2b70eca5bcad01781c31128948c6e72198cec50d9e4fe27b88f255a05977359a"
   },
   {
    "id": "waub3564",
@@ -7935,7 +8202,8 @@
    "awardMin": 1350,
    "awardMax": 1350,
    "award": "$1,350.00",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_da5dc15d48b8e4da9ec31f4cea673442f7466ac67bd23d5a4cd7bc68d11eaa6d"
   },
   {
    "id": "waub3712",
@@ -7959,7 +8227,8 @@
    "awardMax": 1350,
    "award": "$1,350.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_600670b027f215bf8d804a84129540d493dcbdfaa20f68d3a10d33a330f2f7df"
   },
   {
    "id": "waub3862",
@@ -7983,7 +8252,8 @@
    "awardMax": 1300,
    "award": "$1,300.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_4109cc7a5a777caa67afb11e9e56d61c96456fea5b5a700a56b342ed7144b9e6"
   },
   {
    "id": "waub3807",
@@ -8007,7 +8277,8 @@
    "awardMax": 1250,
    "award": "$1,250.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_3b699e91499c4c159a4e2995081b656caa9786a62969d8204f44696c86a4ff03"
   },
   {
    "id": "waub3681",
@@ -8031,7 +8302,8 @@
    "awardMax": 1200,
    "award": "$1,200.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_be37c8979d9ed7832ea7cabb354d2deed904db74671996dcdc80aa364a91f807"
   },
   {
    "id": "waub3672",
@@ -8055,7 +8327,8 @@
    "awardMax": 1150,
    "award": "$1,150.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_a6cea6613071d35c59093c38a6f8974c8ca5b2db7b48c6c0c7631facfa5b5324"
   },
   {
    "id": "waub3556",
@@ -8079,7 +8352,8 @@
    "awardMax": 1150,
    "award": "$1,150.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_cc778654a30e702dc5f3906f5402fff14aab595b1ded9b1e603e0974c3f9d5d4"
   },
   {
    "id": "waub3553",
@@ -8103,7 +8377,8 @@
    "awardMax": 1100,
    "award": "$1,100.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_4d37af15053ad5c8b710159f6c1e00f78646e2427b1d9b5662f110e117d13a3c"
   },
   {
    "id": "waub3748",
@@ -8127,7 +8402,8 @@
    "awardMax": 1100,
    "award": "$1,100.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_7a79615909b27e129442483a07d7ac774a5b47e2580e39d8d603b40fc3c7dd76"
   },
   {
    "id": "waub3590",
@@ -8156,7 +8432,8 @@
     "maxWords": 500,
     "prompt": "Explain the importance of patient-centered care, particularly for older adults or people needing long-term care."
    },
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_0f0780ba069c00dc149300a8379e8b164dbcc624d6812760af8fb1534d917d5d"
   },
   {
    "id": "waub3691",
@@ -8180,7 +8457,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_e0377fa04a647947d76a11c3434f925b0c2ce243a5323525b084ebb12be620c7"
   },
   {
    "id": "waub3744",
@@ -8204,7 +8482,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_ce5104e5f398d46b4caa2af9f26616b6b710799370925815c86b1ccd58ad9103"
   },
   {
    "id": "waub3806",
@@ -8228,7 +8507,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_3822069b7d16a0b1e2cb4a95e5600b472a6f051b99142d04b7e9d6b958f4d477"
   },
   {
    "id": "waub3784",
@@ -8257,7 +8537,8 @@
     "maxWords": 750,
     "prompt": "Discuss a difficult decision or problem, how you handled it and what it shows about your skills, ethics and future plans."
    },
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_776488225802b439b54b0a67396a30b825cca73585b961e716f67825073ca7af"
   },
   {
    "id": "waub3783",
@@ -8281,7 +8562,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_8673eb940d84cd84a5162a870bb5b4e4bd7e421c441e0c3b7116a543cb2b2e97"
   },
   {
    "id": "waub3684",
@@ -8305,7 +8587,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_e3644a2fb11b8c5db701e837a9120fd617baca3dd9c3d059bd2b529dfbae5bf7"
   },
   {
    "id": "waub3529",
@@ -8329,7 +8612,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_8a111c1ed7d920db953028a3ff94305cc9c3ed35233c2fc924e6a51e9df07d9d"
   },
   {
    "id": "waub3808",
@@ -8353,7 +8637,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_65f2bcb1b5f40e99c93e4c6f5dd4862f428ad2aca3cb4c126b5f2144518054b9"
   },
   {
    "id": "waub3599",
@@ -8377,7 +8662,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_559376cf0187ad0deb7e2767a00f62c387f9a21a5191a22b67f01e19e9ebb993"
   },
   {
    "id": "waub3601",
@@ -8401,7 +8687,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_1e6bddb6909f4c2d93b428f0adc8ff0e13051e8f6fa03b2d0b215a4665b187aa"
   },
   {
    "id": "waub3773",
@@ -8425,7 +8712,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_b04e8c35abaeeb6082b6d02dcd023c29ce0a6436e01948547524f94a0eebd73b"
   },
   {
    "id": "waub3651",
@@ -8449,7 +8737,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_e3d9fdb969c728b198735463bf88f307add888369f81dd8a4dec4271bf658516"
   },
   {
    "id": "waub3562",
@@ -8473,7 +8762,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_6e0c7bd7e821db5db04aaef1df4924cf2de367312169f8f37676ee2cba587122"
   },
   {
    "id": "waub3697",
@@ -8497,7 +8787,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_9a6b1742fedf48a673d5ce55dbb29e402588ee9391f846a8a4ec118d22ad8b90"
   },
   {
    "id": "waub3669",
@@ -8526,7 +8817,8 @@
     "kind": "conditional",
     "text": "A second year is possible with a GPA of at least 2.5 and good academic standing."
    },
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_0f0c05eb51139be5b40e666430ccd16397ea39e410e8896bfee411792f429358"
   },
   {
    "id": "waub3838",
@@ -8550,7 +8842,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_66755c586df901be4553df8643b2fb94dd10bc518271f875d73733f7d0a49a93"
   },
   {
    "id": "waub3682",
@@ -8574,7 +8867,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_4201dc9952aba4a252beca5184dde6d93eadb606f0e24ef162f9eea5b6833d66"
   },
   {
    "id": "lansing8246",
@@ -8598,7 +8892,8 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_5742dbe540dddcc3db1fbee84f41245afaea7921231e2a575ad2f195a1e80780"
   },
   {
    "id": "lansing8312",
@@ -8622,7 +8917,8 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_72206b968e7c4b90e4889b17e936bd94a3ec484338c9e6eb6dfe7e77aca5a084"
   },
   {
    "id": "lansing8121",
@@ -8646,7 +8942,8 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_e6d78d6d1cdfbc6004a58115898f715e5495c181f12c12cc13c2b55794f8bb7c"
   },
   {
    "id": "lansing8445",
@@ -8670,7 +8967,8 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_93ddb2786bc4eb51d60ce0e78e2447428987c02165b68eec77b69d04210b5c97"
   },
   {
    "id": "lansing8309",
@@ -8694,7 +8992,8 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_7d97dbdebcbb00e50a5738a2d10b2cbcfac1bc7f9d14e009e073370db58aa688"
   },
   {
    "id": "lansing8254",
@@ -8718,7 +9017,8 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_2e7902ce5f9c306191bd57c458a8b3d464e71a5758ee8df39d8d3318f7d0c24b"
   },
   {
    "id": "lansing8368",
@@ -8742,7 +9042,8 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_8b84d660c5639fca12d7c57db77ec9c257b56f69cdc7df2dec8b777f7971d179"
   },
   {
    "id": "lansing8448",
@@ -8766,7 +9067,8 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_29ea10743ae68587350b1f8f84cc35069cd599865eef733a3d7da12a9736e2eb"
   },
   {
    "id": "lansing8234",
@@ -8790,7 +9092,8 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_bd9926923b44308f549bf354f0dca42dc064328dfe34ef862bf63bc19f39733c"
   },
   {
    "id": "lansing8181",
@@ -8814,7 +9117,8 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_0b01934b12b0561ee3cd181d8ade9c4d269c75c32118c72c5699aa54a3dd71a5"
   },
   {
    "id": "lansing8401",
@@ -8837,7 +9141,8 @@
    "awardMin": 1000,
    "awardMax": 1000,
    "award": "$1000",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_e595faed043eafb9217153716fac38420d36e661f4828b7bdc754ed6bd5fdf1c"
   },
   {
    "id": "lansing8507",
@@ -8861,7 +9166,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_fc2adae8353ecffe0c7dfada98fbc711ba51d3a01bb6ebe8530a649883e717f8"
   },
   {
    "id": "lansing8232",
@@ -8885,7 +9191,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_b334476e31a153c34a31bb7756c250f102996f11a52bd7dffcebd45b5f102b48"
   },
   {
    "id": "lansing8481",
@@ -8908,7 +9215,8 @@
    "awardMin": 1000,
    "awardMax": 1000,
    "award": "$1,000",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_43e1483c975490699353b35293f18c5580ebf99a0153943d98a22a0cf509adca"
   },
   {
    "id": "lansing8350",
@@ -8932,7 +9240,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_b30568d0d0e2a57abb9167d0a84800f74abc2a07969aa67295e325d1dd081a79"
   },
   {
    "id": "lansing8361",
@@ -8956,7 +9265,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_5158412c6017045c33156e90c02a074023e8460bd047ad18c3a9dc5d6a30c717"
   },
   {
    "id": "lansing8443",
@@ -8980,7 +9290,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_19383d9caa8b537496a1d4829d88110ef996c29faff19d208a178e7527c46d6c"
   },
   {
    "id": "lansing8153",
@@ -9004,7 +9315,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_ee3c0893f3ba0aac70eb846eada821cde201a7c23f0c35d92510c78737885a65"
   },
   {
    "id": "lansing8400",
@@ -9028,7 +9340,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_955b9bb020e1ec7508a393766c55542668de2465378bf9d385da42b1eb869594"
   },
   {
    "id": "waub3615",
@@ -9056,7 +9369,8 @@
     "kind": "conditional",
     "text": "Automatic second year with good academic standing and at least a 3.0 GPA."
    },
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_64d78819ef8f2f1d082e75429c403051921656cca84bca48d1fbd61e64ecbe9e"
   },
   {
    "id": "waub3689",
@@ -9080,7 +9394,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_b69906b72ddf5a3d2d00b4306c956a72d2ab6aff0c920b023b19728e534c48e4"
   },
   {
    "id": "waub3732",
@@ -9104,7 +9419,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_85807e760a2269277eb93b5cc672e7d77ed8baeb5bea90b27148590cf81b0ba6"
   },
   {
    "id": "waub3742",
@@ -9128,7 +9444,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_a06b9cbae84e5b0c8199e0be1b99fc62fc5b0a8bd1696dd8a705db504943fe0c"
   },
   {
    "id": "waub3633",
@@ -9156,7 +9473,8 @@
     "kind": "required",
     "note": "The sponsor assesses character through the application essay."
    },
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_97a4bf67d7a13974430817e55b867f1bec8d8320bf8ca150908df56f28e74940"
   },
   {
    "id": "waub3785",
@@ -9180,7 +9498,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_557e50b21c62642a406f7b017982358c5e5f9456d65e72c897dd98bf6fd8963e"
   },
   {
    "id": "waub3803",
@@ -9204,7 +9523,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_cd4f2aee1abf6f2603635cf4bb259a499485603ceb635e89f078bf5d7913ac00"
   },
   {
    "id": "waub3531",
@@ -9228,7 +9548,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_a3614e06f68d83585394f26095ac1b963c93a0568f8be656016269b871ddd993"
   },
   {
    "id": "waub3812",
@@ -9252,7 +9573,8 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_6d42c613cff92c249c13c39ab54a5a26d0eff72439acfa2fd6e93a48ecb5af60"
   },
   {
    "id": "waub3570",
@@ -9276,7 +9598,8 @@
    "awardMax": 850,
    "award": "$850.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_f17579f37ca393bbb4eba57d1263e222081e354845c524deecd5932669cb31c5"
   },
   {
    "id": "waub3696",
@@ -9300,7 +9623,8 @@
    "awardMax": 750,
    "award": "$750.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_7537886b27422e04f46923ccdf27136054fa377acb4440a4e6453c47c3e3d828"
   },
   {
    "id": "waub3518",
@@ -9324,7 +9648,8 @@
    "awardMax": 700,
    "award": "$700.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_08a15a22442584c86dd0afa06282c861319003895aa8bb31cee011b436228cd4"
   },
   {
    "id": "waub3719",
@@ -9348,7 +9673,8 @@
    "awardMax": 675,
    "award": "$675.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_79c9ffc0776d7f892412279d71a70a8a00377aa5712e41c782021a83a3ef7052"
   },
   {
    "id": "waub3701",
@@ -9372,7 +9698,8 @@
    "awardMax": 600,
    "award": "$600.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_2b0d8e844738833992544c3668cd649a12872d225122648dfbefb2af0df72aba"
   },
   {
    "id": "waub3698",
@@ -9396,7 +9723,8 @@
    "awardMax": 600,
    "award": "$600.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_adf612e581f4fcfaf387189e8b2b1b91ae9d4d44e52af02bba1c4a43d0fd558f"
   },
   {
    "id": "lansing8202",
@@ -9419,7 +9747,8 @@
    "awardMin": 1000,
    "awardMax": 1000,
    "award": "$1,000",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_bdbbfea6d13227d72411db1246d47a291287a3ab8e4614ed0b05422bdeac491b"
   },
   {
    "id": "lansing8131",
@@ -9442,7 +9771,8 @@
    "awardMin": 1000,
    "awardMax": 1000,
    "award": "$1,000",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_849caa83aa4e91013e32f1d04c17fa3a928409b196889f90cef38d5816e16868"
   },
   {
    "id": "lansing8450",
@@ -9465,7 +9795,8 @@
    "awardMin": 1000,
    "awardMax": 1000,
    "award": "$1,000",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_2da62a914b24715dfa9caeb4d72dd533814ea3477342472e02072083389495a7"
   },
   {
    "id": "lansing8251",
@@ -9489,7 +9820,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_560ae6dca9b9f98166e54662c0377e23327a159e3f290aa64020b6966cd6b6c9"
   },
   {
    "id": "lansing8375",
@@ -9513,7 +9845,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_b4f1d5145b7a217fa421f468d3740c5769a52a594ec1ec0727290e743efacc0a"
   },
   {
    "id": "lansing8122",
@@ -9537,7 +9870,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_71a7017089ffde79b03218332d5834e5c96c5c9606dc89b93754ac0df482e506"
   },
   {
    "id": "lansing8143",
@@ -9561,7 +9895,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_b784327588932bd2b5027dd66b39e5ccdb9b1c56f63323929b98a90785d0d661"
   },
   {
    "id": "lansing8397",
@@ -9585,7 +9920,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_dd13075f401df22c77d60b34ac6cd3e5c32b0eed799b317900b6324d34c67a09"
   },
   {
    "id": "lansing8328",
@@ -9609,7 +9945,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_8a44b2aa9d4cd33886638034a74f6fde8f742d6854a791ddb5ab6aef4851dd3a"
   },
   {
    "id": "lansing8255",
@@ -9633,7 +9970,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_e9d32727f47e7306bca29d4974d39fc81ffd17e3a92736055aa5e77f95d474f7"
   },
   {
    "id": "lansing8382",
@@ -9657,7 +9995,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_515feb2afc1f302e30fee9464da284b05e6d560e516b4679deb7c10103b8d402"
   },
   {
    "id": "lansing8298",
@@ -9681,7 +10020,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_a802a43efd3e123546967f5a9f39c4e9e99061bec55cd8038963366673504cfc"
   },
   {
    "id": "lansing8376",
@@ -9705,7 +10045,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_70d4898e80db28bc0a7a6472702229f27630fc7f2f1b4c76ba7db2b75f41fd09"
   },
   {
    "id": "lansing8205",
@@ -9729,7 +10070,8 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_1cf4f09b83a1b1b275c267f1cea5705f81e182869bf37a94d5223d9d900b7030"
   },
   {
    "id": "lansing8337",
@@ -9753,7 +10095,8 @@
    "awardMax": 500,
    "award": "$500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_9a3ce57e1ff253c2f05f2f71edb92741be69cadaf19a9bf435dbc9f2b0663ce2"
   },
   {
    "id": "lansing8158",
@@ -9777,7 +10120,8 @@
    "awardMax": 500,
    "award": "$500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_eead9146801ac0643a1a35ec5d1a7489d2b0fd5331bd738f317ecef808744c0f"
   },
   {
    "id": "lansing8191",
@@ -9801,7 +10145,8 @@
    "awardMax": 500,
    "award": "$500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_ad456d9de23454a03d80d753cdbd38eb7a3d2f96820a183713637bd590f23e19"
   },
   {
    "id": "lansing8211",
@@ -9825,7 +10170,8 @@
    "awardMax": 500,
    "award": "$500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_7391b0d373d8c402442b9abdcdb8c479ea635acaea546cfef36b3d3ea89a4c73"
   },
   {
    "id": "lansing8499",
@@ -9849,7 +10195,8 @@
    "awardMax": 500,
    "award": "$500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_a2e7bbdc609a283c9538e63e74cc49288d09a1a22a6b6565770836fdbdae076c"
   },
   {
    "id": "lansing8288",
@@ -9873,7 +10220,8 @@
    "awardMax": 500,
    "award": "$500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_7a380acf8f97bacfb7705fe20146b56623ada90ca8d2654d85aaf7ff5ad84184"
   },
   {
    "id": "lansing8164",
@@ -9896,7 +10244,8 @@
    "awardKind": "range",
    "awardMin": 3000,
    "awardMax": 6000,
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_1ceb7cfb0d478e0cc8057c198a484c0e791a0114b962c6d3098bfb62e295d77b"
   },
   {
    "id": "lansing8486",
@@ -9920,7 +10269,8 @@
    "awardKind": "range",
    "awardMin": 3000,
    "awardMax": 5000,
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_3afd1f6a5c0688c3b14cb3c44106be7fb44ab5fc323c3a9f5570c57cc950e2c8"
   },
   {
    "id": "lansing8437",
@@ -9944,7 +10294,8 @@
    "awardKind": "range",
    "awardMin": 2500,
    "awardMax": 3000,
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_04f1761b6563f638b2624ad56104e66082c0504eb5965ec53d21928b0f24481d"
   },
   {
    "id": "lansing8366",
@@ -9968,7 +10319,8 @@
    "awardKind": "range",
    "awardMin": 2000,
    "awardMax": 5000,
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_b3381a26805f7f487da43c012a17d46d6f4eb2c709e6de94917d01b2efdf8f1e"
   },
   {
    "id": "lansing8284",
@@ -9993,7 +10345,8 @@
    "awardKind": "range",
    "awardMin": 2000,
    "awardMax": 4500,
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_a68874bbc62aa7b1b41dd6c10004ed851698e2625b1c264f253e21d2debadf37"
   },
   {
    "id": "lansing8351",
@@ -10017,7 +10370,8 @@
    "awardKind": "range",
    "awardMin": 2000,
    "awardMax": 4000,
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_0a5e1376771d0f0ac0d85b313d4501ae39d7f8b4cd81a5142d253968ccfbcba7"
   },
   {
    "id": "lansing8163",
@@ -10041,7 +10395,8 @@
    "awardKind": "range",
    "awardMin": 2000,
    "awardMax": 4000,
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_da42f27227e34847a9f94942f409b2c5c98938679dfe000c33956cb0997efeba"
   },
   {
    "id": "lansing8281",
@@ -10065,7 +10420,8 @@
    "awardKind": "range",
    "awardMin": 2000,
    "awardMax": 3000,
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_6d3f017ce82d33cde88a365fb02655b9e012ae5b948ca5ec6d10e54aeb317abc"
   },
   {
    "id": "lansing8331",
@@ -10089,7 +10445,8 @@
    "awardKind": "range",
    "awardMin": 1500,
    "awardMax": 3500,
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_932515053092908f0d8531bd79f50142f1801c7f632dd826c61934fe4b6bede2"
   },
   {
    "id": "lansing8206",
@@ -10113,7 +10470,8 @@
     "kind": "multi",
     "text": "Two-year award with different amounts in each year."
    },
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_8745635dc720ee9649435b43444154ffe4f53a0da82a4c7dc9cce8f15eff5e32"
   },
   {
    "id": "lansing8230",
@@ -10137,7 +10495,8 @@
    "awardKind": "total",
    "awardMin": 3000,
    "awardMax": 3000,
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_8aef66f7564abcb8136450e34001606ec8e169a7cd8ff980fe4451ba6ba134be"
   },
   {
    "id": "asrt1222",
@@ -10166,7 +10525,8 @@
     "Résumé or CV",
     "Financial information"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_3d6a96bbfa85b01adba4daad7d5c4fdd012f86aa2042c1acf2af94fcd15b7172"
   },
   {
    "id": "asrt1252",
@@ -10196,7 +10556,8 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_a56ff91dd46d3fed8b445b866777de448f2da15c944cf30fc22ee70b56433c52"
   },
   {
    "id": "asrt1221",
@@ -10225,7 +10586,8 @@
     "Résumé or CV",
     "Financial information"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_e10ef5e7999c06191cc4058f6b1a2fb751e295258f05de2dba456a413cfdae1d"
   },
   {
    "id": "asrt1249",
@@ -10255,7 +10617,8 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_94868e54cac384546ca2c92d6b0ddfdd4c3fe199688e93a405b685134cc3c456"
   },
   {
    "id": "asrt1246",
@@ -10285,7 +10648,8 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_9553e29a2db0d56604b9307b3ad3e1ea3fd0021aa4c2695ba8a7b495527428b6"
   },
   {
    "id": "asrt1192",
@@ -10315,7 +10679,8 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_a718c53907883d12cdae95bfbcc972d8b3d06ef8f198d2d627560fb75cd3f3f0"
   },
   {
    "id": "asrt1189",
@@ -10344,7 +10709,8 @@
     "Résumé or CV",
     "Financial information"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_0aef78eac29648ef80075c7c2fe67acdc212eb1f09dd19ba38b575c3a79111c9"
   },
   {
    "id": "asrt1193",
@@ -10374,7 +10740,8 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_78a48df82b6fc4d037fb48dd5e851fc3da130a2385da6cf98d5ea533b8e84e3a"
   },
   {
    "id": "asrt1195",
@@ -10406,7 +10773,8 @@
    "levels": [
     "gr"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_ba54eb2fa98bf3fc53262cb7c112aace054f820f738de48f880fc5a5b194c96e"
   },
   {
    "id": "asrt1187",
@@ -10436,7 +10804,8 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_024dcc7e3fdbe7029cb50bb37d7f62f63f92927bb70082998ed8df15ee3a40dc"
   },
   {
    "id": "asrt1198",
@@ -10466,7 +10835,8 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_050b03e5dc46c24f36bff4a2b60b9e8ec69004c4f03d713a125bf28fb6f2984d"
   },
   {
    "id": "asrt1194",
@@ -10499,7 +10869,8 @@
     "ug",
     "gr"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_0aa8aa00cbb280b4d298f7a90d303ba952caf4712425fd04286b038d4d5a7373"
   },
   {
    "id": "asrt1212",
@@ -10532,7 +10903,8 @@
     "ug",
     "gr"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_ee700925fabed5795f7641d2d89ba31e9d926b3020ee65c599ba32cbccbdfec5"
   },
   {
    "id": "asrt1213",
@@ -10562,7 +10934,8 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_f8a73fbe57c0ae458ed254ce4f3442ff87c8201fff28c9824eb68c4193eee4fe"
   },
   {
    "id": "asrt1255",
@@ -10592,7 +10965,8 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z"
+   "expiresAt": "2026-12-27T12:31:45Z",
+   "imageKey": "cover_b55c1fa15cb92d1d8341d7f1046710fee77ab5c6e5885e6dc2e54c61149700bd"
   },
   {
    "id": "asrt1191",
@@ -10626,7 +11000,8 @@
    "levels": [
     "ug"
    ],
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_d9736649764cfe8a2cadc40a5a5b11bde902b92a4d5eb64b78eed40cf07e8f33"
   },
   {
    "id": "asrt1184",
@@ -10658,7 +11033,8 @@
    "levels": [
     "gr"
    ],
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_c470f603aacec8db0fe4d114326c9619b4dce6473af1d54f082412c2970bbff8"
   },
   {
    "id": "asrt1186",
@@ -10687,7 +11063,8 @@
     "Résumé or CV",
     "Financial information"
    ],
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_53f4c3be253aa827686c0ae624b83f34187995db622492ffd24a207c9cd3215a"
   },
   {
    "id": "asrt1183",
@@ -10716,7 +11093,8 @@
     "Résumé or CV",
     "Financial information"
    ],
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_e5aa810ce36f0d5c79625cc31458f60e5ccacf435fbf76a1eb88ffb58c2cf9d7"
   },
   {
    "id": "asrt1196",
@@ -10745,7 +11123,8 @@
     "Résumé or CV",
     "Financial information"
    ],
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_490ad0d3984e8cb4dd0e95e23e9f33d62bc2b66924e2676ef81c96b838765dfa"
   },
   {
    "id": "asrt1211",
@@ -10775,7 +11154,8 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_536b0efadb2698b86b10f06dc78056483d60df12d808216d67a3822c7a339894"
   },
   {
    "id": "asrt1219",
@@ -10805,7 +11185,8 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_6a1f139f36ae99e80a3e658034adf52e750275423a6d63347db6072a45b1cd9c"
   },
   {
    "id": "asrt1223",
@@ -10834,7 +11215,8 @@
     "Résumé or CV",
     "Financial information"
    ],
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_070c1bcf580dd8923ff9a7cf63a800919232d8fbb58789d2ea60894037e2feb9"
   },
   {
    "id": "asrt1220",
@@ -10863,7 +11245,8 @@
     "Résumé or CV",
     "Financial information"
    ],
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_0424969487bf26fc30c94847c11f29706c19f61db3896cc4d9c9ed557856338d"
   },
   {
    "id": "asrt1214",
@@ -10894,7 +11277,8 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_febf62bb99d8a56cd2433733111b167305b562219b257998b25a054255d771e5"
   },
   {
    "id": "asrt1185",
@@ -10925,7 +11309,8 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_a91606a6ab0c3f1567ab5490ed87d16e560e4aa9345692198a26b8f775bf966e"
   },
   {
    "id": "asrt1182",
@@ -10956,7 +11341,8 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2026-12-27T15:10:54Z"
+   "expiresAt": "2026-12-27T15:10:54Z",
+   "imageKey": "cover_9b27dfb993bec70a18e4df0583b22e045f88747af0fa5a3108e18f116bbc24ac"
   },
   {
    "id": "legion-legacy",
@@ -10995,7 +11381,8 @@
     "Financial aid letter and itemized education costs"
    ],
    "deadlineAt": "2027-03-25T04:59:00Z",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_68e9f8e9bc6878490eb0d874facb4ff356438eeff1da9573b071e280731cd4f4"
   },
   {
    "id": "agric",
@@ -11004,7 +11391,7 @@
    "sourceUrl": "https://www.agfuture.org/scholarships",
    "portalUrl": "https://agfuture.my.site.com/s/login/?ec=302&startURL=%2Fs%2F",
    "deadline": "2027-03-04",
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -11022,7 +11409,8 @@
    "awardKind": "range",
    "awardMin": 1600,
    "awardMax": 3200,
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_fb3350ebe6873a2b73a22295e8d23113e81c9f6e822060c5da44320e7980dff1"
   },
   {
    "id": "scholars-dream",
@@ -11031,7 +11419,7 @@
    "sourceUrl": "https://www.thedream.us/scholarships/opportunity-scholarship/",
    "portalUrl": "https://dream.applyists.net/dreamopportunity",
    "deadline": "2027-01-31",
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -11055,7 +11443,8 @@
     "text": "Renew each summer for up to four years while meeting the full-time enrollment and other requirements."
    },
    "deadlineAt": "2027-02-01T07:59:00Z",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_8c95f8badb45adadbdee1a4b516915bf9b6f3e4a6ecd856143ac34ad14b826dc"
   },
   {
    "id": "ala-brody",
@@ -11092,7 +11481,8 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_ab0ec0e29dc61a72ed725c19204d974131766d35d81b1c889246cd5b5c4cde83"
   },
   {
    "id": "ala-clift",
@@ -11128,7 +11518,8 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_5cb5cc2ccc42a9ac2fa7e7d692c8e03f28e5fcdbcecd8853c803af9c6f24f507"
   },
   {
    "id": "ala-drewes",
@@ -11165,7 +11556,8 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_451c75ab2c4d28650291a260980f15fdf965df68e584c34fceee7234f40cdd95"
   },
   {
    "id": "ala-gaver",
@@ -11202,7 +11594,8 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_6b7f39a2aca58887bce73c955cda703563abca8f658a7c80a1ae3b85b26f9a55"
   },
   {
    "id": "ala-hornback",
@@ -11239,7 +11632,8 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_173c9de335770599d7f12d6592bd053ae18b3925137a5d919fc626c3b7a839b5"
   },
   {
    "id": "ala-hoy",
@@ -11275,7 +11669,8 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_6d84515b79207ccac7ea624cc1c8c4005c3e7ed496694f9be59e56d3535458c2"
   },
   {
    "id": "ala-leisner",
@@ -11312,7 +11707,8 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_887cda7119c34826ca570d64fb70b7ed96a97d557aae9dc9eb88df156cfa910e"
   },
   {
    "id": "ala-lyman",
@@ -11345,7 +11741,8 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_e99cc1044b45a506d59cb2d4013c5eb87f469426e1b77bc98eda23ea671a17b4"
   },
   {
    "id": "ala-century",
@@ -11382,7 +11779,8 @@
     "Sealed official transcripts by mail, received by March 1",
     "Medical documentation of disability and required services"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_faad09dd45be92e01411b6072de7886fe3e39f3ddcc15c379fd793403ba5a48b"
   },
   {
    "id": "architects-next-ug",
@@ -11419,7 +11817,8 @@
     "kind": "yes",
     "text": "Renewable for up to 4 years."
    },
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_1afbcc0c3841dfa4c2864d759ee0edae32201bc1179778ed2995396df7c946ca"
   },
   {
    "id": "architects-next-grad",
@@ -11457,7 +11856,8 @@
     "kind": "yes",
     "text": "Renewable for up to 3 years."
    },
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_46926c00b9fcd68ead5422c260435d232e46d214b6e4b9ab9afa51dc4f4533e5"
   },
   {
    "id": "architects-chin",
@@ -11492,7 +11892,8 @@
     "Two recommendations",
     "Portfolio with 5–15 works"
    ],
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_d4a5a17bc58cad1e9438422027968259be61725c526d00923e825e3a1520e988"
   },
   {
    "id": "architects-weymouth",
@@ -11526,7 +11927,8 @@
     "Two recommendations addressed to the 2027 Selection Committee",
     "Portfolio of 5–15 files addressing the AIA design framework"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_3bddd3be605aeac5016ebee7bf9097fe9176cfd1f8bf3d128b2aa9da730e6f23"
   },
   {
    "id": "legion-aux-kids",
@@ -11564,7 +11966,8 @@
     "Written confirmation of service hours"
    ],
    "deadlineAt": "2027-03-02T04:59:00Z",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_0844e1250bface6003b09a4160e6b354e7c98c77ee65d073352421de0de3ac2c"
   },
   {
    "id": "legion-aux-mil",
@@ -11596,7 +11999,8 @@
     "Military service documentation"
    ],
    "deadlineAt": "2027-03-02T04:59:00Z",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_a06d3957282e51d246886291f3982516901c4b52be466295906ddddf9944f30b"
   },
   {
    "id": "legion-aux-non",
@@ -11629,7 +12033,8 @@
     "Military service documentation"
    ],
    "deadlineAt": "2027-03-02T04:59:00Z",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_ad9f32c7bd6abc3c4228112b7eeebea9429e73426fd63a5c390a084c8abb1108"
   },
   {
    "id": "legion-aux-youth",
@@ -11676,7 +12081,8 @@
     "Two recommendations following sponsor rules"
    ],
    "deadlineAt": "2027-03-02T04:59:00Z",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_31e6be7f4c423253a98edf26560abb7840f4761b47e7ca49b244376ef58a49a8"
   },
   {
    "id": "legion-aux-jun",
@@ -11712,7 +12118,8 @@
     "Two recommendations following sponsor rules"
    ],
    "deadlineAt": "2027-03-02T04:59:00Z",
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_75abf521c0217a3e2564752b2e86dae0cc8e96e21a4dbc23ba34124a36120277"
   },
   {
    "id": "aws-national-program",
@@ -11744,7 +12151,8 @@
     "Education cost breakdown and headshot",
     "FAFSA summary for need-based funds"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_17f41add1236a1a46b890d9606b2e11800e5ef863576eb9b7a0f712cac12475f"
   },
   {
    "id": "seg-scholarships",
@@ -11775,7 +12183,8 @@
     "kind": "conditional",
     "text": "Renewal consideration requires an eligible SEG membership, activity or contribution."
    },
-   "expiresAt": "2026-12-28T06:32:11Z"
+   "expiresAt": "2026-12-28T06:32:11Z",
+   "imageKey": "cover_6815af57ad8e9755f78dd15a24be0f84291f2d24f85475774a10b9f8580107eb"
   },
   {
    "id": "nata-pre",
@@ -11805,7 +12214,8 @@
     "Recommender details and completed recommendation by the deadline",
     "FAFSA submission summary"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_5c8c5dc588254f24cb22976ff59757ef13b1403ae572c7c82d51c919b7220dc5"
   },
   {
    "id": "nata-professional",
@@ -11835,7 +12245,8 @@
     "Recommender details and completed recommendation by the deadline",
     "Use a BOC-certified athletic trainer as recommender"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_26a476dedcf5e2f8e00707ec0f81fd59c01d9d7268f3d83af6532d07dbbc94fb"
   },
   {
    "id": "nata-post",
@@ -11868,7 +12279,8 @@
     "Recommender details and completed recommendation by the deadline",
     "Use a BOC-certified athletic trainer as recommender"
    ],
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_9a6728a038796e9ca7239841739205f10f8236db0963b09e28ef8341aaf5ebd2"
   },
   {
    "id": "cfc-nick",
@@ -11888,7 +12300,8 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_342b59333e3a6f5fbdeed4ac582858fa963fabd22aea61c4a32d2f59520f9e2d"
   },
   {
    "id": "cfc-miller",
@@ -11908,7 +12321,8 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_ee02aab62253796ea9b8b6a9e32f616c4731f868cd23eb174b7bbf583e7889dc"
   },
   {
    "id": "cfc-wray",
@@ -11928,7 +12342,8 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_5c5237eb3e10a527f779c6c88dbdac5e9bb08fbf85f53fd2154ddd3856f5259d"
   },
   {
    "id": "cfc-great",
@@ -11948,7 +12363,8 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_82ddd1f50e689438569225c82eed4110691d31739bf31917d869d73822439167"
   },
   {
    "id": "cfc-byck",
@@ -11968,7 +12384,8 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_ef7944522146fa6459dc95772a294fb2d670eec6b66daae29b46c137fdfa71d4"
   },
   {
    "id": "cfc-salzetti",
@@ -11988,7 +12405,8 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_12b10aa03a44b06ae136d32afaa04fb59325986f604dcc1928a42fc8599fd73b"
   },
   {
    "id": "cfc-difference",
@@ -12008,7 +12426,8 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_f529cbd3aebc92071e5ea66d0567a4af0534cab78cab5ae5728c7a4875444575"
   },
   {
    "id": "cfc-mccoy",
@@ -12028,7 +12447,8 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_c01872a3ee1e77dff698e8f37157e6115a4df9bc69eaeb8b8dbf931f3b508a66"
   },
   {
    "id": "cfc-old",
@@ -12048,7 +12468,8 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_d1573ccb564ad54472b214087ddb16ecac1a7c15960a4ae388cb63e33c7200d5"
   },
   {
    "id": "cfc-phoenix",
@@ -12068,7 +12489,8 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_83c8936f0f2c608fe0a3b5af8c1f521193591c07b3f3e0f3183d0d661a3d7eaf"
   },
   {
    "id": "cfc-cohen",
@@ -12088,14 +12510,15 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-28T15:10:22Z"
+   "expiresAt": "2026-12-28T15:10:22Z",
+   "imageKey": "cover_28b7b61463d43ecd89c26b60adb626ca95403ab0aea6813c9aec27a3b31803c2"
   },
   {
    "id": "nesa-cooke",
    "title": "Lawrence S. and Mabel Cooke Scholarship",
    "sponsor": "National Eagle Scout Association",
    "deadline": "2027-02-01",
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://nesa.org/scholarships/",
    "eligibility": [
@@ -12133,14 +12556,15 @@
    "deadlineTimeZone": "America/Chicago",
    "deadlineTime": "11:59 p.m. CST",
    "deadlineAt": "2027-02-02T05:59:00Z",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_94dbf428c65b6e7a1b40532f990fd6d5d09e062445ef13283e5ecea3aea91031"
   },
   {
    "id": "nesa-hall",
    "title": "Hansen & Mary Hall Scholarship",
    "sponsor": "National Eagle Scout Association",
    "deadline": "2027-02-01",
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://nesa.org/scholarships/",
    "eligibility": [
@@ -12163,14 +12587,15 @@
    "deadlineTimeZone": "America/Chicago",
    "deadlineTime": "11:59 p.m. CST",
    "deadlineAt": "2027-02-02T05:59:00Z",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_4c44914afe10f11ec40126d538918ef9923af44492acf0c3f0e5ef9d5364ef2d"
   },
   {
    "id": "nesa-endowment",
    "title": "National Eagle Scout Association Scholarship Endowment",
    "sponsor": "National Eagle Scout Association",
    "deadline": "2027-02-01",
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://nesa.org/scholarships/",
    "eligibility": [
@@ -12193,14 +12618,15 @@
    "deadlineTimeZone": "America/Chicago",
    "deadlineTime": "11:59 p.m. CST",
    "deadlineAt": "2027-02-02T05:59:00Z",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_d8b15e07a69cf4a995247fc78f06a35ba2beff24e064e9b30e807a4203a97647"
   },
   {
    "id": "nesa-tappan",
    "title": "Tappan Scholarship",
    "sponsor": "National Eagle Scout Association",
    "deadline": "2027-02-01",
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://nesa.org/scholarships/",
    "eligibility": [
@@ -12223,14 +12649,15 @@
    "deadlineTimeZone": "America/Chicago",
    "deadlineTime": "11:59 p.m. CST",
    "deadlineAt": "2027-02-02T05:59:00Z",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_0b610c624b06928486d152ae090eaa6dc78026399fe5186caa0d0e35f8606c81"
   },
   {
    "id": "nesa-hutchinson",
    "title": "Ross Hutchinson NESA Scholarship",
    "sponsor": "National Eagle Scout Association",
    "deadline": "2027-02-01",
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://nesa.org/scholarships/",
    "eligibility": [
@@ -12253,7 +12680,8 @@
    "deadlineTimeZone": "America/Chicago",
    "deadlineTime": "11:59 p.m. CST",
    "deadlineAt": "2027-02-02T05:59:00Z",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_811748cd2682a943e903fdba6db0eb7874b12694e0656e4d2742199dbb6b7cca"
   },
   {
    "id": "dcf-74",
@@ -12286,14 +12714,15 @@
     "Use the DCF online portal and check for follow-up requirements.",
     "See pages 9 and 22 of the guide for the same award."
    ],
-   "expiresAt": "2026-12-26T17:12:30Z"
+   "expiresAt": "2026-12-26T17:12:30Z",
+   "imageKey": "cover_adc8016218c450a21b6e1e4b4a0f19f49796986170b3cd300d6b88b630892d39"
   },
   {
    "id": "sweapply",
    "title": "2027 Society of Women Engineers Collegiate/Graduate Scholars Application",
    "sponsor": "Society of Women Engineers",
    "sourceUrl": "https://apply.mykaleidoscope.com/program/SWECollegiateApp27",
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "deadline": "2027-02-01",
    "dateAdded": "2026-12-18",
    "eligibility": [
@@ -12317,7 +12746,8 @@
     "Transcript in English from the most recent institution"
    ],
    "deadlineAt": "2027-02-01T23:00:00Z",
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_b73ae049bcdee5c4315166eb8debbb7ce2b6efca0dd873d56dbf384ad342f78e"
   },
   {
    "id": "d1200",
@@ -12333,7 +12763,7 @@
     "U.S. citizens graduating from high school who have been accepted into the Jones Learning Center at the University of the Ozarks in Clarksville, Arkansas.",
     "Applicants must attend or plan to attend an accredited U.S. college or university."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "levels": [
@@ -12346,7 +12776,8 @@
    "steps": [
     "Request the application forms directly from the Learning Center after acceptance. Confirm delivery instructions and the closing time with the center."
    ],
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_1efc99753c104d6ac1cd10cd6ad79f0c326574df25e3f7872810c2361a08078f"
   },
   {
    "id": "macomb9785",
@@ -12362,7 +12793,7 @@
     "New and continuing Macomb Community College students enrolled in Global Supply Chain Management. Maintain a GPA of at least 2.5 and take at least six credits each semester of the award.",
     "For winter 2027, check that funds remain before applying."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-20T19:29:09Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -12376,7 +12807,8 @@
     "kind": "conditional",
     "text": "Reapply each year. Renewal depends on continued eligibility and available funding."
    },
-   "expiresAt": "2026-12-26T18:33:27Z"
+   "expiresAt": "2026-12-28T19:29:09Z",
+   "imageKey": "cover_c6ffb43317d061e3c8d82f0df059df0caab7eb0a9c674085786ab076ee56bebc"
   },
   {
    "id": "sa-dream-2027",
@@ -12422,7 +12854,8 @@
     "text": "Up to three more years, ending at the first bachelor’s degree. Funding, full-time attendance and academic progress matter."
    },
    "deadlineAt": "2026-12-21T21:00:00Z",
-   "expiresAt": "2026-12-21T21:00:00Z"
+   "expiresAt": "2026-12-21T21:00:00Z",
+   "imageKey": "cover_caf237aee179c50c54178870e737085c448ac8e1b023faa72372136bd4cd1470"
   },
   {
    "id": "equitable-excellence-2027",
@@ -12469,7 +12902,8 @@
     "text": "Continued enrollment and satisfactory grades can qualify you for three more years, ending at graduation."
    },
    "deadlineAt": "2026-12-22T21:00:00Z",
-   "expiresAt": "2026-12-22T21:00:00Z"
+   "expiresAt": "2026-12-22T21:00:00Z",
+   "imageKey": "cover_9b2add2fc5a672f8214c64e36048150d866f4fbc2864f5cdec4ee5ad12d18044"
   },
   {
    "id": "amazon-future-engineer-2027",
@@ -12509,7 +12943,8 @@
    "sensitive": true,
    "term": "Up to $10,000 a year for four years, based on the remaining cost.",
    "deadlineAt": "2027-01-05T21:00:00Z",
-   "expiresAt": "2026-12-27T00:00:00Z"
+   "expiresAt": "2026-12-27T00:00:00Z",
+   "imageKey": "cover_de62a89b5bd0f490d1c8355934e41faa3e84a4bce0ef43fa7f38045d47e57d8d"
   },
   {
    "id": "essential-visionaries-2027",
@@ -12557,7 +12992,8 @@
     "text": "Up to four more years or a bachelor’s degree, whichever comes first. Remain in an eligible field with a cumulative GPA of at least 2.0."
    },
    "deadlineAt": "2027-01-11T21:00:00Z",
-   "expiresAt": "2026-12-27T00:00:00Z"
+   "expiresAt": "2026-12-27T00:00:00Z",
+   "imageKey": "cover_9a308b45efbd78f9ec99042e185214dcc71ace3ad4f170114e9af899fa851c2d"
   },
   {
    "id": "prh-creative-2027",
@@ -12599,7 +13035,8 @@
    },
    "term": "$10,000 for a winning entry in each national category.",
    "deadlineAt": "2027-01-15T21:00:00Z",
-   "expiresAt": "2026-12-27T00:00:00Z"
+   "expiresAt": "2026-12-27T00:00:00Z",
+   "imageKey": "cover_e1df417f4d0968713210acf6fb40a857076c06b9989331092f33115da966983a"
   },
   {
    "id": "nm-survivor-2027",
@@ -12647,7 +13084,8 @@
     "text": "One additional year is possible before finishing a bachelor’s degree if you stay full time and the program continues."
    },
    "deadlineAt": "2027-02-01T21:00:00Z",
-   "expiresAt": "2026-12-27T00:00:00Z"
+   "expiresAt": "2026-12-27T00:00:00Z",
+   "imageKey": "cover_32d4c339562892fb6aa020056282a821d91f5cf49639bc90ff9e9bb1150d4855"
   },
   {
    "id": "vrg-vegan-2027",
@@ -12684,7 +13122,8 @@
    "awardMin": 5000,
    "awardMax": 10000,
    "term": "Six main awards and additional runner-up prizes.",
-   "expiresAt": "2026-12-27T00:00:00Z"
+   "expiresAt": "2026-12-27T00:00:00Z",
+   "imageKey": "cover_aee493dea1693d27a77bd690f3653a853b45255428eba17c9b80b0e301cd2426"
   },
   {
    "id": "gca-pollinator-2027",
@@ -12720,7 +13159,8 @@
    "essay": {
     "kind": "statement"
    },
-   "expiresAt": "2026-12-27T00:00:00Z"
+   "expiresAt": "2026-12-27T00:00:00Z",
+   "imageKey": "cover_e6d27a7c156cf7e40cc7b38b413945ade804256f17c11da4439a019f93c11a8b"
   },
   {
    "id": "ams-first-year-2027",
@@ -12762,7 +13202,8 @@
     "text": "The second payment depends on successfully finishing the first year."
    },
    "deadlineAt": "2027-02-01T04:59:00Z",
-   "expiresAt": "2026-12-28T00:00:00Z"
+   "expiresAt": "2026-12-28T00:00:00Z",
+   "imageKey": "cover_dc62dd5fc793c899e1262bd65dcdbdcedd983530666c5978f63a5563aa14a04b"
   },
   {
    "id": "ams-senior-2027",
@@ -12800,7 +13241,8 @@
    ],
    "portalLogin": true,
    "deadlineAt": "2027-02-01T04:59:00Z",
-   "expiresAt": "2026-12-28T00:00:00Z"
+   "expiresAt": "2026-12-28T00:00:00Z",
+   "imageKey": "cover_a34a537bbfc4098f98aa7f61112f6b731026255907616e6fbdf20e4dc76d91d2"
   },
   {
    "id": "ams-graduate-2027",
@@ -12838,7 +13280,8 @@
    "portalLogin": true,
    "term": "Stipend for nine months of the academic year",
    "deadlineAt": "2027-01-16T04:59:00Z",
-   "expiresAt": "2026-12-28T00:00:00Z"
+   "expiresAt": "2026-12-28T00:00:00Z",
+   "imageKey": "cover_65a8eeb0dd997a82697b054a802e609721b6ea2154637b0f31502ff9e7f291d8"
   },
   {
    "id": "ams-history-2027",
@@ -12878,7 +13321,8 @@
    "portalLogin": true,
    "term": "One year of dissertation research",
    "deadlineAt": "2027-01-16T04:59:00Z",
-   "expiresAt": "2026-12-28T00:00:00Z"
+   "expiresAt": "2026-12-28T00:00:00Z",
+   "imageKey": "cover_0f01f006ecebd4cb32dbbd8a4bc6956034dbee73d9216bf52d0b61cc15563499"
   },
   {
    "id": "ams-grotjahn-2027",
@@ -12916,7 +13360,8 @@
    ],
    "portalLogin": true,
    "deadlineAt": "2027-02-01T04:59:00Z",
-   "expiresAt": "2026-12-28T00:00:00Z"
+   "expiresAt": "2026-12-28T00:00:00Z",
+   "imageKey": "cover_690cd30691cef1767a3ff547065fb7d2272f25e3534b4585e4ae7bf75bd3ee69"
   },
   {
    "id": "farm-kids-2027",
@@ -12966,7 +13411,8 @@
     "kind": "required",
     "note": "Write 850 to 1,200 words in total across both essays."
    },
-   "expiresAt": "2026-12-28T00:00:00Z"
+   "expiresAt": "2026-12-28T00:00:00Z",
+   "imageKey": "cover_2c9a9548f3b00d34a6a98494fbe93a80274598687f19c5bf8406a88a86dcdaf4"
   },
   {
    "id": "sme-foundation-2027",
@@ -13004,7 +13450,9 @@
     "Request recommendations, attach your materials and submit once for all matching awards."
    ],
    "portalLogin": true,
-   "expiresAt": "2026-12-28T00:00:00Z"
+   "expiresAt": "2026-12-28T00:00:00Z",
+   "imageKey": "cover_7fe184ba57e46f012f698e4ff40814432fe1161babaffbdec37eb3c260345b9f"
   }
- ]
+ ],
+ "coverCount": 459
 }
