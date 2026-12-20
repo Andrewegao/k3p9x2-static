@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 1797748331,
- "generatedAt": "2026-12-20T06:32:11Z",
+ "revision": 1797779422,
+ "generatedAt": "2026-12-20T15:10:22Z",
  "config": {
   "adsOn": false,
   "adFirst": 3,
@@ -888,7 +888,7 @@
    "eligibility": [
     "Students studying English at Towson."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -908,14 +908,14 @@
    "eligibility": [
     "Occupational therapy doctoral students whose capstone explores wellness and quality of life."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
    "levels": [
     "gr"
    ],
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "msstate97149",
@@ -931,11 +931,11 @@
    "eligibility": [
     "Incoming spring 2027 transfer students with PTK officer verification, 48 transferable hours and a 3.25 GPA."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "towson10478",
@@ -951,7 +951,7 @@
    "eligibility": [
     "Full-time Health Care Management undergraduates preparing for an internship."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -961,7 +961,7 @@
    "essay": {
     "kind": "required"
    },
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "lansing8410",
@@ -2342,7 +2342,7 @@
    "eligibility": [
     "Beth-El nursing and health sciences students aiming for healthcare careers."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -2351,7 +2351,7 @@
     "ug",
     "gr"
    ],
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "uccs6550",
@@ -2367,7 +2367,7 @@
    "eligibility": [
     "Continuing College of Education undergraduates with at least a 3.5 GPA."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -2375,7 +2375,7 @@
    "levels": [
     "ug"
    ],
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "uccs6432",
@@ -2391,7 +2391,7 @@
    "eligibility": [
     "Full-time engineering and applied science students at undergraduate or graduate level. Minimum 3.3 GPA."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -2400,7 +2400,7 @@
     "ug",
     "gr"
    ],
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "uccs6542",
@@ -2416,7 +2416,7 @@
    "eligibility": [
     "Undergraduates and graduate students at the College of Public Service."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -2425,7 +2425,7 @@
     "ug",
     "gr"
    ],
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "uccs6274",
@@ -2438,11 +2438,11 @@
    "eligibility": [
     "Full-time junior or senior intercollegiate athletes with at least a 3.0 cumulative GPA."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "uccs6243",
@@ -2458,14 +2458,14 @@
    "eligibility": [
     "Undergraduates interested in a structured leadership, mentoring and service program."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
    "levels": [
     "ug"
    ],
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "uccs6303",
@@ -2481,7 +2481,7 @@
    "eligibility": [
     "Electrical engineering undergraduates with at least a 3.0 GPA."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -2493,7 +2493,7 @@
     "kind": "once",
     "text": "No automatic renewal. Check the rules for reapplying."
    },
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "uccs6471",
@@ -2509,7 +2509,7 @@
    "eligibility": [
     "High school students admitted to electrical or computer engineering."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -2517,7 +2517,7 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "uccs6240",
@@ -2530,12 +2530,12 @@
    "eligibility": [
     "Nursing students selected on academic merit."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
    "group": "uccs-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "towson10746",
@@ -2548,7 +2548,7 @@
    "eligibility": [
     "Fine Arts and Communication theatre majors. Department application required."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -2556,7 +2556,7 @@
    "extras": [
     "Complete the Theater Arts departmental application"
    ],
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "towson10542",
@@ -2569,7 +2569,7 @@
    "eligibility": [
     "Continuing theatre arts students in their second through fourth year. Complete the department application."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -2577,7 +2577,7 @@
    "extras": [
     "Complete the Theater Arts departmental application"
    ],
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "towson10545",
@@ -2593,7 +2593,7 @@
    "eligibility": [
     "Theatre majors interested in directing. Department application required."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -2601,7 +2601,7 @@
    "extras": [
     "Complete the Theater Arts departmental application"
    ],
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "msstate95939",
@@ -2617,11 +2617,11 @@
    "eligibility": [
     "ADTRAN employee dependents in specified engineering or computing programs. Minimum 3.0 GPA and ACT 25."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "msstate93342",
@@ -2637,11 +2637,11 @@
    "eligibility": [
     "Full-time students with community or campus leadership. Fraternity preferences apply."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "msstate96613",
@@ -2657,11 +2657,11 @@
    "eligibility": [
     "Full-time students with an eligible documented disability and a 3.0 GPA."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "towson10438",
@@ -2677,11 +2677,11 @@
    "eligibility": [
     "Graduating seniors with an outstanding record in Asian Studies."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "towson10651",
@@ -2697,7 +2697,7 @@
    "eligibility": [
     "Full-time communication studies or film, audio and media arts majors in years two to four. Minimum 2.25 GPA."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -2709,7 +2709,7 @@
     "kind": "required",
     "maxWords": 500
    },
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "towson10855",
@@ -2722,11 +2722,11 @@
    "eligibility": [
     "Mass communication majors from sophomore through graduate level with a minimum 3.0 GPA."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "towson10682",
@@ -2739,11 +2739,11 @@
    "eligibility": [
     "Mass communication majors pursuing a career in photojournalism."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "macomb10302",
@@ -2760,14 +2760,14 @@
     "Allied health students planning patient care careers. Review the eligible programs and enrollment requirements.",
     "Winter 2027 cycle. Check remaining funds before applying."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "macomb10021",
@@ -2784,14 +2784,14 @@
     "Automotive Technology students with a 2.5 GPA. Include photographs of completed work.",
     "Winter 2027 cycle. Check remaining funds before applying."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "macomb10007",
@@ -2808,14 +2808,14 @@
     "Graduates of adult or alternative education programs. Check county rules and secure a recommendation.",
     "Winter 2027 cycle. Check remaining funds before applying."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "macomb9903",
@@ -2832,14 +2832,14 @@
     "Currently enrolled students with documentation of prior foster care.",
     "Winter 2027 cycle. Check remaining funds before applying."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "macomb10087",
@@ -2856,7 +2856,7 @@
     "Veterinary technician students with a completed program semester, 2.5 GPA and a 250-word essay.",
     "Winter 2027 cycle. Check remaining funds before applying."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -2868,7 +2868,7 @@
     "minWords": 250,
     "maxWords": 250
    },
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "macomb10060",
@@ -2884,7 +2884,7 @@
     "Returning adult veterinary technician students with a completed program semester, 3.0 GPA and a 250-word essay.",
     "Winter 2027 cycle. Check remaining funds before applying."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -2896,7 +2896,7 @@
     "minWords": 250,
     "maxWords": 250
    },
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "macomb10165",
@@ -2913,14 +2913,14 @@
     "Students with financial need pursuing qualifying skilled trades. Check Kolping Society preferences.",
     "Winter 2027 cycle. Check remaining funds before applying."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "waub3755",
@@ -5169,7 +5169,7 @@
    "eligibility": [
     "First-generation nursing majors with financial need."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5180,7 +5180,7 @@
    "awardMax": 2500,
    "award": "$2,500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "waub3630",
@@ -5265,7 +5265,7 @@
    "eligibility": [
     "Full-time Kendall County residents with a GPA of at least 2.5 and financial need."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5276,7 +5276,7 @@
    "awardMax": 1250,
    "award": "$1,250.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "waub3592",
@@ -5361,7 +5361,7 @@
    "eligibility": [
     "Students of African-American descent with financial need. Graduate high school with at least a 2.5 GPA or upload GED results meeting the sponsor’s score rules."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5371,7 +5371,7 @@
    "awardMin": 1200,
    "awardMax": 1200,
    "award": "$1,200.00",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "waub3635",
@@ -5432,7 +5432,7 @@
    "eligibility": [
     "Full-time high school graduates who have lived in the district for two years and have a 2.5 GPA and financial need."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5443,7 +5443,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "uccs6543",
@@ -5456,7 +5456,7 @@
    "eligibility": [
     "Engineering and Applied Science undergraduates with at least a 3.5 GPA."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -5467,7 +5467,7 @@
    "awardMax": 10000,
    "award": "$10,000.00",
    "group": "uccs-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "uccs6407",
@@ -5480,7 +5480,7 @@
    "eligibility": [
     "RN to BSN students, including dual enrollment, or registered nurses in graduate nurse practitioner study. Document need with FAFSA or CASFA for ASSET students by March 1. Preference for those living and practicing for at least a year after completion in an underserved rural area."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5491,7 +5491,7 @@
    "awardMin": 10000,
    "awardMax": 10000,
    "award": "$10,000.00",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "uccs6493",
@@ -5504,7 +5504,7 @@
    "eligibility": [
     "Students with a GPA of at least 3.0 studying computer science or computer, electrical, aerospace or mechanical engineering. April interviews are part of selection."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "awardKind": "fixed",
@@ -5512,7 +5512,7 @@
    "awardMax": 5000,
    "award": "$5,000.00",
    "group": "uccs-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "uccs6378",
@@ -5525,7 +5525,7 @@
    "eligibility": [
     "Electrical engineering undergraduates with a GPA of 3.2 or higher."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -5536,7 +5536,7 @@
    "awardMax": 5000,
    "award": "$5,000.00",
    "group": "uccs-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "uccs6445",
@@ -5549,7 +5549,7 @@
    "eligibility": [
     "Alumni of Otis High School. Continued funding depends on meeting renewal conditions."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "awardKind": "upTo",
@@ -5560,7 +5560,7 @@
    },
    "award": "up to $20,000 over a four-year period if renewal criteria are met",
    "group": "uccs-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "uccs6524",
@@ -5573,7 +5573,7 @@
    "eligibility": [
     "Engineering and Applied Science undergraduates in computer science, electrical or computer engineering, data analytics and systems engineering, or game design and development."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -5588,7 +5588,7 @@
    "awardMax": 5000,
    "award": "$5,000.00",
    "group": "uccs-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "uccs6325",
@@ -5601,14 +5601,14 @@
    "eligibility": [
     "Full-time students in the final year of an RN, LPN/LVN, BSN or ADN program with at least a 2.75 cumulative GPA. File FAFSA to document need. New awards depend on available funding."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
    "awardMin": 5000,
    "awardMax": 5000,
    "award": "$5,000.00",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "uccs6331",
@@ -5621,7 +5621,7 @@
    "eligibility": [
     "Full-time Colorado residents pursuing a first undergraduate degree with a cumulative GPA of 2.5 or higher and demonstrated need. Submit FAFSA or, for ASSET students, CASFA. Plan for at least part-time work or review the exceptions."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5635,7 +5635,7 @@
    "awardMin": 4000,
    "awardMax": 4000,
    "award": "$4,000.00",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "uccs6526",
@@ -5648,7 +5648,7 @@
    "eligibility": [
     "Registered nurses in undergraduate or graduate nursing at Beth-El with a strong academic record."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -5660,7 +5660,7 @@
    "awardMax": 3000,
    "award": "Typical awards range from $1,000 to $3,000",
    "group": "uccs-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "uccs6241",
@@ -5673,7 +5673,7 @@
    "eligibility": [
     "Continuing engineering students on active duty or veterans of the U.S. military."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -5681,7 +5681,7 @@
    "awardMax": 2500,
    "award": "$2,500.00",
    "group": "uccs-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "uccs6551",
@@ -5694,7 +5694,7 @@
    "eligibility": [
     "Full-time College of Business undergraduates with at least a 3.3 cumulative GPA."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -5704,7 +5704,7 @@
    "awardMin": 2500,
    "awardMax": 2500,
    "award": "$2,500.00",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "waub3528",
@@ -5717,7 +5717,7 @@
    "eligibility": [
     "Returning students who finished one year of ceramics courses at Waubonsee and plan a career in ceramics."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -5728,7 +5728,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "waub3527",
@@ -5741,7 +5741,7 @@
    "eligibility": [
     "Students taking or planning six or more credits in a career or technical education major with at least a 2.0 GPA."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -5752,7 +5752,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "waub3525",
@@ -5765,7 +5765,7 @@
    "eligibility": [
     "Waubonsee student athletes who demonstrate financial need."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5776,7 +5776,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "waub3559",
@@ -5886,7 +5886,7 @@
    "eligibility": [
     "Engineering science majors planning to transfer to a four-year school with at least a 3.0 GPA."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -5897,7 +5897,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "waub3611",
@@ -6006,14 +6006,14 @@
    "eligibility": [
     "Accounting majors with at least a 3.5 overall GPA."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "awardKind": "fixed",
    "awardMin": 2500,
    "awardMax": 2500,
    "award": "$2,500.00",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "uccs6332",
@@ -6026,7 +6026,7 @@
    "eligibility": [
     "Undergraduate nursing students at UCCS selected on academic merit."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6037,7 +6037,7 @@
    "awardMax": 2000,
    "award": "$2,000.00",
    "group": "uccs-general",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "uccs6362",
@@ -6050,14 +6050,14 @@
    "eligibility": [
     "Nursing students with at least a 3.0 GPA and financial need. File FAFSA or CASFA for ASSET students by March 1."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
    "awardMin": 2000,
    "awardMax": 2000,
    "award": "$2,000.00",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "uccs6304",
@@ -6070,7 +6070,7 @@
    "eligibility": [
     "Rising juniors and seniors studying electrical engineering, computer engineering or computer science with a 3.0 cumulative GPA or higher."
    ],
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6084,7 +6084,7 @@
    "awardMin": 1250,
    "awardMax": 1250,
    "award": "$1,250.00",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "uccs6301",
@@ -10965,7 +10965,7 @@
    "sourceUrl": "https://www.legion.org/get-involved/scholarships/the-american-legion-legacy-scholarship",
    "portalUrl": "https://register.legion.org/legacy-scholarship-application",
    "deadline": "2027-03-24",
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -10995,7 +10995,7 @@
     "Financial aid letter and itemized education costs"
    ],
    "deadlineAt": "2027-03-25T04:59:00Z",
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "agric",
@@ -11099,7 +11099,7 @@
    "title": "David H. Clift Scholarship",
    "sponsor": "American Library Association",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-18T18:19:54Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.ala.org/scholarships/david-h-clift-scholarship",
    "eligibility": [
@@ -11128,14 +11128,14 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2026-12-26T18:19:54Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "ala-drewes",
    "title": "Tom and Roberta Drewes Scholarship",
    "sponsor": "American Library Association",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-18T18:19:58Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.ala.org/scholarships/tom-and-roberta-drewes-scholarship",
    "eligibility": [
@@ -11165,14 +11165,14 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2026-12-26T18:19:58Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "ala-gaver",
    "title": "Mary V. Gaver Scholarship",
    "sponsor": "American Library Association",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-18T18:20:01Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.ala.org/scholarships/mary-v-gaver-scholarship",
    "eligibility": [
@@ -11202,14 +11202,14 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2026-12-26T18:20:01Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "ala-hornback",
    "title": "Miriam L. Hornback Scholarship",
    "sponsor": "American Library Association",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-18T18:20:05Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.ala.org/scholarships/miriam-l-hornback-scholarship",
    "eligibility": [
@@ -11239,14 +11239,14 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2026-12-26T18:20:05Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "ala-hoy",
    "title": "Christopher Hoy Scholarship",
    "sponsor": "American Library Association",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-18T18:20:07Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.ala.org/scholarships/christopher-hoy-scholarship",
    "eligibility": [
@@ -11275,14 +11275,14 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2026-12-26T18:20:07Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "ala-leisner",
    "title": "Tony B. Leisner Scholarship",
    "sponsor": "American Library Association",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-18T18:20:14Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.ala.org/scholarships/tony-b-leisner-scholarship",
    "eligibility": [
@@ -11312,14 +11312,14 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2026-12-26T18:20:14Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "ala-lyman",
    "title": "Peter Lyman Memorial/SAGE Scholarship in New Media",
    "sponsor": "American Library Association",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-18T18:20:16Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.ala.org/scholarships/peter-lyman-memorialsage-scholarship-new-media",
    "eligibility": [
@@ -11345,14 +11345,14 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2026-12-26T18:20:16Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "ala-century",
    "title": "ALA Century Scholarship",
    "sponsor": "American Library Association",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-18T18:20:11Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.ala.org/scholarships/ala-century-scholarship",
    "eligibility": [
@@ -11382,7 +11382,7 @@
     "Sealed official transcripts by mail, received by March 1",
     "Medical documentation of disability and required services"
    ],
-   "expiresAt": "2026-12-26T18:20:11Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "architects-next-ug",
@@ -11499,7 +11499,7 @@
    "title": "Yann Weymouth Graduate Scholarship",
    "sponsor": "Architects Foundation",
    "deadline": "2027-01-15",
-   "checkedAt": "2026-12-18T18:19:55Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://architectsfoundation.org/scholarships/yann-weymouth-graduate-scholarship/",
    "eligibility": [
@@ -11526,7 +11526,7 @@
     "Two recommendations addressed to the 2027 Selection Committee",
     "Portfolio of 5–15 files addressing the AIA design framework"
    ],
-   "expiresAt": "2026-12-26T18:19:55Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "legion-aux-kids",
@@ -11719,7 +11719,7 @@
    "title": "AWS National Scholarships",
    "sponsor": "AWS Foundation",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-18T18:28:49Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.aws.org/career-resources/students/scholarships/national-scholarships/",
    "eligibility": [
@@ -11744,7 +11744,7 @@
     "Education cost breakdown and headshot",
     "FAFSA summary for need-based funds"
    ],
-   "expiresAt": "2026-12-26T18:28:49Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "seg-scholarships",
@@ -11782,7 +11782,7 @@
    "title": "NBATA FOUNDATION PRE-ATHLETIC TRAINING SCHOLARSHIP",
    "sponsor": "NATA Research & Education Foundation",
    "deadline": "2027-01-15",
-   "checkedAt": "2026-12-18T18:20:29Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.natafoundation.org/education/scholarships/",
    "eligibility": [
@@ -11805,14 +11805,14 @@
     "Recommender details and completed recommendation by the deadline",
     "FAFSA submission summary"
    ],
-   "expiresAt": "2026-12-26T18:20:29Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "nata-professional",
    "title": "PROFESSIONAL LEVEL SCHOLARSHIP",
    "sponsor": "NATA Research & Education Foundation",
    "deadline": "2027-01-15",
-   "checkedAt": "2026-12-18T18:20:29Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.natafoundation.org/education/scholarships/",
    "eligibility": [
@@ -11835,14 +11835,14 @@
     "Recommender details and completed recommendation by the deadline",
     "Use a BOC-certified athletic trainer as recommender"
    ],
-   "expiresAt": "2026-12-26T18:20:29Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "nata-post",
    "title": "POST-PROFESSIONAL LEVEL SCHOLARSHIP",
    "sponsor": "NATA Research & Education Foundation",
    "deadline": "2027-01-15",
-   "checkedAt": "2026-12-18T18:20:29Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.natafoundation.org/education/scholarships/",
    "eligibility": [
@@ -11868,14 +11868,14 @@
     "Recommender details and completed recommendation by the deadline",
     "Use a BOC-certified athletic trainer as recommender"
    ],
-   "expiresAt": "2026-12-26T18:20:29Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "cfc-nick",
    "title": "Be Like Nick Scholarship",
    "sponsor": "Cancer for College",
    "deadline": "2027-03-31",
-   "checkedAt": "2026-12-18T18:20:43Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://cancerforcollege.org/available-scholarships/",
    "eligibility": [
@@ -11888,14 +11888,14 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-26T18:20:43Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "cfc-miller",
    "title": "Bryce Miller Memorial Scholarship",
    "sponsor": "Cancer for College",
    "deadline": "2027-03-31",
-   "checkedAt": "2026-12-18T18:20:43Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://cancerforcollege.org/available-scholarships/",
    "eligibility": [
@@ -11908,14 +11908,14 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-26T18:20:43Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "cfc-wray",
    "title": "Dan X. Wray Dream Big Memorial Scholarship",
    "sponsor": "Cancer for College",
    "deadline": "2027-03-31",
-   "checkedAt": "2026-12-18T18:20:43Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://cancerforcollege.org/available-scholarships/",
    "eligibility": [
@@ -11928,14 +11928,14 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-26T18:20:43Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "cfc-great",
    "title": "Go and Be Great Scholarship",
    "sponsor": "Cancer for College",
    "deadline": "2027-03-31",
-   "checkedAt": "2026-12-18T18:20:43Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://cancerforcollege.org/available-scholarships/",
    "eligibility": [
@@ -11948,14 +11948,14 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-26T18:20:43Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "cfc-byck",
    "title": "Jackson Byck Memorial Scholarship",
    "sponsor": "Cancer for College",
    "deadline": "2027-03-31",
-   "checkedAt": "2026-12-18T18:20:43Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://cancerforcollege.org/available-scholarships/",
    "eligibility": [
@@ -11968,14 +11968,14 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-26T18:20:43Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "cfc-salzetti",
    "title": "Kay Salzetti Memorial Scholarship",
    "sponsor": "Cancer for College",
    "deadline": "2027-03-31",
-   "checkedAt": "2026-12-18T18:20:43Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://cancerforcollege.org/available-scholarships/",
    "eligibility": [
@@ -11988,14 +11988,14 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-26T18:20:43Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "cfc-difference",
    "title": "Making a Difference Scholarship",
    "sponsor": "Cancer for College",
    "deadline": "2027-03-31",
-   "checkedAt": "2026-12-18T18:20:43Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://cancerforcollege.org/available-scholarships/",
    "eligibility": [
@@ -12008,14 +12008,14 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-26T18:20:43Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "cfc-mccoy",
    "title": "McCoy Family Scholarship",
    "sponsor": "Cancer for College",
    "deadline": "2027-03-31",
-   "checkedAt": "2026-12-18T18:20:43Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://cancerforcollege.org/available-scholarships/",
    "eligibility": [
@@ -12028,14 +12028,14 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-26T18:20:43Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "cfc-old",
    "title": "Old Family Scholarship",
    "sponsor": "Cancer for College",
    "deadline": "2027-03-31",
-   "checkedAt": "2026-12-18T18:20:43Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://cancerforcollege.org/available-scholarships/",
    "eligibility": [
@@ -12048,14 +12048,14 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-26T18:20:43Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "cfc-phoenix",
    "title": "Phoenix Rising from the Ashes Scholarship",
    "sponsor": "Cancer for College",
    "deadline": "2027-03-31",
-   "checkedAt": "2026-12-18T18:20:43Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://cancerforcollege.org/available-scholarships/",
    "eligibility": [
@@ -12068,14 +12068,14 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-26T18:20:43Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "cfc-cohen",
    "title": "Zach Cohen Memorial Scholarship",
    "sponsor": "Cancer for College",
    "deadline": "2027-03-31",
-   "checkedAt": "2026-12-18T18:20:43Z",
+   "checkedAt": "2026-12-20T15:10:22Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://cancerforcollege.org/available-scholarships/",
    "eligibility": [
@@ -12088,7 +12088,7 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-26T18:20:43Z"
+   "expiresAt": "2026-12-28T15:10:22Z"
   },
   {
    "id": "nesa-cooke",
@@ -12721,6 +12721,290 @@
     "kind": "statement"
    },
    "expiresAt": "2026-12-27T00:00:00Z"
+  },
+  {
+   "id": "ams-first-year-2027",
+   "title": "AMS First-Year Undergraduate Scholarship",
+   "sponsor": "American Meteorological Society",
+   "award": "$5000",
+   "awardKind": "total",
+   "awardMin": 5000,
+   "awardMax": 5000,
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 PM EST",
+   "deadlineTimeZone": "America/New_York",
+   "portalUrl": "https://apply.ametsoc.org/prog/ams_first-year_undergraduate_scholarship/",
+   "sourceUrl": "https://www.ametsoc.org/ams/information-for/students/ams-scholarships-and-fellowships/ams-first-year-undergraduate-scholarship/",
+   "checkedAt": "2026-12-20T00:00:00Z",
+   "dateAdded": "2026-12-20",
+   "region": "US",
+   "where": "United States",
+   "levels": [
+    "hs"
+   ],
+   "sensitive": true,
+   "eligibility": [
+    "Start college full time in fall 2027 with a GPA of at least 3.0 out of 4.0. Applicants must be U.S. citizens or permanent residents.",
+    "Plan to study the atmosphere or a related ocean or water science. Marine biology is excluded."
+   ],
+   "materials": [
+    "Unofficial high school transcript covering three years",
+    "One recommendation from a teacher, counselor or professional outside your family"
+   ],
+   "steps": [
+    "Sign in to the AMS application and invite your reference.",
+    "Upload your grades and finish every section before the deadline."
+   ],
+   "portalLogin": true,
+   "term": "$2500 in each of the first two years",
+   "renewal": {
+    "kind": "conditional",
+    "text": "The second payment depends on successfully finishing the first year."
+   },
+   "deadlineAt": "2027-02-01T04:59:00Z",
+   "expiresAt": "2026-12-28T00:00:00Z"
+  },
+  {
+   "id": "ams-senior-2027",
+   "title": "AMS Senior Named Scholarships",
+   "sponsor": "American Meteorological Society",
+   "award": "$2000 to $10,000",
+   "awardKind": "range",
+   "awardMin": 2000,
+   "awardMax": 10000,
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 PM EST",
+   "deadlineTimeZone": "America/New_York",
+   "portalUrl": "https://apply.ametsoc.org/prog/ams_senior_named_scholarship_/",
+   "sourceUrl": "https://www.ametsoc.org/ams/information-for/students/ams-scholarships-and-fellowships/ams-senior-named-scholarships/",
+   "checkedAt": "2026-12-20T00:00:00Z",
+   "dateAdded": "2026-12-20",
+   "region": "US",
+   "where": "United States",
+   "levels": [
+    "ug"
+   ],
+   "sensitive": true,
+   "eligibility": [
+    "Enter your last undergraduate year in fall 2027 in atmospheric science or a related field. Be ready to show full-time acceptance at an accredited U.S. institution when the award is made.",
+    "You need a 3.0 GPA or higher on a 4.0 scale and U.S. citizenship or permanent residency."
+   ],
+   "materials": [
+    "Transcripts",
+    "Three professional recommendations from instructors, internship mentors or other nonrelatives",
+    "A description of your accomplishments and career plans"
+   ],
+   "steps": [
+    "Open the senior scholarship application and request all three recommendations.",
+    "Complete the personal questions and submit your academic records."
+   ],
+   "portalLogin": true,
+   "deadlineAt": "2027-02-01T04:59:00Z",
+   "expiresAt": "2026-12-28T00:00:00Z"
+  },
+  {
+   "id": "ams-graduate-2027",
+   "title": "AMS Graduate Fellowships",
+   "sponsor": "American Meteorological Society",
+   "award": "$5,000 to $26,000",
+   "awardKind": "range",
+   "awardMin": 5000,
+   "awardMax": 26000,
+   "deadline": "2027-01-15",
+   "deadlineTime": "11:59 PM EST",
+   "deadlineTimeZone": "America/New_York",
+   "portalUrl": "https://apply.ametsoc.org/prog/ams_graduate_fellowship/",
+   "sourceUrl": "https://www.ametsoc.org/ams/information-for/students/ams-scholarships-and-fellowships/ams-graduate-fellowships/",
+   "checkedAt": "2026-12-20T00:00:00Z",
+   "dateAdded": "2026-12-20",
+   "region": "US",
+   "where": "United States",
+   "levels": [
+    "gr"
+   ],
+   "sensitive": true,
+   "eligibility": [
+    "Begin your first graduate year in fall 2027 at an accredited U.S. institution in atmospheric science or a related field. Applicants who already hold a master’s degree are excluded.",
+    "You need U.S. citizenship or permanent residency and a GPA of at least 3.0 out of 4.0."
+   ],
+   "materials": [
+    "Three written references",
+    "Official transcripts"
+   ],
+   "steps": [
+    "Complete the AMS graduate fellowship form and arrange your references.",
+    "Follow the portal instructions to have an official transcript sent for verification in addition to uploading your copy."
+   ],
+   "portalLogin": true,
+   "term": "Stipend for nine months of the academic year",
+   "deadlineAt": "2027-01-16T04:59:00Z",
+   "expiresAt": "2026-12-28T00:00:00Z"
+  },
+  {
+   "id": "ams-history-2027",
+   "title": "AMS Graduate Fellowship in the History of Science",
+   "sponsor": "American Meteorological Society",
+   "award": "$20,000",
+   "awardKind": "fixed",
+   "awardMin": 20000,
+   "awardMax": 20000,
+   "deadline": "2027-01-15",
+   "deadlineTime": "11:59 PM EST",
+   "deadlineTimeZone": "America/New_York",
+   "portalUrl": "https://apply.ametsoc.org/prog/ams_graduate_fellowship_in_the_history_of_science/",
+   "sourceUrl": "https://www.ametsoc.org/ams/information-for/students/ams-scholarships-and-fellowships/ams-graduate-fellowship-in-the-history-of-science/",
+   "checkedAt": "2026-12-20T00:00:00Z",
+   "dateAdded": "2026-12-20",
+   "region": "US",
+   "where": "United States",
+   "levels": [
+    "gr"
+   ],
+   "sensitive": false,
+   "eligibility": [
+    "Be in good standing as a graduate student at a U.S. institution. Your dissertation must explore the history of atmospheric science or related ocean or water sciences.",
+    "Use the funding in the award year and present your work at the following AMS meeting’s History Symposium."
+   ],
+   "materials": [
+    "Cover letter and CV",
+    "Official undergraduate and graduate transcripts",
+    "Dissertation topic and research plan in no more than ten pages",
+    "Three recommendations, including one from your dissertation advisor"
+   ],
+   "steps": [
+    "Open the history fellowship application and request recommendations.",
+    "Upload the research plan and other documents, then submit all sections together."
+   ],
+   "portalLogin": true,
+   "term": "One year of dissertation research",
+   "deadlineAt": "2027-01-16T04:59:00Z",
+   "expiresAt": "2026-12-28T00:00:00Z"
+  },
+  {
+   "id": "ams-grotjahn-2027",
+   "title": "The Richard Grotjahn Research Fellowship in Extremes",
+   "sponsor": "American Meteorological Society",
+   "award": "$10,000",
+   "awardKind": "fixed",
+   "awardMin": 10000,
+   "awardMax": 10000,
+   "deadline": "2027-01-31",
+   "deadlineTime": "11:59 PM EST",
+   "deadlineTimeZone": "America/New_York",
+   "portalUrl": "https://apply.ametsoc.org/prog/the_richard_grotjahn_research_fellowship_in_extremes/",
+   "sourceUrl": "https://www.ametsoc.org/ams/information-for/students/ams-scholarships-and-fellowships/the-richard-grotjahn-research-fellowship-in-extremes/",
+   "checkedAt": "2026-12-20T00:00:00Z",
+   "dateAdded": "2026-12-20",
+   "region": "US",
+   "where": "North America",
+   "levels": [
+    "gr"
+   ],
+   "sensitive": false,
+   "eligibility": [
+    "Be enrolled in an accredited North American master’s or doctoral program in meteorology, atmospheric science or a related discipline. Complete at least one year before applying.",
+    "Choose a mentor for a project on extreme events. Recipients must report results within 11 months and submit an abstract for the AMS annual meeting. Presenters must register and may use the stipend toward meeting costs."
+   ],
+   "materials": [
+    "Official or unofficial transcript",
+    "Proposal of up to two pages, including supporting material, and a budget",
+    "Mentor confirmation and two faculty letters"
+   ],
+   "steps": [
+    "Choose a mentor you would be unlikely to work with otherwise and review the proposal formatting rules.",
+    "Complete the online application. Follow the sponsor’s email instructions for supporting materials."
+   ],
+   "portalLogin": true,
+   "deadlineAt": "2027-02-01T04:59:00Z",
+   "expiresAt": "2026-12-28T00:00:00Z"
+  },
+  {
+   "id": "farm-kids-2027",
+   "title": "Farm Kids for College Scholarship Competition",
+   "sponsor": "National Farmers",
+   "award": "$2500, $1500, or $1000",
+   "deadline": "2027-02-16",
+   "portalUrl": "https://www.nationalfarmers.com/Scholarships/Apps/2027-Farm-Kids-App.pdf",
+   "sourceUrl": "https://www.nationalfarmers.com/SCHOLARSHIPS/",
+   "checkedAt": "2026-12-20T00:00:00Z",
+   "dateAdded": "2026-12-20",
+   "region": "US",
+   "where": "United States",
+   "levels": [
+    "hs"
+   ],
+   "sensitive": false,
+   "eligibility": [
+    "Be a high school senior in the United States planning an agriculture major at an accredited college or university. The program includes community and technical colleges."
+   ],
+   "materials": [
+    "Both application pages and two typed essays",
+    "Two references, official school transcript and GPA, plus an official ACT or SAT score",
+    "A recent photo for possible publicity if you win"
+   ],
+   "steps": [
+    "Write about selling farm products together and a strategy that could improve an independent farm’s returns.",
+    "Arrange sealed envelopes for the references, grades and official test score.",
+    "Mail the packet to your state coordinator or the national address if your state has no coordinator. Get a postmark by February 16."
+   ],
+   "awardMin": 1000,
+   "awardMax": 2500,
+   "awardKind": "range",
+   "term": "For the first year of college",
+   "tiers": [
+    {
+     "amount": "$2500"
+    },
+    {
+     "amount": "$1500"
+    },
+    {
+     "amount": "$1000"
+    }
+   ],
+   "essay": {
+    "kind": "required",
+    "note": "Write 850 to 1,200 words in total across both essays."
+   },
+   "expiresAt": "2026-12-28T00:00:00Z"
+  },
+  {
+   "id": "sme-foundation-2027",
+   "title": "SME Education Foundation Scholarships",
+   "sponsor": "SME Education Foundation",
+   "award": "$2,500 - $20,000",
+   "awardKind": "range",
+   "awardMin": 2500,
+   "awardMax": 20000,
+   "deadline": "2027-02-01",
+   "portalUrl": "https://scholarships.smeef.org/applications/",
+   "sourceUrl": "https://www.smeef.org/sme-education-foundation-scholarships/scholarship-opportunities/",
+   "checkedAt": "2026-12-20T00:00:00Z",
+   "dateAdded": "2026-12-20",
+   "region": "US",
+   "where": "United States or Canada",
+   "levels": [
+    "hs",
+    "cc",
+    "ug"
+   ],
+   "sensitive": true,
+   "eligibility": [
+    "Graduating seniors and current college students can apply for manufacturing-related technical studies at an accredited U.S. or Canadian college or university. The minimum GPA is 2.0. Full-time and part-time students may apply.",
+    "Applicants must be citizens or permanent residents of the U.S. or Canada, or hold a student visa. Individual awards have additional criteria."
+   ],
+   "materials": [
+    "Transcripts and a list of STEM courses for your grade level",
+    "Short answers about your manufacturing career plans",
+    "Two references, including a faculty member",
+    "Pell-eligible high school seniors seeking need-based funding must include their FAFSA Submission Summary."
+   ],
+   "steps": [
+    "Create a scholarship account or sign in with your existing one.",
+    "Request recommendations, attach your materials and submit once for all matching awards."
+   ],
+   "portalLogin": true,
+   "expiresAt": "2026-12-28T00:00:00Z"
   }
  ]
 }
