@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 1797794949,
- "generatedAt": "2026-12-20T19:29:09Z",
+ "revision": 1797835372,
+ "generatedAt": "2026-12-21T06:42:52Z",
  "config": {
   "adsOn": false,
   "adFirst": 3,
@@ -6317,7 +6317,7 @@
    "eligibility": [
     "Education majors, especially those interested in working in higher education."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6328,7 +6328,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_3b97349a35089639bdc469f1390ab39bf148afe9aeacca5fed2479f32d13a667"
   },
   {
@@ -6342,7 +6342,7 @@
    "eligibility": [
     "Returning students with a cumulative GPA of 2.5 or higher."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6358,7 +6358,7 @@
    "awardMin": 1000,
    "awardMax": 1000,
    "award": "$1,000.00",
-   "expiresAt": "2026-12-26T18:33:27Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_5e719a95b0d3da0a480cf57ed1ef000fe3f9f8a45879e7c69b62e3e182edbbf1"
   },
   {
@@ -6372,7 +6372,7 @@
    "eligibility": [
     "Kendall County residents with a GPA of 2.5 or higher."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6383,7 +6383,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_1c4878fb634e8f4fdfad1fb86afe7c41e310a0678e7d7e3ba193ca526ba7076b"
   },
   {
@@ -6397,7 +6397,7 @@
    "eligibility": [
     "Students living in the Waubonsee district who show academic potential."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6408,7 +6408,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_7243af4cd6061cf4ea1b9bf150143a4fb41c29a9b844770b9a5a54dce053032f"
   },
   {
@@ -6497,7 +6497,7 @@
    "eligibility": [
     "District residents with community service and a GPA of 2.5 or higher planning a career helping people with hearing or vision disabilities."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6508,7 +6508,7 @@
    "awardMax": 500,
    "award": "$500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_b4c6ae57df13673b4d56a4223893cbe6897059b0918b0903d62e014cf3278315"
   },
   {
@@ -6522,7 +6522,7 @@
    "eligibility": [
     "Women living in the district with U.S. citizenship and a 3.0 GPA or higher. West Aurora High graduates get preference."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6533,7 +6533,7 @@
    "awardMax": 500,
    "award": "$500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_b220cec152f9f9cb32b97e3784c5ca2526cfb36058e4e4f8cd701ee7887cba69"
   },
   {
@@ -6647,7 +6647,7 @@
    "eligibility": [
     "High school graduates with a GPA of at least 3.0 in Waubonsee Automotive Technology who completed a high school or vocational automotive program."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6658,7 +6658,7 @@
    "awardMax": 500,
    "award": "$500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_8ed48dab10fee82a1f0d6480c61fc913c3cb19159b6677e152b0f5d08e9112eb"
   },
   {
@@ -7342,7 +7342,7 @@
    "eligibility": [
     "Full-time students. Past recipients receive preference."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -7353,7 +7353,7 @@
    "awardMax": 5000,
    "award": "$5,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_6507016911ebc80e4b01187a78e661030bfb2b25992c3a2dbf57d03eb53cd765"
   },
   {
@@ -7367,7 +7367,7 @@
    "eligibility": [
     "Returning students accepted to Waubonsee nursing with financial need. Preference for plans to specialize in hospice care."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7378,7 +7378,7 @@
    "awardMax": 3500,
    "award": "$3,500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_e8c0b52ca5a6e21c40c245e3c4060c95f3e22d745fe00c557316fc59b4d0acbb"
   },
   {
@@ -7392,7 +7392,7 @@
    "eligibility": [
     "Returning students with 30 or more completed credits and a GPA of 2.0 or higher. Leadership, service and campus involvement are considered."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -7403,7 +7403,7 @@
    "awardMax": 2500,
    "award": "$2,500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_889e4b125008ea2b7a378941818d61b651c6d1bc7fbf909813e3f1a9adbf4961"
   },
   {
@@ -7442,7 +7442,7 @@
    "eligibility": [
     "Students with financial need pursuing an applied science associate degree in Industry and Manufacturing."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7453,7 +7453,7 @@
    "awardMax": 2000,
    "award": "$2,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_7478162a07a79549615f8bef938623d9c5f60800bb0c0a5df89822b14e769b4b"
   },
   {
@@ -7467,7 +7467,7 @@
    "eligibility": [
     "Waubonsee district residents with financial need and at least a 3.0 GPA."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7478,7 +7478,7 @@
    "awardMax": 1950,
    "award": "$1,950.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_63c521fc5be7a4c15d4271d344c893615a6cb0613418eb4956a8e92ec28b53c9"
   },
   {
@@ -7542,7 +7542,7 @@
    "eligibility": [
     "Returning fine arts majors living in the district who have completed 15 or more semester hours at Waubonsee and earned at least a 3.0 GPA."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -7553,7 +7553,7 @@
    "awardMax": 1750,
    "award": "$1,750.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_6167f1893cfdc92d16e8df4f5275e1e971a7dc8bea80dde647b4c530fd4359cc"
   },
   {
@@ -7567,7 +7567,7 @@
    "eligibility": [
     "Kane County women over 25 who have dependents."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7578,7 +7578,7 @@
    "awardMax": 1750,
    "award": "$1,750.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_b77c485bc6170ac6b7c8cc2f407074d031b11b014648671d91858d8baf12a252"
   },
   {
@@ -7592,7 +7592,7 @@
    "eligibility": [
     "Returning district residents with at least 12 completed Waubonsee credits, a GPA of 3.0 or higher and financial need."
    ],
-   "checkedAt": "2026-12-18T18:33:27Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7603,7 +7603,7 @@
    "awardMax": 1500,
    "award": "$1,500.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-26T18:33:27Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_163033f33e6a59ac32674efd8e01447067f273467f9bd95f680fcc8598fb11e4"
   },
   {
@@ -8067,7 +8067,7 @@
    "eligibility": [
     "Clinton, Eaton or Ingham County residents in Manufacturing Engineering Technology or Industrial Manufacturing Engineering Technology with 12 or more credits and a cumulative GPA of at least 2.5."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -8078,7 +8078,7 @@
    "awardMax": 2000,
    "award": "$2,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_78da76fbc6855c4b7668df9f78c29d69e0cc4176aecfab13e55759d76d509d71"
   },
   {
@@ -8092,7 +8092,7 @@
    "eligibility": [
     "District residents studying Technology Careers with at least 12 credits and a minimum 3.0 cumulative GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -8103,7 +8103,7 @@
    "awardMax": 2000,
    "award": "$2,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_3289e46ba352fb2970ec4029a42554250f658566f2ebb9aaf0953141108559c4"
   },
   {
@@ -8117,7 +8117,7 @@
    "eligibility": [
     "STEM majors taking at least six credits with a GPA of 3.0 or higher. Need is considered."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -8128,7 +8128,7 @@
    "awardMax": 2000,
    "award": "$2,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_6c21b4151757026abdb1e419d81f8298e8e704b363719a5bba24112e362d0c66"
   },
   {
@@ -8142,7 +8142,7 @@
    "eligibility": [
     "District residents in the transfer program pursuing a first degree with at least 12 credits and a 3.0 cumulative GPA or higher. Need is considered."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -8152,7 +8152,7 @@
    "awardMin": 2000,
    "awardMax": 2000,
    "award": "$2,000",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_18e29ce02862bc00eb5932303d817b21a1ef6d1f2e793d35222cd6ab6e1dd5e3"
   },
   {
@@ -8341,7 +8341,7 @@
    "eligibility": [
     "Full-time high school graduates with two years of Waubonsee district residency, a GPA of at least 2.5 and financial need."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -8352,7 +8352,7 @@
    "awardMax": 1150,
    "award": "$1,150.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_cc778654a30e702dc5f3906f5402fff14aab595b1ded9b1e603e0974c3f9d5d4"
   },
   {
@@ -8366,7 +8366,7 @@
    "eligibility": [
     "Students planning to work as sign language interpreters."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -8377,7 +8377,7 @@
    "awardMax": 1100,
    "award": "$1,100.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_4d37af15053ad5c8b710159f6c1e00f78646e2427b1d9b5662f110e117d13a3c"
   },
   {
@@ -8601,7 +8601,7 @@
    "eligibility": [
     "Returning performing arts majors with demonstrated ability and a minimum 2.5 GPA."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -8612,7 +8612,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_8a111c1ed7d920db953028a3ff94305cc9c3ed35233c2fc924e6a51e9df07d9d"
   },
   {
@@ -8881,7 +8881,7 @@
    "eligibility": [
     "Students with at least six credits and a minimum cumulative 2.0 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -8892,7 +8892,7 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_5742dbe540dddcc3db1fbee84f41245afaea7921231e2a575ad2f195a1e80780"
   },
   {
@@ -8906,7 +8906,7 @@
    "eligibility": [
     "District residents taking 12 or more credits with at least a 2.0 GPA in accounting, science, business, engineering, education, communications or Health Careers and planning a bachelor’s degree. Women entering college for the first time preferred. Need is considered."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -8917,7 +8917,7 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_72206b968e7c4b90e4889b17e936bd94a3ec484338c9e6eb6dfe7e77aca5a084"
   },
   {
@@ -8931,7 +8931,7 @@
    "eligibility": [
     "Business or finance students living in the district with at least 12 credits and a GPA of 2.75 or higher. Need is considered."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -8942,7 +8942,7 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_e6d78d6d1cdfbc6004a58115898f715e5495c181f12c12cc13c2b55794f8bb7c"
   },
   {
@@ -8956,7 +8956,7 @@
    "eligibility": [
     "Business students preparing for banking or finance careers taking six or more credits with a GPA of at least 2.0. Need is considered."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -8967,7 +8967,7 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_93ddb2786bc4eb51d60ce0e78e2447428987c02165b68eec77b69d04210b5c97"
   },
   {
@@ -8981,7 +8981,7 @@
    "eligibility": [
     "Nursing degree students with a minimum 3.0 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -8992,7 +8992,7 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_7d97dbdebcbb00e50a5738a2d10b2cbcfac1bc7f9d14e009e073370db58aa688"
   },
   {
@@ -9006,7 +9006,7 @@
    "eligibility": [
     "In-district criminal justice or law enforcement students with at least 12 credits and a minimum 3.0 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9017,7 +9017,7 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_2e7902ce5f9c306191bd57c458a8b3d464e71a5758ee8df39d8d3318f7d0c24b"
   },
   {
@@ -9031,7 +9031,7 @@
    "eligibility": [
     "District residents taking at least six credits with a minimum cumulative 2.0 GPA. Preference for City of Lansing residents and the greatest financial need."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9042,7 +9042,7 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_8b84d660c5639fca12d7c57db77ec9c257b56f69cdc7df2dec8b777f7971d179"
   },
   {
@@ -9056,7 +9056,7 @@
    "eligibility": [
     "Performing arts, communications or English students in creative writing, journalism or literature with at least 24 credits completed, six or more current credits and a cumulative GPA of at least 3.0. Need is considered."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9067,7 +9067,7 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_29ea10743ae68587350b1f8f84cc35069cd599865eef733a3d7da12a9736e2eb"
   },
   {
@@ -9081,7 +9081,7 @@
    "eligibility": [
     "Graduating Holt High seniors in criminal justice or the Mid-Michigan Police Academy taking at least 12 credits with a cumulative GPA of 3.0 or higher. Need is considered."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9092,7 +9092,7 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_bd9926923b44308f549bf354f0dca42dc064328dfe34ef862bf63bc19f39733c"
   },
   {
@@ -9106,7 +9106,7 @@
    "eligibility": [
     "Manufacturing, engineering or health care students taking at least six credits with a minimum 2.5 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9117,7 +9117,7 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_0b01934b12b0561ee3cd181d8ade9c4d269c75c32118c72c5699aa54a3dd71a5"
   },
   {
@@ -9131,7 +9131,7 @@
    "eligibility": [
     "District residents studying education with four-year transfer plans, six or more credits and a cumulative GPA of 2.0 or higher. Tutoring, playground work or school volunteering preferred. Need is considered."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9141,7 +9141,7 @@
    "awardMin": 1000,
    "awardMax": 1000,
    "award": "$1000",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_e595faed043eafb9217153716fac38420d36e661f4828b7bdc754ed6bd5fdf1c"
   },
   {
@@ -9155,7 +9155,7 @@
    "eligibility": [
     "Transfer or liberal arts students pursuing a first degree with at least 12 credits and a minimum 3.0 GPA."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -9166,7 +9166,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_fc2adae8353ecffe0c7dfada98fbc711ba51d3a01bb6ebe8530a649883e717f8"
   },
   {
@@ -9180,7 +9180,7 @@
    "eligibility": [
     "Accounting students with six or more credits and a minimum GPA of 2.5. Need is considered."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9191,7 +9191,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_b334476e31a153c34a31bb7756c250f102996f11a52bd7dffcebd45b5f102b48"
   },
   {
@@ -9205,7 +9205,7 @@
    "eligibility": [
     "Full-time Aviation Technology students with at least 12 credits each semester and a minimum GPA of 3.0 who agree to tour a local Duncan Aviation facility. Need is considered."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9215,7 +9215,7 @@
    "awardMin": 1000,
    "awardMax": 1000,
    "award": "$1,000",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_43e1483c975490699353b35293f18c5580ebf99a0153943d98a22a0cf509adca"
   },
   {
@@ -9229,7 +9229,7 @@
    "eligibility": [
     "First-generation students with a high school diploma or GED, at least six credits and a minimum 2.5 GPA. No family member, including parents, siblings or grandparents, may have pursued education beyond high school. Need is considered."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9240,7 +9240,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_b30568d0d0e2a57abb9167d0a84800f74abc2a07969aa67295e325d1dd081a79"
   },
   {
@@ -9254,7 +9254,7 @@
    "eligibility": [
     "Management, marketing or business students living in the district with at least 12 credits and a 3.0 GPA or higher. Need is considered."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9265,7 +9265,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_5158412c6017045c33156e90c02a074023e8460bd047ad18c3a9dc5d6a30c717"
   },
   {
@@ -9279,7 +9279,7 @@
    "eligibility": [
     "Education degree students with six or more credits and at least a 2.5 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9290,7 +9290,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_19383d9caa8b537496a1d4829d88110ef996c29faff19d208a178e7527c46d6c"
   },
   {
@@ -9304,7 +9304,7 @@
    "eligibility": [
     "Business students taking six or more credits with at least a 2.5 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9315,7 +9315,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_ee3c0893f3ba0aac70eb846eada821cde201a7c23f0c35d92510c78737885a65"
   },
   {
@@ -9329,7 +9329,7 @@
    "eligibility": [
     "Full-time nursing students with at least 12 billable hours and a 3.0 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9340,7 +9340,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_955b9bb020e1ec7508a393766c55542668de2465378bf9d385da42b1eb869594"
   },
   {
@@ -9737,7 +9737,7 @@
    "eligibility": [
     "In-state nursing students with at least a 3.0 GPA. Hospice or end-of-life care interests preferred. Need is considered."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9747,7 +9747,7 @@
    "awardMin": 1000,
    "awardMax": 1000,
    "award": "$1,000",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_bdbbfea6d13227d72411db1246d47a291287a3ab8e4614ed0b05422bdeac491b"
   },
   {
@@ -9761,7 +9761,7 @@
    "eligibility": [
     "District residents studying accounting with at least 12 credits and a minimum cumulative GPA of 3.0. Preference for applicants from minority backgrounds."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9771,7 +9771,7 @@
    "awardMin": 1000,
    "awardMax": 1000,
    "award": "$1,000",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_849caa83aa4e91013e32f1d04c17fa3a928409b196889f90cef38d5816e16868"
   },
   {
@@ -9785,7 +9785,7 @@
    "eligibility": [
     "World languages or STEM students with at least six credits. Interest in both areas receives preference. Need is considered."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9795,7 +9795,7 @@
    "awardMin": 1000,
    "awardMax": 1000,
    "award": "$1,000",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_2da62a914b24715dfa9caeb4d72dd533814ea3477342472e02072083389495a7"
   },
   {
@@ -9809,7 +9809,7 @@
    "eligibility": [
     "EMS, paramedic or Fire Academy students with six or more credits. Second semester or later except for fire students. A direct patient care program may qualify if no primary candidates do. Need is considered."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9820,7 +9820,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_560ae6dca9b9f98166e54662c0377e23327a159e3f290aa64020b6966cd6b6c9"
   },
   {
@@ -9834,7 +9834,7 @@
    "eligibility": [
     "Students in Communications, Media and the Arts, including TV or radio, or theatre or performing arts with a minimum 2.5 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9845,7 +9845,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_b4f1d5145b7a217fa421f468d3740c5769a52a594ec1ec0727290e743efacc0a"
   },
   {
@@ -9859,7 +9859,7 @@
    "eligibility": [
     "Mason High graduates in business, criminal justice, law, political science or health and public service with at least 12 credits and a minimum 2.5 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9870,7 +9870,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_71a7017089ffde79b03218332d5834e5c96c5c9606dc89b93754ac0df482e506"
   },
   {
@@ -9884,7 +9884,7 @@
    "eligibility": [
     "Full- or part-time international students with at least a 2.0 GPA. Other students studying international business may qualify if no international applicant is eligible. Need is considered."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9895,7 +9895,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_b784327588932bd2b5027dd66b39e5ccdb9b1c56f63323929b98a90785d0d661"
   },
   {
@@ -10512,7 +10512,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Professional applicants need certification or a direct transition from initial training and must have applied to or be attending an accredited degree or certificate program."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -10525,7 +10525,7 @@
     "Résumé or CV",
     "Financial information"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_3d6a96bbfa85b01adba4daad7d5c4fdd012f86aa2042c1acf2af94fcd15b7172"
   },
   {
@@ -10542,7 +10542,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Entry-level applicants must have no primary registry exam pass, at least one semester of radiologic studies beyond prerequisites and a verified program GPA of 3.0 or higher by the deadline."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -10556,7 +10556,7 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_a56ff91dd46d3fed8b445b866777de448f2da15c944cf30fc22ee70b56433c52"
   },
   {
@@ -10573,7 +10573,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Professional applicants need certification or a direct transition from initial training and must have applied to or be attending an accredited degree or certificate program."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -10586,7 +10586,7 @@
     "Résumé or CV",
     "Financial information"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_e10ef5e7999c06191cc4058f6b1a2fb751e295258f05de2dba456a413cfdae1d"
   },
   {
@@ -10603,7 +10603,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Entry-level applicants must have no primary registry exam pass, at least one semester of radiologic studies beyond prerequisites and a verified program GPA of 3.0 or higher by the deadline."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -10617,7 +10617,7 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_94868e54cac384546ca2c92d6b0ddfdd4c3fe199688e93a405b685134cc3c456"
   },
   {
@@ -10634,7 +10634,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Entry-level applicants must have no primary registry exam pass, at least one semester of radiologic studies beyond prerequisites and a verified program GPA of 3.0 or higher by the deadline."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -10648,7 +10648,7 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_9553e29a2db0d56604b9307b3ad3e1ea3fd0021aa4c2695ba8a7b495527428b6"
   },
   {
@@ -10665,7 +10665,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Entry-level applicants must have no primary registry exam pass, at least one semester of radiologic studies beyond prerequisites and a verified program GPA of 3.0 or higher by the deadline."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -10679,7 +10679,7 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_a718c53907883d12cdae95bfbcc972d8b3d06ef8f198d2d627560fb75cd3f3f0"
   },
   {
@@ -10696,7 +10696,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Professional applicants need certification or a direct transition from initial training and must have applied to or be attending an accredited degree or certificate program."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -10709,7 +10709,7 @@
     "Résumé or CV",
     "Financial information"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_0aef78eac29648ef80075c7c2fe67acdc212eb1f09dd19ba38b575c3a79111c9"
   },
   {
@@ -10726,7 +10726,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Entry-level applicants must have no primary registry exam pass, at least one semester of radiologic studies beyond prerequisites and a verified program GPA of 3.0 or higher by the deadline."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -10740,7 +10740,7 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_78a48df82b6fc4d037fb48dd5e851fc3da130a2385da6cf98d5ea533b8e84e3a"
   },
   {
@@ -10757,7 +10757,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Professional applicants need certification or a direct transition from initial training and must have applied to or be attending an accredited degree or certificate program."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -10773,7 +10773,7 @@
    "levels": [
     "gr"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_ba54eb2fa98bf3fc53262cb7c112aace054f820f738de48f880fc5a5b194c96e"
   },
   {
@@ -10790,7 +10790,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Entry-level applicants must have no primary registry exam pass, at least one semester of radiologic studies beyond prerequisites and a verified program GPA of 3.0 or higher by the deadline."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -10804,7 +10804,7 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_024dcc7e3fdbe7029cb50bb37d7f62f63f92927bb70082998ed8df15ee3a40dc"
   },
   {
@@ -10821,7 +10821,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Entry-level applicants must have no primary registry exam pass, at least one semester of radiologic studies beyond prerequisites and a verified program GPA of 3.0 or higher by the deadline."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -10835,7 +10835,7 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_050b03e5dc46c24f36bff4a2b60b9e8ec69004c4f03d713a125bf28fb6f2984d"
   },
   {
@@ -10852,7 +10852,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Professional applicants need certification or a direct transition from initial training and must have applied to or be attending an accredited degree or certificate program."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -10869,7 +10869,7 @@
     "ug",
     "gr"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_0aa8aa00cbb280b4d298f7a90d303ba952caf4712425fd04286b038d4d5a7373"
   },
   {
@@ -10886,7 +10886,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Professional applicants need certification or a direct transition from initial training and must have applied to or be attending an accredited degree or certificate program."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -10903,7 +10903,7 @@
     "ug",
     "gr"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_ee700925fabed5795f7641d2d89ba31e9d926b3020ee65c599ba32cbccbdfec5"
   },
   {
@@ -10920,7 +10920,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Entry-level applicants must have no primary registry exam pass, at least one semester of radiologic studies beyond prerequisites and a verified program GPA of 3.0 or higher by the deadline."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -10934,7 +10934,7 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_f8a73fbe57c0ae458ed254ce4f3442ff87c8201fff28c9824eb68c4193eee4fe"
   },
   {
@@ -10951,7 +10951,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Entry-level applicants must have no primary registry exam pass, at least one semester of radiologic studies beyond prerequisites and a verified program GPA of 3.0 or higher by the deadline."
    ],
-   "checkedAt": "2026-12-19T12:31:45Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -10965,7 +10965,7 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2026-12-27T12:31:45Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_b55c1fa15cb92d1d8341d7f1046710fee77ab5c6e5885e6dc2e54c61149700bd"
   },
   {
@@ -12821,7 +12821,7 @@
    "deadlineTime": "3:00 PM CT",
    "deadlineTimeZone": "America/Chicago",
    "sourceUrl": "https://scholarshipamerica.org/scholarship/dreamaward/",
-   "checkedAt": "2026-12-19T00:00:00Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-19",
    "region": "US",
    "where": "United States",
@@ -12869,7 +12869,7 @@
    "deadlineTime": "3:00 PM CT",
    "deadlineTimeZone": "America/Chicago",
    "sourceUrl": "https://scholarshipamerica.org/scholarship/equitableexcellence/",
-   "checkedAt": "2026-12-19T00:00:00Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-19",
    "region": "US",
    "where": "United States and Puerto Rico",
@@ -12916,7 +12916,7 @@
    "deadlineTime": "3:00 PM CT",
    "deadlineTimeZone": "America/Chicago",
    "sourceUrl": "https://scholarshipamerica.org/scholarship/amazonfutureengineer/",
-   "checkedAt": "2026-12-19T00:00:00Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-19",
    "region": "US",
    "where": "United States",
@@ -12943,7 +12943,7 @@
    "sensitive": true,
    "term": "Up to $10,000 a year for four years, based on the remaining cost.",
    "deadlineAt": "2027-01-05T21:00:00Z",
-   "expiresAt": "2026-12-27T00:00:00Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_de62a89b5bd0f490d1c8355934e41faa3e84a4bce0ef43fa7f38045d47e57d8d"
   },
   {
@@ -12957,7 +12957,7 @@
    "deadlineTime": "3:00 PM CT",
    "deadlineTimeZone": "America/Chicago",
    "sourceUrl": "https://scholarshipamerica.org/scholarship/essentialvisionaries/",
-   "checkedAt": "2026-12-19T00:00:00Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-19",
    "region": "US",
    "where": "United States",
@@ -12992,7 +12992,7 @@
     "text": "Up to four more years or a bachelor’s degree, whichever comes first. Remain in an eligible field with a cumulative GPA of at least 2.0."
    },
    "deadlineAt": "2027-01-11T21:00:00Z",
-   "expiresAt": "2026-12-27T00:00:00Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_9a308b45efbd78f9ec99042e185214dcc71ace3ad4f170114e9af899fa851c2d"
   },
   {
@@ -13007,7 +13007,7 @@
    "deadlineTime": "3:00 PM CT",
    "deadlineTimeZone": "America/Chicago",
    "sourceUrl": "https://scholarshipamerica.org/scholarship/penguinrandomhouse/",
-   "checkedAt": "2026-12-19T00:00:00Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-19",
    "region": "US",
    "where": "United States",
@@ -13035,7 +13035,7 @@
    },
    "term": "$10,000 for a winning entry in each national category.",
    "deadlineAt": "2027-01-15T21:00:00Z",
-   "expiresAt": "2026-12-27T00:00:00Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_e1df417f4d0968713210acf6fb40a857076c06b9989331092f33115da966983a"
   },
   {
@@ -13050,7 +13050,7 @@
    "deadlineTime": "3:00 PM CT",
    "deadlineTimeZone": "America/Chicago",
    "sourceUrl": "https://scholarshipamerica.org/scholarship/nmsurvivors/",
-   "checkedAt": "2026-12-19T00:00:00Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-19",
    "region": "US",
    "where": "United States",
@@ -13084,7 +13084,7 @@
     "text": "One additional year is possible before finishing a bachelor’s degree if you stay full time and the program continues."
    },
    "deadlineAt": "2027-02-01T21:00:00Z",
-   "expiresAt": "2026-12-27T00:00:00Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_32d4c339562892fb6aa020056282a821d91f5cf49639bc90ff9e9bb1150d4855"
   },
   {
@@ -13094,7 +13094,7 @@
    "award": "One award of $10,000 and five awards of $5,000",
    "deadline": "2027-02-20",
    "sourceUrl": "https://www.vrg.org/student/scholar",
-   "checkedAt": "2026-12-19T00:00:00Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-19",
    "region": "US",
    "where": "United States",
@@ -13122,7 +13122,7 @@
    "awardMin": 5000,
    "awardMax": 10000,
    "term": "Six main awards and additional runner-up prizes.",
-   "expiresAt": "2026-12-27T00:00:00Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_aee493dea1693d27a77bd690f3653a853b45255428eba17c9b80b0e301cd2426"
   },
   {
@@ -13133,7 +13133,7 @@
    "deadline": "2027-01-15",
    "portalUrl": "https://form.jotform.com/262585561312154",
    "sourceUrl": "https://www.pollinator.org/gca-fellowship",
-   "checkedAt": "2026-12-19T00:00:00Z",
+   "checkedAt": "2026-12-21T06:42:52Z",
    "dateAdded": "2026-12-19",
    "region": "US",
    "where": "United States",
@@ -13159,7 +13159,7 @@
    "essay": {
     "kind": "statement"
    },
-   "expiresAt": "2026-12-27T00:00:00Z",
+   "expiresAt": "2026-12-29T06:42:52Z",
    "imageKey": "cover_e6d27a7c156cf7e40cc7b38b413945ade804256f17c11da4439a019f93c11a8b"
   },
   {
