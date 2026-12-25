@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 1798180501,
- "generatedAt": "2026-12-25T06:35:01Z",
+ "revision": 1798211204,
+ "generatedAt": "2026-12-25T15:06:44Z",
  "config": {
   "adsOn": false,
   "adFirst": 3,
@@ -186,8 +186,8 @@
    "portalLogin": true,
    "sourceUrl": "https://tacobellfoundation.org/live-mas-scholarship/",
    "credit": "Lead from Open Scholarships by Grudged LLC (CC BY 4.0). Summary adapted from sponsor information.",
-   "checkedAt": "2026-12-22T15:14:44Z",
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": true
   },
@@ -671,8 +671,8 @@
    "sensitive": true,
    "sourceUrl": "https://www.thedream.us/scholarships/national-scholarship/",
    "credit": "Lead from Open Scholarships by Grudged LLC (CC BY 4.0). Summary adapted from sponsor information.",
-   "checkedAt": "2026-12-22T15:14:44Z",
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "dateAdded": "2026-12-17"
   },
   {
@@ -895,8 +895,8 @@
    "portalUrl": "https://waubonsee.academicworks.com/",
    "portalLogin": true,
    "sourceUrl": "https://waubonsee.academicworks.com/opportunities/3870",
-   "checkedAt": "2026-12-22T15:14:44Z",
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": false
   },
@@ -938,11 +938,11 @@
    "eligibility": [
     "Incoming spring 2027 transfer students with PTK officer verification, 48 transferable hours and a 3.25 GPA."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T09:59:59Z",
    "imageKey": "cover_9b8b9cd9ddb6f1c30a011c44138e46069bd162d291ffccf9146c3d4f9b288be3"
   },
   {
@@ -959,7 +959,7 @@
    "eligibility": [
     "Full-time Health Care Management undergraduates preparing for an internship."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -969,7 +969,7 @@
    "essay": {
     "kind": "required"
    },
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_38443e642ad21a059779193ecb49e20b74c925924cf988b169ef3102fc0762ff"
   },
   {
@@ -2605,7 +2605,7 @@
    "eligibility": [
     "Fine Arts and Communication theatre majors. Department application required."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -2613,7 +2613,7 @@
    "extras": [
     "Complete the Theater Arts departmental application"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_0d25e4301b0de1fd00030f888528a2ab54c0693d89cbf8ec9d814b67f1adc35b"
   },
   {
@@ -2627,7 +2627,7 @@
    "eligibility": [
     "Continuing theatre arts students in their second through fourth year. Complete the department application."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -2635,7 +2635,7 @@
    "extras": [
     "Complete the Theater Arts departmental application"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_31599a63a0c38102957a5909eec9396082fbb83ad1fdcab5dbbf51c5e28a6d6a"
   },
   {
@@ -2652,7 +2652,7 @@
    "eligibility": [
     "Theatre majors interested in directing. Department application required."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -2660,7 +2660,7 @@
    "extras": [
     "Complete the Theater Arts departmental application"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_8764a6e88e87b340b4fc03e7cc99e8ed77608b7e770a3f4f1fa32e40503f5282"
   },
   {
@@ -2677,11 +2677,11 @@
    "eligibility": [
     "ADTRAN employee dependents in specified engineering or computing programs. Minimum 3.0 GPA and ACT 25."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_9c6c8188af88855eb82201e1800bcdb12191bb0c8f3e6bd3e51e35f802741c73"
   },
   {
@@ -2698,11 +2698,11 @@
    "eligibility": [
     "Full-time students with community or campus leadership. Fraternity preferences apply."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_2228ad2ec39f4cfc09ffca371c913321461d15a9317ab6faa2bbc0478711b8a9"
   },
   {
@@ -2719,11 +2719,11 @@
    "eligibility": [
     "Full-time students with an eligible documented disability and a 3.0 GPA."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_4489d8388d96ed79ad9261f87b24bb8532f0cbb813c7acdc5e688fb34487dcc0"
   },
   {
@@ -2740,11 +2740,11 @@
    "eligibility": [
     "Graduating seniors with an outstanding record in Asian Studies."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_d6c6784f286a7229e6a13159c171ed75da106e0f554710b2deb7424eb916ba15"
   },
   {
@@ -2761,7 +2761,7 @@
    "eligibility": [
     "Full-time communication studies or film, audio and media arts majors in years two to four. Minimum 2.25 GPA."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -2773,7 +2773,7 @@
     "kind": "required",
     "maxWords": 500
    },
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_342e2ce05194fe1e14bb596c4a5985a1041e3609ff02af626d539ac2aec15d84"
   },
   {
@@ -2805,11 +2805,11 @@
    "eligibility": [
     "Mass communication majors pursuing a career in photojournalism."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_0c7360ae1d2e91409fcbf6beeadeebca32ab0c03f72b9f01ef1e3ee49b716dcc"
   },
   {
@@ -2827,14 +2827,14 @@
     "Allied health students planning patient care careers. Review the eligible programs and enrollment requirements.",
     "Winter 2027 cycle. Check remaining funds before applying."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_f308880650d42ff9bebcb2e4300659b2b699f34739597fc9d66faa6b68149afd"
   },
   {
@@ -2852,14 +2852,14 @@
     "Automotive Technology students with a 2.5 GPA. Include photographs of completed work.",
     "Winter 2027 cycle. Check remaining funds before applying."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_21db109b90a60b6f6582ca295dc6e49a7cd85efeeee4ae21746709c12b03ac1c"
   },
   {
@@ -2877,14 +2877,14 @@
     "Graduates of adult or alternative education programs. Check county rules and secure a recommendation.",
     "Winter 2027 cycle. Check remaining funds before applying."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_e77196e73e38605f972978059b73f9100e28fd73d00de5fbe87da22c75c0c355"
   },
   {
@@ -2902,14 +2902,14 @@
     "Currently enrolled students with documentation of prior foster care.",
     "Winter 2027 cycle. Check remaining funds before applying."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_9246d5621a61668d20ed05dac212a65c447a693085f5c8da5ff296e9e22f7413"
   },
   {
@@ -2927,7 +2927,7 @@
     "Veterinary technician students with a completed program semester, 2.5 GPA and a 250-word essay.",
     "Winter 2027 cycle. Check remaining funds before applying."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -2939,7 +2939,7 @@
     "minWords": 250,
     "maxWords": 250
    },
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_64955c93660c76ab7190d55b44c6f141c81d4be7af41247ef8486a8d48fab7d2"
   },
   {
@@ -2956,7 +2956,7 @@
     "Returning adult veterinary technician students with a completed program semester, 3.0 GPA and a 250-word essay.",
     "Winter 2027 cycle. Check remaining funds before applying."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -2968,7 +2968,7 @@
     "minWords": 250,
     "maxWords": 250
    },
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_eda9ca72b9b1ca168be03ce7abbb309ebc644703be5172d4fb50233c9ac9a831"
   },
   {
@@ -2986,14 +2986,14 @@
     "Students with financial need pursuing qualifying skilled trades. Check Kolping Society preferences.",
     "Winter 2027 cycle. Check remaining funds before applying."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_359f8df79549ba7931cf7d330eddc56243e9da7116d0b1bd6eecbadaf9818f45"
   },
   {
@@ -3010,7 +3010,7 @@
    "eligibility": [
     "Returning students in manufacturing-related fields with at least a 2.5 GPA."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -3018,7 +3018,7 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_20f9b904353734ecef5920602f917ae8f4c429164676abca5a4105cb83217a0b"
   },
   {
@@ -3035,7 +3035,7 @@
    "eligibility": [
     "Full-time English, business or technology majors with a minimum 3.0 GPA."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -3043,7 +3043,7 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_ab43bacaea56245363182d528546bd73f8210518f57061cd1593926610eb2646"
   },
   {
@@ -3060,7 +3060,7 @@
    "eligibility": [
     "Women over 25 returning to school to improve employment skills."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -3068,7 +3068,7 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_0a0389e0e68c70f07a5d5d9eb8b13bd8d76a4a37b8b35440b2b98a3a7a3a97b4"
   },
   {
@@ -3085,7 +3085,7 @@
    "eligibility": [
     "Students with a parent or sibling who completed a Waubonsee certificate or associate degree."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -3093,7 +3093,7 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_1c80e8cfa09b721dfd2a84e5a07f6c3f62e4ea47fb8f56a1b591f2e19f7422a1"
   },
   {
@@ -3110,7 +3110,7 @@
    "eligibility": [
     "Returning communications or humanities students with at least a 2.5 GPA."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -3118,7 +3118,7 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_58a65cd60469a9787aa4bbe4799d778687e0c2e51668cb6c1f4b2747870992e6"
   },
   {
@@ -3135,7 +3135,7 @@
    "eligibility": [
     "District residents with at least a 2.5 GPA."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -3143,7 +3143,7 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_0891f92bf2625ec352b66fc53da1137484c050098c505fc396dfd4603c42425f"
   },
   {
@@ -3160,7 +3160,7 @@
    "eligibility": [
     "Fine arts majors from East Aurora, West Aurora, Marmion Academy or Rosary high schools."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -3168,7 +3168,7 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_b183825d87358c812435c82bdc899b07108eb27eb30b481dcebb6428345b2d4d"
   },
   {
@@ -3185,7 +3185,7 @@
    "eligibility": [
     "Returning students registered with the college’s disability resource center."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -3193,7 +3193,7 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_9f14c346fbaa5beca6a2f286303a6e06d03f5027f4cb5bc82b4544531e4a32ea"
   },
   {
@@ -3210,14 +3210,14 @@
    "eligibility": [
     "District residents with at least a 2.0 GPA. Check the preference for GED graduates."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_1eb78900f7136c5e8940c417b2017e2261c35001136402c20e4a51146ca742f5"
   },
   {
@@ -5210,7 +5210,7 @@
    "title": "Tillman Scholarship",
    "sponsor": "Pat Tillman Foundation",
    "sourceUrl": "https://pattillmanfoundation.org/apply-2027/",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "deadline": "2027-02-01",
    "dateAdded": "2026-12-18",
    "eligibility": [
@@ -5239,7 +5239,7 @@
     "text": "A 3.0 GPA is required for renewal consideration. Check continuing commitments."
    },
    "region": "US",
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_eb7ca59dbe438ddfac7cd3b4c6fa98c64de20f4837e37bfc338b4056caab5489"
   },
   {
@@ -6702,7 +6702,7 @@
    "eligibility": [
     "District residents with a cumulative GPA of at least 2.5. Financial need is considered."
    ],
-   "checkedAt": "2026-12-23T06:34:52Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6713,7 +6713,7 @@
    "awardMax": 3500,
    "award": "$3,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-31T06:34:52Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_611a4d1e1583094f860f1f11b0bb72ad7f05184a0720acce8c321b57d45edcdc"
   },
   {
@@ -6727,7 +6727,7 @@
    "eligibility": [
     "Students in kinesiology, dental, MRI, pre-nursing, health, nursing or EMS with a 2.5 cumulative GPA and six or more credits per semester. Work or volunteer experience preferred."
    ],
-   "checkedAt": "2026-12-23T06:34:52Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6738,7 +6738,7 @@
    "awardMax": 2500,
    "award": "$2,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-31T06:34:52Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_a7fcd1586feb257288e71839aa9dcb5cb0377e019b94527b751a5058f390ff7a"
   },
   {
@@ -6777,7 +6777,7 @@
    "eligibility": [
     "District residents in education or social science with a 3.0 cumulative GPA and six or more credits. Need is considered."
    ],
-   "checkedAt": "2026-12-23T06:34:52Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6788,7 +6788,7 @@
    "awardMax": 2000,
    "award": "$2,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-31T06:34:52Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_3621862b6a0a7b0e3fcf70c13e7f39cee4c8e3142e5f0ed7e6ea1b77d28e2058"
   },
   {
@@ -6802,7 +6802,7 @@
    "eligibility": [
     "Health Careers students in the district taking 12 or more credits with a cumulative GPA of at least 3.0. Need is considered and applicants 25 or older receive preference."
    ],
-   "checkedAt": "2026-12-23T06:34:52Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6813,7 +6813,7 @@
    "awardMax": 2000,
    "award": "$2,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-31T06:34:52Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_0c685db48d2ca5f61e71a972a05957b6d119b9d166afacf8d8e20b9462373b8f"
   },
   {
@@ -6827,7 +6827,7 @@
    "eligibility": [
     "Mathematics/physics, engineering or computer science students with at least six credits and a 3.0 cumulative GPA or higher. Need is considered."
    ],
-   "checkedAt": "2026-12-23T06:34:52Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6838,7 +6838,7 @@
    "awardMax": 2000,
    "award": "$2,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-31T06:34:52Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_996df6f6a79656ce2260085f39e946c7c89795310256dca59736d5c37cec8736"
   },
   {
@@ -6852,7 +6852,7 @@
    "eligibility": [
     "Returning students continuing in their field or retraining with six or more credits, a cumulative GPA of at least 2.0 and a commitment to social justice and community service. Need is considered."
    ],
-   "checkedAt": "2026-12-23T06:34:52Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6862,7 +6862,7 @@
    "awardMin": 2000,
    "awardMax": 2000,
    "award": "$2,000",
-   "expiresAt": "2026-12-31T06:34:52Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_b5d0273888c42b62b8b3d37dade418faaa0d84a2188deefde50625e723b82318"
   },
   {
@@ -6876,7 +6876,7 @@
    "eligibility": [
     "Veterans and dependent children of honorably discharged or deceased U.S. veterans in the district or service area studying criminal justice, EMS or fire or police academy programs with at least a 2.5 cumulative GPA. Need considered. Vietnam-era veterans and their legal dependents get preference."
    ],
-   "checkedAt": "2026-12-23T06:34:52Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6886,7 +6886,7 @@
    "awardMin": 1500,
    "awardMax": 1500,
    "award": "$1,500",
-   "expiresAt": "2026-12-31T06:34:52Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_2e916563622ebd873712a6803f9ad82805d0deec97c54cdd16da5b2f6ee5a81f"
   },
   {
@@ -7023,7 +7023,7 @@
    "eligibility": [
     "Health and Human Careers students with six or more credits and a GPA of at least 3.0 whose parents, grandparents and siblings have no bachelor’s or higher degree. Women and minority applicants receive preference. Need is considered."
    ],
-   "checkedAt": "2026-12-23T06:34:52Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7033,7 +7033,7 @@
    "awardMin": 1000,
    "awardMax": 1000,
    "award": "$1,000",
-   "expiresAt": "2026-12-31T06:34:52Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_b626bbe1213410b84d217c0435526e2f2c121861d8a7465beab45265e39a85b8"
   },
   {
@@ -7047,7 +7047,7 @@
    "eligibility": [
     "Full-time Airframe Technology students with at least a 2.5 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-23T06:34:52Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7058,7 +7058,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-31T06:34:52Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_8e60e624ff9e6c5649df9f71aee5fe7907b5bed3e546cbf3d191af9012a56428"
   },
   {
@@ -7147,7 +7147,7 @@
    "eligibility": [
     "District residents who graduated from Grand Ledge, Eastern, Everett, Sexton or Waverly High School with six or more college credits per semester and at least a 2.5 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-23T06:34:52Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7158,7 +7158,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-31T06:34:52Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_770a3d0cac68dffd329e7c6ce34d2f3aa65cf3f0e673ab41bbd9fecaf1beac29"
   },
   {
@@ -7172,7 +7172,7 @@
    "eligibility": [
     "Performing arts majors with a cumulative GPA of 2.5 or higher."
    ],
-   "checkedAt": "2026-12-23T06:34:52Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -7183,7 +7183,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-31T06:34:52Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_e6639adb49fd71ff507775fe325bae4a7d7cbfd0e90a6d3151f22e285f49cc2c"
   },
   {
@@ -7222,7 +7222,7 @@
    "eligibility": [
     "District residents in Automotive Technologies taking at least six credits with a 2.0 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-23T06:34:52Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7233,7 +7233,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-31T06:34:52Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_f21bd295616662cc756977bf7337a8c82e1b4ffbf50fc12de95b26c31fe6874e"
   },
   {
@@ -7247,7 +7247,7 @@
    "eligibility": [
     "Automotive Systems or Technology associate degree students with a year completed, at least six credits and a GPA of 2.5 or higher. Financial aid is considered."
    ],
-   "checkedAt": "2026-12-23T06:34:52Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -7258,7 +7258,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-31T06:34:52Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_d43dbca1bfa6cc5ad832387bc6bd3ecda59862ab4d257fed3d87a79d85f230f8"
   },
   {
@@ -7272,7 +7272,7 @@
    "eligibility": [
     "First-generation students with at least six credits each semester and a 2.5 GPA or higher. Preference for ESOL, Health Careers, STEM or business. Need is considered."
    ],
-   "checkedAt": "2026-12-23T06:34:52Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7283,7 +7283,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-31T06:34:52Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_687f7fbf3562ed04016bb562016cdaec96624906b98686e601a5cc3fdc2f9f37"
   },
   {
@@ -7322,7 +7322,7 @@
    "eligibility": [
     "Leslie High graduates studying accounting, computers, business, quality assurance, building maintenance, math, nursing, health care and medical technology, science or technology with six or more credits and a GPA of 2.0–3.3. Maintain a 2.0 cumulative GPA. Part-time students and graduating seniors preferred."
    ],
-   "checkedAt": "2026-12-23T06:34:52Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -7333,7 +7333,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-31T06:34:52Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_0465c9e0a19379ac28b168328158fd78bbf971e38158df8cd54cee0b76756381"
   },
   {
@@ -7872,7 +7872,7 @@
    "eligibility": [
     "First-year students in Ingham County. Need weighs heavily. Rural backgrounds and students showing potential after a modest academic start get preference."
    ],
-   "checkedAt": "2026-12-23T06:34:52Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7883,7 +7883,7 @@
    "awardMax": 3000,
    "award": "$3,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-31T06:34:52Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_13aed4d399f65079f4baed472c23d167208c58effe80c82b3cfc66bd99a39465"
   },
   {
@@ -7897,7 +7897,7 @@
    "eligibility": [
     "In-district Health Careers students carrying at least 12 credits or billable hours with a cumulative GPA of 3.0 or higher. Nontraditional students preferred. Need is considered."
    ],
-   "checkedAt": "2026-12-23T06:34:52Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7908,7 +7908,7 @@
    "awardMax": 3000,
    "award": "$3,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-31T06:34:52Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_fc1a2bd84c33d43d0e5d4bbd17e3717635ef5d1a6e488b2c9042423a3c5e1720"
   },
   {
@@ -7922,7 +7922,7 @@
    "eligibility": [
     "In-district Health Careers students with at least 12 credits or billable hours and a minimum 3.0 cumulative GPA. Preference for immigrants to the United States. Need is considered."
    ],
-   "checkedAt": "2026-12-23T06:34:52Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7933,7 +7933,7 @@
    "awardMax": 3000,
    "award": "$3,000",
    "group": "lansing-general",
-   "expiresAt": "2026-12-31T06:34:52Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_102d064c6ca58436b4161da739cbe10785f09e9d87f27159e4a3e2651595290c"
   },
   {
@@ -7947,7 +7947,7 @@
    "eligibility": [
     "District residents studying Health Careers or education with at least a 2.0 GPA. Demonstrated need receives priority."
    ],
-   "checkedAt": "2026-12-23T06:34:52Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7958,7 +7958,7 @@
    "awardMax": 2500,
    "award": "$2,500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-31T06:34:52Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_340f32df8f4745a5dc18c4f3913be9f8ab28ee6657617e591614c5aba79d9f4f"
   },
   {
@@ -11356,7 +11356,7 @@
    "sourceUrl": "https://www.legion.org/get-involved/scholarships/the-american-legion-legacy-scholarship",
    "portalUrl": "https://register.legion.org/legacy-scholarship-application",
    "deadline": "2027-03-24",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -11386,7 +11386,7 @@
     "Financial aid letter and itemized education costs"
    ],
    "deadlineAt": "2027-03-25T04:59:00Z",
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_68e9f8e9bc6878490eb0d874facb4ff356438eeff1da9573b071e280731cd4f4"
   },
   {
@@ -11396,7 +11396,7 @@
    "sourceUrl": "https://www.agfuture.org/scholarships",
    "portalUrl": "https://agfuture.my.site.com/s/login/?ec=302&startURL=%2Fs%2F",
    "deadline": "2027-03-04",
-   "checkedAt": "2026-12-23T06:34:52Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -11414,7 +11414,7 @@
    "awardKind": "range",
    "awardMin": 1600,
    "awardMax": 3200,
-   "expiresAt": "2026-12-31T06:34:52Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_fb3350ebe6873a2b73a22295e8d23113e81c9f6e822060c5da44320e7980dff1"
   },
   {
@@ -12046,7 +12046,7 @@
    "title": "Spirit of Youth Scholarship",
    "sponsor": "American Legion Auxiliary",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.legion-aux.org/scholarships/spirit-of-youth",
    "eligibility": [
@@ -12086,7 +12086,7 @@
     "Two recommendations following sponsor rules"
    ],
    "deadlineAt": "2027-03-02T04:59:00Z",
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_31e6be7f4c423253a98edf26560abb7840f4761b47e7ca49b244376ef58a49a8"
   },
   {
@@ -12164,7 +12164,7 @@
    "title": "SEG Scholarships",
    "sponsor": "SEG",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://seg.org/programs/student-programs/scholarships/",
    "eligibility": [
@@ -12188,7 +12188,7 @@
     "kind": "conditional",
     "text": "Renewal consideration requires an eligible SEG membership, activity or contribution."
    },
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_6815af57ad8e9755f78dd15a24be0f84291f2d24f85475774a10b9f8580107eb"
   },
   {
@@ -12196,7 +12196,7 @@
    "title": "NBATA FOUNDATION PRE-ATHLETIC TRAINING SCHOLARSHIP",
    "sponsor": "NATA Research & Education Foundation",
    "deadline": "2027-01-15",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.natafoundation.org/education/scholarships/",
    "eligibility": [
@@ -12219,7 +12219,7 @@
     "Recommender details and completed recommendation by the deadline",
     "FAFSA submission summary"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_5c8c5dc588254f24cb22976ff59757ef13b1403ae572c7c82d51c919b7220dc5"
   },
   {
@@ -12227,7 +12227,7 @@
    "title": "PROFESSIONAL LEVEL SCHOLARSHIP",
    "sponsor": "NATA Research & Education Foundation",
    "deadline": "2027-01-15",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.natafoundation.org/education/scholarships/",
    "eligibility": [
@@ -12250,7 +12250,7 @@
     "Recommender details and completed recommendation by the deadline",
     "Use a BOC-certified athletic trainer as recommender"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_26a476dedcf5e2f8e00707ec0f81fd59c01d9d7268f3d83af6532d07dbbc94fb"
   },
   {
@@ -12258,7 +12258,7 @@
    "title": "POST-PROFESSIONAL LEVEL SCHOLARSHIP",
    "sponsor": "NATA Research & Education Foundation",
    "deadline": "2027-01-15",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.natafoundation.org/education/scholarships/",
    "eligibility": [
@@ -12284,7 +12284,7 @@
     "Recommender details and completed recommendation by the deadline",
     "Use a BOC-certified athletic trainer as recommender"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_9a6728a038796e9ca7239841739205f10f8236db0963b09e28ef8341aaf5ebd2"
   },
   {
@@ -12768,7 +12768,7 @@
     "U.S. citizens graduating from high school who have been accepted into the Jones Learning Center at the University of the Ozarks in Clarksville, Arkansas.",
     "Applicants must attend or plan to attend an accredited U.S. college or university."
    ],
-   "checkedAt": "2026-12-23T06:34:52Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "levels": [
@@ -12781,7 +12781,7 @@
    "steps": [
     "Request the application forms directly from the Learning Center after acceptance. Confirm delivery instructions and the closing time with the center."
    ],
-   "expiresAt": "2026-12-31T06:34:52Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_1efc99753c104d6ac1cd10cd6ad79f0c326574df25e3f7872810c2361a08078f"
   },
   {
@@ -12816,6 +12816,99 @@
    "imageKey": "cover_c6ffb43317d061e3c8d82f0df059df0caab7eb0a9c674085786ab076ee56bebc"
   },
   {
+   "id": "sa-dream-2027",
+   "title": "Scholarship America Dream Award",
+   "sponsor": "Scholarship America",
+   "award": "up to $10,000",
+   "awardKind": "upTo",
+   "awardMax": 10000,
+   "deadline": "2027-01-12",
+   "deadlineTime": "3:00 PM CT",
+   "deadlineTimeZone": "America/Chicago",
+   "sourceUrl": "https://scholarshipamerica.org/scholarship/dreamaward/",
+   "checkedAt": "2026-12-25T15:06:44Z",
+   "dateAdded": "2026-12-19",
+   "region": "US",
+   "where": "United States",
+   "levels": [
+    "cc",
+    "ug"
+   ],
+   "eligibility": [
+    "Current undergraduates age 17 or older pursuing a first associate or first bachelor’s degree. High school seniors and previous recipients cannot apply.",
+    "You must have U.S. citizenship, permanent residency or approved DACA status, financial need and at least a 3.0 GPA on a 4.0 scale or equivalent.",
+    "Plan full-time study throughout 2027–28 at an accredited U.S. two-year, four-year or technical institution."
+   ],
+   "materials": [
+    "Full transcript and documentation of qualifying status",
+    "Tax forms or the specified nonfiler letter and income documentation",
+    "Personal statement and one online recommendation"
+   ],
+   "steps": [
+    "Use Apply on the program page and sign in to Scholarship America.",
+    "Write about your goals and obstacles you have faced.",
+    "Upload the required records and arrange the online reference."
+   ],
+   "sensitive": true,
+   "essay": {
+    "kind": "statement"
+   },
+   "renewal": {
+    "kind": "conditional",
+    "text": "Up to three more years, ending at the first bachelor’s degree. Funding, full-time attendance and academic progress matter."
+   },
+   "deadlineAt": "2027-01-12T21:00:00Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
+   "imageKey": "cover_caf237aee179c50c54178870e737085c448ac8e1b023faa72372136bd4cd1470"
+  },
+  {
+   "id": "equitable-excellence-2027",
+   "title": "Equitable Excellence Scholarship® Program",
+   "sponsor": "Equitable Foundation",
+   "award": "$5,000",
+   "awardKind": "perYear",
+   "awardMin": 5000,
+   "awardMax": 5000,
+   "deadline": "2026-12-30",
+   "deadlineTime": "3:00 PM CT",
+   "deadlineTimeZone": "America/Chicago",
+   "sourceUrl": "https://scholarshipamerica.org/scholarship/equitableexcellence/",
+   "checkedAt": "2026-12-25T15:06:44Z",
+   "dateAdded": "2026-12-19",
+   "region": "US",
+   "where": "United States and Puerto Rico",
+   "levels": [
+    "hs"
+   ],
+   "eligibility": [
+    "Public high school seniors in any U.S. state, DC or Puerto Rico with financial need and a GPA of at least 2.5 out of 4.0. Private and home schools are excluded.",
+    "Enroll full time at an accredited U.S. two- or four-year institution for the full academic year starting fall 2027. Show how you encourage other students to continue their education.",
+    "Publicity consent is required. Check the exclusions for staff, financial professionals and their immediate families at Equitable, Scholarship America and associated organizations.",
+    "Recipients attend a virtual leadership event and at least two professional workshops each year. Current scholars renew separately."
+   ],
+   "materials": [
+    "Complete grade transcript",
+    "First two pages of the latest required Form 1040 with sensitive numbers redacted as directed",
+    "Personal statement about helping others pursue college"
+   ],
+   "steps": [
+    "Use Apply on the program page and sign in to Scholarship America.",
+    "Prepare your statement and upload the documents securely through the sponsor."
+   ],
+   "sensitive": true,
+   "term": "$5,000 a year for up to four years",
+   "essay": {
+    "kind": "statement"
+   },
+   "renewal": {
+    "kind": "conditional",
+    "text": "Continued enrollment and satisfactory grades can qualify you for three more years, ending at graduation."
+   },
+   "deadlineAt": "2026-12-30T21:00:00Z",
+   "expiresAt": "2026-12-30T21:00:00Z",
+   "imageKey": "cover_9b2add2fc5a672f8214c64e36048150d866f4fbc2864f5cdec4ee5ad12d18044"
+  },
+  {
    "id": "amazon-future-engineer-2027",
    "title": "Amazon Future Engineer Scholarship",
    "sponsor": "Amazon",
@@ -12834,7 +12927,6 @@
     "hs"
    ],
    "eligibility": [
-    "On Dec 19, Scholarship America was accepting applications from existing users while new account registration was paused. Check the program page for updates.",
     "U.S. high school seniors with U.S. work authorization, financial need and a cumulative GPA of at least 2.3 on a 4.0 scale or equivalent.",
     "Take a computer science or engineering course in high school or through dual enrollment, or use Amazon’s assessment option. Check the course evidence rules before applying.",
     "Choose one bachelor’s track. Automation covers mechanical, industrial, electrical and automation engineering. Software covers computer science, computer engineering, data science and information systems. Related majors may qualify."
@@ -12877,7 +12969,6 @@
     "ug"
    ],
    "eligibility": [
-    "On Dec 19, Scholarship America was accepting applications from existing users while new account registration was paused. Check the program page for updates.",
     "U.S. residents finishing high school, holding a diploma or GED, or already in undergraduate study. Requires financial need and a 2.5 GPA on a 4.0 scale or equivalent. DACA recipients may apply.",
     "Study education, counseling, social work, psychology or nursing, including pre-nursing. Outside nursing, show a commitment to work in K–12 schools.",
     "Enroll at least part time for the full academic year at an eligible accredited college or technical school. Check restrictions on school probation, warnings and litigation. Certificates must follow a regular academic calendar and last at least one term. Be enrolled in August.",
@@ -12925,7 +13016,6 @@
     "hs"
    ],
    "eligibility": [
-    "On Dec 19, Scholarship America was accepting applications from existing users while new account registration was paused. Check the program page for updates.",
     "U.S. public high school seniors age 21 or younger graduating in spring 2027. Plan to start an accredited two- or four-year college, university or approved technical school that fall.",
     "Employees of Bertelsmann, Penguin Random House and related companies, and their families, cannot enter. Applications can close early at 1,000 submissions.",
     "Enter one original work in English in a listed category. It must be unpublished and unawarded. Classwork, college essays and pieces previously submitted or entered in contests are ineligible."
@@ -12970,7 +13060,6 @@
     "ug"
    ],
    "eligibility": [
-    "On Dec 19, Scholarship America was accepting applications from existing users while new account registration was paused. Check the program page for updates.",
     "Applicants age 25 or younger who have survived cancer or are in treatment. A physician must verify your medical history. Financial need and U.S. citizenship or permanent residency are required.",
     "High school seniors, graduates and current undergraduates planning full-time enrollment for the whole academic year at an accredited U.S. two- or four-year institution or technical school.",
     "Prior recipients and employees of the specified Northwestern Mutual organizations and their children are excluded. One foundation award per recipient and one per family in this program."
@@ -13936,7 +14025,7 @@
     "You need a cumulative GPA of at least 3.0. Incoming first-year students use their high school GPA.",
     "Previous winners, Wynn Law Group employees and their immediate families cannot win. The award goes to the school for fall 2027."
    ],
-   "checkedAt": "2026-12-23T00:00:00Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-23",
    "region": "US",
    "where": "United States",
@@ -13964,7 +14053,7 @@
     "Finalists also need an unofficial transcript and proof of enrollment."
    ],
    "deadlineAt": "2027-06-01T06:59:00Z",
-   "expiresAt": "2026-12-31T00:00:00Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_21e3c44efdfc5e648498c4c2aee8ee58a350285264d34b4ef1a976f35bd7a3ff"
   },
   {
@@ -13983,7 +14072,7 @@
     "Applicants under 18 must supply a parent or guardian contact. Employees of J. Alexander Law Firm and their immediate families cannot enter.",
     "The winner must confirm current enrollment before payment."
    ],
-   "checkedAt": "2026-12-23T00:00:00Z",
+   "checkedAt": "2026-12-25T15:06:44Z",
    "dateAdded": "2026-12-23",
    "region": "US",
    "where": "United States",
@@ -14007,7 +14096,7 @@
     "Résumé and transcript, acceptance letter or other enrollment evidence",
     "School and program information, plus your essay or a link to your video"
    ],
-   "expiresAt": "2026-12-31T00:00:00Z",
+   "expiresAt": "2027-01-02T15:06:44Z",
    "imageKey": "cover_55398e57c830cf9ff42784462f7db97faaa96cc5102c5570eb2e8edc008ff763"
   },
   {
@@ -14281,7 +14370,96 @@
    },
    "expiresAt": "2027-01-01T15:08:59Z",
    "imageKey": "cover_b8c0b0c16a3751d4101594be0d44b8fcbb781c403271c762f63853a5b6352d37"
+  },
+  {
+   "id": "disparti-humanity-2027",
+   "title": "Service to Humanity Scholarship",
+   "sponsor": "Disparti Law Group Accident & Injury Lawyers",
+   "award": "$1,000",
+   "awardKind": "fixed",
+   "awardMin": 1000,
+   "awardMax": 1000,
+   "deadline": "2027-04-30",
+   "sourceUrl": "https://www.dispartilaw.com/service-to-humanity-scholarship",
+   "checkedAt": "2026-12-25T00:00:00Z",
+   "dateAdded": "2026-12-25",
+   "levels": [
+    "cc",
+    "ug",
+    "gr"
+   ],
+   "levelText": "College, graduate or about to start college after high school or a GED",
+   "levelShort": "Incoming, college or grad students",
+   "eligibility": [
+    "Attend an accredited U.S. community or junior college, undergraduate program or graduate program. High school graduates and GED holders about to begin college can also apply.",
+    "Stay in good academic standing with a cumulative GPA of at least 3.0. Give specific examples of time you have spent helping others."
+   ],
+   "essay": {
+    "kind": "required",
+    "minWords": 750,
+    "maxWords": 750,
+    "note": "Write an original essay about when service became important to you, how you help others and what those experiences taught you."
+   },
+   "materials": [
+    "Contact details and U.S. student status",
+    "A current résumé and a 750-word essay",
+    "A current transcript, which can be unofficial. First-year students can pair a previous transcript with documentation from their current school."
+   ],
+   "steps": [
+    "Prepare your essay, résumé and school records as separate attachments. The sponsor prefers 12-point Times New Roman for the essay.",
+    "Email the materials to the scholarship address on the official page. Follow the subject line format there and include your name."
+   ],
+   "region": "US",
+   "where": "United States",
+   "sensitive": false,
+   "expiresAt": "2027-01-02T00:00:00Z",
+   "imageKey": "cover_6481a73f2f1b7f02bb1be3bd01abb2c41a020b33b0c8083a617856dfa73ac035"
+  },
+  {
+   "id": "aea-arver-david-2027",
+   "title": "David Arver Memorial Scholarship",
+   "sponsor": "AEA Educational Foundation",
+   "award": "$1,000",
+   "awardKind": "fixed",
+   "awardMin": 1000,
+   "awardMax": 1000,
+   "deadline": "2027-04-01",
+   "deadlineTime": "midnight",
+   "portalUrl": "https://aea.net/EducationalFoundation/Scholarship_Application.asp",
+   "sourceUrl": "https://aea.net/EducationalFoundation/Scholarship_Application.asp",
+   "checkedAt": "2026-12-25T00:00:00Z",
+   "dateAdded": "2026-12-25",
+   "levels": [
+    "hs",
+    "ug"
+   ],
+   "group": "aea-technician-2027",
+   "steps": [
+    "Use the AEA technician application once. The committee considers your submission for every scholarship listed on that form.",
+    "Describe your school choices, career plans and activities. Explain why you want to work in avionics in a 300-word essay.",
+    "Attach your most recent transcript and submit early. AEA lists midnight on April 1 without a time zone."
+   ],
+   "eligibility": [
+    "Be a high school senior or college student attending or planning to attend an accredited school for avionics or aircraft maintenance.",
+    "Have a cumulative GPA of at least 2.5 out of 4.0. Your school must verify enrollment before funds are released.",
+    "Apply the award to tuition, books or tools in fall 2027 or spring 2028. It cannot cover prior debts, flight training or air traffic control programs."
+   ],
+   "materials": [
+    "A scan of your latest school transcript, 2 MB or smaller. Use your last name, a hyphen and your first name for the filename.",
+    "Responses about career plans and activities, plus an essay on your interest in avionics"
+   ],
+   "essay": {
+    "kind": "required",
+    "minWords": 300,
+    "maxWords": 300,
+    "note": "Explain why you want to work in avionics in the shared application."
+   },
+   "region": "US",
+   "where": "United States",
+   "sensitive": false,
+   "expiresAt": "2027-01-02T00:00:00Z",
+   "imageKey": "cover_42875610542fba16814f8e81cf12e1ec4edb040cc527161e25b913946cfe7658"
   }
  ],
- "coverCount": 476
+ "coverCount": 480
 }
