@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 1798124939,
- "generatedAt": "2026-12-24T15:08:59Z",
+ "revision": 1798180501,
+ "generatedAt": "2026-12-25T06:35:01Z",
  "config": {
   "adsOn": false,
   "adFirst": 3,
@@ -259,8 +259,8 @@
    "portalLogin": true,
    "sourceUrl": "https://www.reaganfoundation.org/education/ge-reagan-foundation-scholarship",
    "credit": "Lead from Open Scholarships by Grudged LLC (CC BY 4.0). Summary adapted from sponsor information.",
-   "checkedAt": "2026-12-22T15:14:44Z",
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "dateAdded": "2026-12-17",
    "sensitive": true
   },
@@ -396,8 +396,8 @@
    "portalUrl": "https://dar.academicworks.com/",
    "portalLogin": true,
    "sourceUrl": "https://dar.academicworks.com/opportunities/1304",
-   "checkedAt": "2026-12-22T06:34:40Z",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "renewal": {
@@ -607,8 +607,8 @@
    "portalLogin": false,
    "sourceUrl": "https://www.davidsongifted.org/gifted-programs/fellows-scholarship/eligibility/how-to-apply/",
    "credit": "Lead from Open Scholarships by Grudged LLC (CC BY 4.0). Summary adapted from sponsor information.",
-   "checkedAt": "2026-12-22T06:34:40Z",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "dateAdded": "2026-12-17",
    "sensitive": true
   },
@@ -986,7 +986,7 @@
    "eligibility": [
     "Nursing students. Military and community service receive preference."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -994,7 +994,7 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_2ebc08a811042398966839df1b23e9a628fb3043e84586d5acb13c28ae9d7dbe"
   },
   {
@@ -1011,7 +1011,7 @@
    "eligibility": [
     "Any program with six or more credits and at least a 2.0 GPA. Financial need considered."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -1019,7 +1019,7 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_73d0c8e205b40ac34419ef13bd9bd1e911304b40f3f16e81da913cf2809490de"
   },
   {
@@ -1036,7 +1036,7 @@
    "eligibility": [
     "Accounting students enrolled for at least six credits with a 3.0 GPA."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -1044,7 +1044,7 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_d2b096c6a1f28f57297893781afa4f6b7353fc4c533e356b49ea553ffff0a9b4"
   },
   {
@@ -1061,7 +1061,7 @@
    "eligibility": [
     "Technical Careers students with a 2.5 GPA and at least six credits."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -1069,7 +1069,7 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_979c6ea60ba0209860e5f97a9e5045217da13883c603baf348ad3f4c35250001"
   },
   {
@@ -1086,7 +1086,7 @@
    "eligibility": [
     "Construction pathway students with at least six credits and a 2.0 GPA."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -1094,7 +1094,7 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_0ba76a24f31ff06fd8ca739cdd365438c7abbb55c72679f18fe47a3c56f82fde"
   },
   {
@@ -1153,7 +1153,7 @@
    "eligibility": [
     "District residents studying child development with a 3.0 GPA and at least six credits."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -1161,7 +1161,7 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_6fd4af5881010e9a95e6cbf1c3e0eefc4f15c439e7af56d2c2c1cb833e099ca0"
   },
   {
@@ -1178,7 +1178,7 @@
    "eligibility": [
     "Developmental or GED preparation students enrolled for six or more credits with a 2.0 GPA."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -1186,7 +1186,7 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_cca630f4d41ab9eb71016c792955aa1e52eb4adae8cee4bbae60824e2fb1e7d1"
   },
   {
@@ -1203,14 +1203,14 @@
    "eligibility": [
     "District residents taking at least six credits with a 2.0 GPA or higher."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_66513f0eb0ea9c4b54bd3c46917fb257ae09711e0d29c0a0f6d0c63fcad92d54"
   },
   {
@@ -1227,7 +1227,7 @@
    "eligibility": [
     "Engineering-Physics students who graduated in Ingham, Eaton or Clinton County. Minimum 12 credits and 2.5 GPA."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -1235,7 +1235,7 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_c3f0b9108eb4f8d4745a1463165000452d95ab2d0e65e9ce76337120d559a5fb"
   },
   {
@@ -1296,7 +1296,7 @@
    "eligibility": [
     "In-district business or finance students taking at least 12 credits."
    ],
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -1304,7 +1304,7 @@
    "levels": [
     "cc"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_9660543d161e0db0ee32ba57fe846deceaa660f2d095be0530278c494602cf62"
   },
   {
@@ -3225,7 +3225,7 @@
    "title": "Legacy Awards",
    "sponsor": "Elks National Foundation",
    "sourceUrl": "https://www.elks.org/scholars/scholarships/legacy.cfm",
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "deadline": "2027-02-01",
    "dateAdded": "2026-12-18",
    "eligibility": [
@@ -3246,7 +3246,7 @@
    "sensitive": false,
    "region": "US",
    "deadlineAt": "2027-02-01T19:59:00Z",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_e660ee39dea05ff75aca3ca835c27c1b38ad938940be4c91ce27b2ec27348caf"
   },
   {
@@ -3289,7 +3289,7 @@
    "title": "National FFA Scholarship",
    "sponsor": "National FFA Organization",
    "sourceUrl": "https://www.ffa.org/participate/grants-and-scholarships/scholarships/",
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "deadline": "2027-01-14",
    "dateAdded": "2026-12-18",
    "eligibility": [
@@ -3304,7 +3304,7 @@
    "portalUrl": "https://apply.mykaleidoscope.com/program/NationalFFA2627",
    "sensitive": false,
    "region": "US",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_24b3f7975fb54e9adfdd41ac7daf56fd9b7dedb2b3c79491aa03ca8da5d0502a"
   },
   {
@@ -5247,7 +5247,7 @@
    "title": "Scholarships for Military Children",
    "sponsor": "Fisher House Foundation",
    "sourceUrl": "https://www.fisherhouse.org/programs/scholarship-programs/scholarships-for-military-children/",
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "deadline": "2027-02-10",
    "dateAdded": "2026-12-18",
    "eligibility": [
@@ -5286,7 +5286,7 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-11T04:59:00Z",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_f04908ed9e4732adace85dd2b1899bd383ac964400b3aeb8a5c2565bad595836"
   },
   {
@@ -5294,7 +5294,7 @@
    "title": "Dell Scholars",
    "sponsor": "Dell Scholars",
    "sourceUrl": "https://www.dellscholars.org/students/",
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "deadline": "2027-01-12",
    "dateAdded": "2026-12-18",
    "eligibility": [
@@ -5312,7 +5312,7 @@
    "region": "TX",
    "where": "Texas",
    "portalUrl": "https://apply.dellscholars.org/Eligibility/Quiz",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_31472fecd1aae07568ae29d35ee020910ebed23d8616955d1600d4b631a95edc"
   },
   {
@@ -8656,7 +8656,7 @@
    "eligibility": [
     "New students taking at least six credits. Preference for full-time plans, health care careers, first-generation students or those who overcame significant obstacles."
    ],
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -8667,7 +8667,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_559376cf0187ad0deb7e2767a00f62c387f9a21a5191a22b67f01e19e9ebb993"
   },
   {
@@ -8681,7 +8681,7 @@
    "eligibility": [
     "Batavia School District 101 residents building job skills in career and technical education. Graduation from Batavia High School is optional."
    ],
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -8692,7 +8692,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_1e6bddb6909f4c2d93b428f0adc8ff0e13051e8f6fa03b2d0b215a4665b187aa"
   },
   {
@@ -8706,7 +8706,7 @@
    "eligibility": [
     "Students with community involvement, a 2.5 GPA or higher, demonstrated need and a commitment to continuing education. Two women and two men receive awards."
    ],
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -8717,7 +8717,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_b04e8c35abaeeb6082b6d02dcd023c29ce0a6436e01948547524f94a0eebd73b"
   },
   {
@@ -8731,7 +8731,7 @@
    "eligibility": [
     "Full-time high school graduates who have lived in the district for two years, have at least a 2.5 GPA and show financial need."
    ],
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -8742,7 +8742,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_e3d9fdb969c728b198735463bf88f307add888369f81dd8a4dec4271bf658516"
   },
   {
@@ -8756,7 +8756,7 @@
    "eligibility": [
     "Full-time U.S. citizens who are U.S. military veterans with at least a 2.0 GPA, financial need and four-year transfer plans. Preference for Marmion Academy or Rosary graduates and Batavia Enterprises employees or their families."
    ],
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -8767,7 +8767,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_6e0c7bd7e821db5db04aaef1df4924cf2de367312169f8f37676ee2cba587122"
   },
   {
@@ -8781,7 +8781,7 @@
    "eligibility": [
     "Music associate degree students with a GPA of 2.5 or higher. Preference for returning students and instrumental music interests. Need is considered."
    ],
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -8792,7 +8792,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_9a6b1742fedf48a673d5ce55dbb29e402588ee9391f846a8a4ec118d22ad8b90"
   },
   {
@@ -8806,7 +8806,7 @@
    "eligibility": [
     "New students graduating from high school who live in the district with at least a 2.5 GPA."
    ],
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -8822,7 +8822,7 @@
     "kind": "conditional",
     "text": "A second year is possible with a GPA of at least 2.5 and good academic standing."
    },
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_0f0c05eb51139be5b40e666430ccd16397ea39e410e8896bfee411792f429358"
   },
   {
@@ -8836,7 +8836,7 @@
    "eligibility": [
     "Kendall County residents. Plano Molding employees and their dependents can claim preference with the company HR form."
    ],
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -8847,7 +8847,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_66755c586df901be4553df8643b2fb94dd10bc518271f875d73733f7d0a49a93"
   },
   {
@@ -8861,7 +8861,7 @@
    "eligibility": [
     "Education majors. Women returning to the workforce receive preference."
    ],
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -8872,7 +8872,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_4201dc9952aba4a252beca5184dde6d93eadb606f0e24ef162f9eea5b6833d66"
   },
   {
@@ -9359,7 +9359,7 @@
    "eligibility": [
     "First-year nursing entrants living in Kane or Kendall County with a GPA of 3.0 or higher who plan to stay in the community after graduating. Financial need is preferred."
    ],
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9374,7 +9374,7 @@
     "kind": "conditional",
     "text": "Automatic second year with good academic standing and at least a 3.0 GPA."
    },
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_64d78819ef8f2f1d082e75429c403051921656cca84bca48d1fbd61e64ecbe9e"
   },
   {
@@ -9388,7 +9388,7 @@
    "eligibility": [
     "District residents in manufacturing-related study with a GPA of 2.0 or higher. Service and extracurricular activities are considered."
    ],
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -9399,7 +9399,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_b69906b72ddf5a3d2d00b4306c956a72d2ab6aff0c920b023b19728e534c48e4"
   },
   {
@@ -9413,7 +9413,7 @@
    "eligibility": [
     "Returning students over 25 with financial need and a GPA of at least 2.0. Veterans receive preference."
    ],
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9424,7 +9424,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_85807e760a2269277eb93b5cc672e7d77ed8baeb5bea90b27148590cf81b0ba6"
   },
   {
@@ -9438,7 +9438,7 @@
    "eligibility": [
     "Single mothers over 25 with financial need."
    ],
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9449,7 +9449,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_a06b9cbae84e5b0c8199e0be1b99fc62fc5b0a8bd1696dd8a705db504943fe0c"
   },
   {
@@ -9463,7 +9463,7 @@
    "eligibility": [
     "Nursing and fine arts majors with financial need and a GPA of at least 2.5. Applicants are assessed on the character they show in their essay."
    ],
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9478,7 +9478,7 @@
     "kind": "required",
     "note": "The sponsor assesses character through the application essay."
    },
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_97a4bf67d7a13974430817e55b867f1bec8d8320bf8ca150908df56f28e74940"
   },
   {
@@ -9492,7 +9492,7 @@
    "eligibility": [
     "New Waubonsee students over 25 who live in the district and graduated from high school."
    ],
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -9503,7 +9503,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_557e50b21c62642a406f7b017982358c5e5f9456d65e72c897dd98bf6fd8963e"
   },
   {
@@ -9517,7 +9517,7 @@
    "eligibility": [
     "Public high school graduates or students with an HSE or GED who have a GPA of 3.0 or higher and financial need. Preference for active service or extracurricular involvement."
    ],
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9528,7 +9528,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_cd4f2aee1abf6f2603635cf4bb259a499485603ceb635e89f078bf5d7913ac00"
   },
   {
@@ -9542,7 +9542,7 @@
    "eligibility": [
     "Graduates of public or private high schools in the Yorkville district area or students homeschooled within Yorkville city limits. Minimum GPA of 2.0 on a 4.0 scale or 3.0 on a 5.0 scale. Service and activities are considered."
    ],
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -9553,7 +9553,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_a3614e06f68d83585394f26095ac1b963c93a0568f8be656016269b871ddd993"
   },
   {
@@ -9567,7 +9567,7 @@
    "eligibility": [
     "District residents with financial need and at least a 2.5 GPA."
    ],
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9578,7 +9578,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_6d42c613cff92c249c13c39ab54a5a26d0eff72439acfa2fd6e93a48ecb5af60"
   },
   {
@@ -9592,7 +9592,7 @@
    "eligibility": [
     "HVAC or construction management majors."
    ],
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -9603,7 +9603,7 @@
    "awardMax": 850,
    "award": "$850.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_f17579f37ca393bbb4eba57d1263e222081e354845c524deecd5932669cb31c5"
   },
   {
@@ -9617,7 +9617,7 @@
    "eligibility": [
     "Waubonsee district residents who are U.S. citizens."
    ],
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9628,7 +9628,7 @@
    "awardMax": 750,
    "award": "$750.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_7537886b27422e04f46923ccdf27136054fa377acb4440a4e6453c47c3e3d828"
   },
   {
@@ -9642,7 +9642,7 @@
    "eligibility": [
     "Women student athletes with at least a 3.0 GPA. Returning students and students from Sandwich, Illinois receive preference."
    ],
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9653,7 +9653,7 @@
    "awardMax": 700,
    "award": "$700.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_08a15a22442584c86dd0afa06282c861319003895aa8bb31cee011b436228cd4"
   },
   {
@@ -9667,7 +9667,7 @@
    "eligibility": [
     "Journalism, communications, English, graphic arts or photography majors with a GPA of 2.0 or higher."
    ],
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -9678,7 +9678,7 @@
    "awardMax": 675,
    "award": "$675.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_79c9ffc0776d7f892412279d71a70a8a00377aa5712e41c782021a83a3ef7052"
   },
   {
@@ -9692,7 +9692,7 @@
    "eligibility": [
     "Returning students with a biology GPA of 3.5 or higher."
    ],
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -9703,7 +9703,7 @@
    "awardMax": 600,
    "award": "$600.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_2b0d8e844738833992544c3668cd649a12872d225122648dfbefb2af0df72aba"
   },
   {
@@ -9717,7 +9717,7 @@
    "eligibility": [
     "Returning students with U.S. citizenship and financial need who complete the first year of Waubonsee nursing by May of the application year."
    ],
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9728,7 +9728,7 @@
    "awardMax": 600,
    "award": "$600.00",
    "group": "waub-general",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_adf612e581f4fcfaf387189e8b2b1b91ae9d4d44e52af02bba1c4a43d0fd558f"
   },
   {
@@ -10189,7 +10189,7 @@
    "eligibility": [
     "Pre-architecture students taking at least six credits with a 2.0 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -10200,7 +10200,7 @@
    "awardMax": 500,
    "award": "$500",
    "group": "lansing-general",
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_a2e7bbdc609a283c9538e63e74cc49288d09a1a22a6b6565770836fdbdae076c"
   },
   {
@@ -10263,7 +10263,7 @@
    "eligibility": [
     "Aviation maintenance students with at least six credits and a minimum GPA of 2.0. Need is considered."
    ],
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -10274,7 +10274,7 @@
    "awardKind": "range",
    "awardMin": 3000,
    "awardMax": 5000,
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_3afd1f6a5c0688c3b14cb3c44106be7fb44ab5fc323c3a9f5570c57cc950e2c8"
   },
   {
@@ -10288,7 +10288,7 @@
    "eligibility": [
     "Marketing and sales or Health Careers students with a 2.0 GPA. District residents preferred. Need is considered."
    ],
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -10299,7 +10299,7 @@
    "awardKind": "range",
    "awardMin": 2500,
    "awardMax": 3000,
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_04f1761b6563f638b2624ad56104e66082c0504eb5965ec53d21928b0f24481d"
   },
   {
@@ -11494,7 +11494,7 @@
    "title": "David H. Clift Scholarship",
    "sponsor": "American Library Association",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.ala.org/scholarships/david-h-clift-scholarship",
    "eligibility": [
@@ -11523,7 +11523,7 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_5cb5cc2ccc42a9ac2fa7e7d692c8e03f28e5fcdbcecd8853c803af9c6f24f507"
   },
   {
@@ -11531,7 +11531,7 @@
    "title": "Tom and Roberta Drewes Scholarship",
    "sponsor": "American Library Association",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.ala.org/scholarships/tom-and-roberta-drewes-scholarship",
    "eligibility": [
@@ -11561,7 +11561,7 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_451c75ab2c4d28650291a260980f15fdf965df68e584c34fceee7234f40cdd95"
   },
   {
@@ -11569,7 +11569,7 @@
    "title": "Mary V. Gaver Scholarship",
    "sponsor": "American Library Association",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.ala.org/scholarships/mary-v-gaver-scholarship",
    "eligibility": [
@@ -11599,7 +11599,7 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_6b7f39a2aca58887bce73c955cda703563abca8f658a7c80a1ae3b85b26f9a55"
   },
   {
@@ -11607,7 +11607,7 @@
    "title": "Miriam L. Hornback Scholarship",
    "sponsor": "American Library Association",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.ala.org/scholarships/miriam-l-hornback-scholarship",
    "eligibility": [
@@ -11637,7 +11637,7 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_173c9de335770599d7f12d6592bd053ae18b3925137a5d919fc626c3b7a839b5"
   },
   {
@@ -11645,7 +11645,7 @@
    "title": "Christopher Hoy Scholarship",
    "sponsor": "American Library Association",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.ala.org/scholarships/christopher-hoy-scholarship",
    "eligibility": [
@@ -11674,7 +11674,7 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_6d84515b79207ccac7ea624cc1c8c4005c3e7ed496694f9be59e56d3535458c2"
   },
   {
@@ -11682,7 +11682,7 @@
    "title": "Tony B. Leisner Scholarship",
    "sponsor": "American Library Association",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.ala.org/scholarships/tony-b-leisner-scholarship",
    "eligibility": [
@@ -11712,7 +11712,7 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_887cda7119c34826ca570d64fb70b7ed96a97d557aae9dc9eb88df156cfa910e"
   },
   {
@@ -11720,7 +11720,7 @@
    "title": "Peter Lyman Memorial/SAGE Scholarship in New Media",
    "sponsor": "American Library Association",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.ala.org/scholarships/peter-lyman-memorialsage-scholarship-new-media",
    "eligibility": [
@@ -11746,7 +11746,7 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_e99cc1044b45a506d59cb2d4013c5eb87f469426e1b77bc98eda23ea671a17b4"
   },
   {
@@ -11754,7 +11754,7 @@
    "title": "ALA Century Scholarship",
    "sponsor": "American Library Association",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.ala.org/scholarships/ala-century-scholarship",
    "eligibility": [
@@ -11784,7 +11784,7 @@
     "Sealed official transcripts by mail, received by March 1",
     "Medical documentation of disability and required services"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_faad09dd45be92e01411b6072de7886fe3e39f3ddcc15c379fd793403ba5a48b"
   },
   {
@@ -11905,7 +11905,7 @@
    "title": "Yann Weymouth Graduate Scholarship",
    "sponsor": "Architects Foundation",
    "deadline": "2027-01-15",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://architectsfoundation.org/scholarships/yann-weymouth-graduate-scholarship/",
    "eligibility": [
@@ -11932,7 +11932,7 @@
     "Two recommendations addressed to the 2027 Selection Committee",
     "Portfolio of 5–15 files addressing the AIA design framework"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_3bddd3be605aeac5016ebee7bf9097fe9176cfd1f8bf3d128b2aa9da730e6f23"
   },
   {
@@ -11940,7 +11940,7 @@
    "title": "Children of Warriors National Presidents' Scholarship",
    "sponsor": "American Legion Auxiliary",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.legion-aux.org/scholarships/children-of-warriors",
    "eligibility": [
@@ -11971,7 +11971,7 @@
     "Written confirmation of service hours"
    ],
    "deadlineAt": "2027-03-02T04:59:00Z",
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_0844e1250bface6003b09a4160e6b354e7c98c77ee65d073352421de0de3ac2c"
   },
   {
@@ -11979,7 +11979,7 @@
    "title": "Military Spouse Scholarship",
    "sponsor": "American Legion Auxiliary",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.legion-aux.org/Scholarships/Military-Spouse-Scholarship",
    "eligibility": [
@@ -12004,7 +12004,7 @@
     "Military service documentation"
    ],
    "deadlineAt": "2027-03-02T04:59:00Z",
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_a06d3957282e51d246886291f3982516901c4b52be466295906ddddf9944f30b"
   },
   {
@@ -12012,7 +12012,7 @@
    "title": "Non-Traditional Student Scholarship",
    "sponsor": "American Legion Auxiliary",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.legion-aux.org/scholarships/non-traditional-student",
    "eligibility": [
@@ -12038,7 +12038,7 @@
     "Military service documentation"
    ],
    "deadlineAt": "2027-03-02T04:59:00Z",
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_ad9f32c7bd6abc3c4228112b7eeebea9429e73426fd63a5c390a084c8abb1108"
   },
   {
@@ -12094,7 +12094,7 @@
    "title": "Member Loyalty Scholarship",
    "sponsor": "American Legion Auxiliary",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.legion-aux.org/scholarships/junior-member-loyalty",
    "eligibility": [
@@ -12123,7 +12123,7 @@
     "Two recommendations following sponsor rules"
    ],
    "deadlineAt": "2027-03-02T04:59:00Z",
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_75abf521c0217a3e2564752b2e86dae0cc8e96e21a4dbc23ba34124a36120277"
   },
   {
@@ -12131,7 +12131,7 @@
    "title": "AWS National Scholarships",
    "sponsor": "AWS Foundation",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.aws.org/career-resources/students/scholarships/national-scholarships/",
    "eligibility": [
@@ -12156,7 +12156,7 @@
     "Education cost breakdown and headshot",
     "FAFSA summary for need-based funds"
    ],
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_17f41add1236a1a46b890d9606b2e11800e5ef863576eb9b7a0f712cac12475f"
   },
   {
@@ -12292,7 +12292,7 @@
    "title": "Be Like Nick Scholarship",
    "sponsor": "Cancer for College",
    "deadline": "2027-03-31",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://cancerforcollege.org/available-scholarships/",
    "eligibility": [
@@ -12305,7 +12305,7 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_342b59333e3a6f5fbdeed4ac582858fa963fabd22aea61c4a32d2f59520f9e2d"
   },
   {
@@ -12313,7 +12313,7 @@
    "title": "Bryce Miller Memorial Scholarship",
    "sponsor": "Cancer for College",
    "deadline": "2027-03-31",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://cancerforcollege.org/available-scholarships/",
    "eligibility": [
@@ -12326,7 +12326,7 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_ee02aab62253796ea9b8b6a9e32f616c4731f868cd23eb174b7bbf583e7889dc"
   },
   {
@@ -12334,7 +12334,7 @@
    "title": "Dan X. Wray Dream Big Memorial Scholarship",
    "sponsor": "Cancer for College",
    "deadline": "2027-03-31",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://cancerforcollege.org/available-scholarships/",
    "eligibility": [
@@ -12347,7 +12347,7 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_5c5237eb3e10a527f779c6c88dbdac5e9bb08fbf85f53fd2154ddd3856f5259d"
   },
   {
@@ -12355,7 +12355,7 @@
    "title": "Go and Be Great Scholarship",
    "sponsor": "Cancer for College",
    "deadline": "2027-03-31",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://cancerforcollege.org/available-scholarships/",
    "eligibility": [
@@ -12368,7 +12368,7 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_82ddd1f50e689438569225c82eed4110691d31739bf31917d869d73822439167"
   },
   {
@@ -12376,7 +12376,7 @@
    "title": "Jackson Byck Memorial Scholarship",
    "sponsor": "Cancer for College",
    "deadline": "2027-03-31",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://cancerforcollege.org/available-scholarships/",
    "eligibility": [
@@ -12389,7 +12389,7 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_ef7944522146fa6459dc95772a294fb2d670eec6b66daae29b46c137fdfa71d4"
   },
   {
@@ -12397,7 +12397,7 @@
    "title": "Kay Salzetti Memorial Scholarship",
    "sponsor": "Cancer for College",
    "deadline": "2027-03-31",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://cancerforcollege.org/available-scholarships/",
    "eligibility": [
@@ -12410,7 +12410,7 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_12b10aa03a44b06ae136d32afaa04fb59325986f604dcc1928a42fc8599fd73b"
   },
   {
@@ -12418,7 +12418,7 @@
    "title": "Making a Difference Scholarship",
    "sponsor": "Cancer for College",
    "deadline": "2027-03-31",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://cancerforcollege.org/available-scholarships/",
    "eligibility": [
@@ -12431,7 +12431,7 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_f529cbd3aebc92071e5ea66d0567a4af0534cab78cab5ae5728c7a4875444575"
   },
   {
@@ -12439,7 +12439,7 @@
    "title": "McCoy Family Scholarship",
    "sponsor": "Cancer for College",
    "deadline": "2027-03-31",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://cancerforcollege.org/available-scholarships/",
    "eligibility": [
@@ -12452,7 +12452,7 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_c01872a3ee1e77dff698e8f37157e6115a4df9bc69eaeb8b8dbf931f3b508a66"
   },
   {
@@ -12460,7 +12460,7 @@
    "title": "Old Family Scholarship",
    "sponsor": "Cancer for College",
    "deadline": "2027-03-31",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://cancerforcollege.org/available-scholarships/",
    "eligibility": [
@@ -12473,7 +12473,7 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_d1573ccb564ad54472b214087ddb16ecac1a7c15960a4ae388cb63e33c7200d5"
   },
   {
@@ -12481,7 +12481,7 @@
    "title": "Phoenix Rising from the Ashes Scholarship",
    "sponsor": "Cancer for College",
    "deadline": "2027-03-31",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://cancerforcollege.org/available-scholarships/",
    "eligibility": [
@@ -12494,7 +12494,7 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_83c8936f0f2c608fe0a3b5af8c1f521193591c07b3f3e0f3183d0d661a3d7eaf"
   },
   {
@@ -12502,7 +12502,7 @@
    "title": "Zach Cohen Memorial Scholarship",
    "sponsor": "Cancer for College",
    "deadline": "2027-03-31",
-   "checkedAt": "2026-12-22T15:14:44Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://cancerforcollege.org/available-scholarships/",
    "eligibility": [
@@ -12515,7 +12515,7 @@
    "portalUrl": "https://cfc.smapply.io",
    "portalLogin": true,
    "group": "cfc-new-2027",
-   "expiresAt": "2026-12-30T15:14:44Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_28b7b61463d43ecd89c26b60adb626ca95403ab0aea6813c9aec27a3b31803c2"
   },
   {
@@ -13281,7 +13281,7 @@
    "deadline": "2027-02-16",
    "portalUrl": "https://www.nationalfarmers.com/Scholarships/Apps/2027-Farm-Kids-App.pdf",
    "sourceUrl": "https://www.nationalfarmers.com/SCHOLARSHIPS/",
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-20",
    "region": "US",
    "where": "United States",
@@ -13321,7 +13321,7 @@
     "kind": "required",
     "note": "Write 850 to 1,200 words in total across both essays."
    },
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_2c9a9548f3b00d34a6a98494fbe93a80274598687f19c5bf8406a88a86dcdaf4"
   },
   {
@@ -13335,7 +13335,7 @@
    "deadline": "2027-02-01",
    "portalUrl": "https://scholarships.smeef.org/applications/",
    "sourceUrl": "https://www.smeef.org/sme-education-foundation-scholarships/scholarship-opportunities/",
-   "checkedAt": "2026-12-22T06:34:40Z",
+   "checkedAt": "2026-12-25T06:35:01Z",
    "dateAdded": "2026-12-20",
    "region": "US",
    "where": "United States or Canada",
@@ -13360,7 +13360,7 @@
     "Request recommendations, attach your materials and submit once for all matching awards."
    ],
    "portalLogin": true,
-   "expiresAt": "2026-12-30T06:34:40Z",
+   "expiresAt": "2027-01-02T06:35:01Z",
    "imageKey": "cover_7fe184ba57e46f012f698e4ff40814432fe1161babaffbdec37eb3c260345b9f"
   },
   {
