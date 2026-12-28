@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 1798440295,
- "generatedAt": "2026-12-28T06:44:55Z",
+ "revision": 1798471040,
+ "generatedAt": "2026-12-28T15:17:20Z",
  "config": {
   "adsOn": false,
   "adFirst": 3,
@@ -719,7 +719,7 @@
    "eligibility": [
     "Occupational therapy doctoral students whose capstone explores wellness and quality of life."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -2195,7 +2195,7 @@
    "eligibility": [
     "Beth-El nursing and health sciences students aiming for healthcare careers."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -2204,7 +2204,7 @@
     "ug",
     "gr"
    ],
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_47aafa5a931bb414f0216c6f53821cbb973f751b84a30eeb3d49daf8c8bb1fe5"
   },
   {
@@ -2221,7 +2221,7 @@
    "eligibility": [
     "Continuing College of Education undergraduates with at least a 3.5 GPA."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -2229,7 +2229,7 @@
    "levels": [
     "ug"
    ],
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_d373cbaf0ae1dd8fb917932b51fca6b8030f29eefecebeb5c5ce6d0d8b22b4a3"
   },
   {
@@ -2246,7 +2246,7 @@
    "eligibility": [
     "Full-time engineering and applied science students at undergraduate or graduate level. Minimum 3.3 GPA."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -2255,7 +2255,7 @@
     "ug",
     "gr"
    ],
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_7637d919446bde392448c96604658ad8775585c47e039f34dae04dd0603f67dd"
   },
   {
@@ -2272,7 +2272,7 @@
    "eligibility": [
     "Undergraduates and graduate students at the College of Public Service."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -2281,7 +2281,7 @@
     "ug",
     "gr"
    ],
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_02a4fc0d9656577d27f0f43736841eb8544605af4afaf382de6b3fd82ac9b30b"
   },
   {
@@ -2295,11 +2295,11 @@
    "eligibility": [
     "Full-time junior or senior intercollegiate athletes with at least a 3.0 cumulative GPA."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_5ced423f3230fe326a1966d8f391d7f2368fb40a5b69dbdb6b2c3ba41499e352"
   },
   {
@@ -2316,14 +2316,14 @@
    "eligibility": [
     "Undergraduates interested in a structured leadership, mentoring and service program."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
    "levels": [
     "ug"
    ],
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_6f1df9fc8d939f638be5fe381135b4ac746941d4c52c8a73f517aa70bc238cd3"
   },
   {
@@ -2340,7 +2340,7 @@
    "eligibility": [
     "Electrical engineering undergraduates with at least a 3.0 GPA."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -2352,7 +2352,7 @@
     "kind": "once",
     "text": "No automatic renewal. Check the rules for reapplying."
    },
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_19401762c180896ec4c716b6da584f4d3c1dd4280caf86f945a0fccd8238d23d"
   },
   {
@@ -2369,7 +2369,7 @@
    "eligibility": [
     "High school students admitted to electrical or computer engineering."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -2377,7 +2377,7 @@
    "levels": [
     "hs"
    ],
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_73bc71e2536ac9a392b5feba85abcac3c38a777e7da21c8c977c6d215780bcd7"
   },
   {
@@ -2391,12 +2391,12 @@
    "eligibility": [
     "Nursing students selected on academic merit."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
    "group": "uccs-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_7de970806cf402de130c1066cac21f8109dc817ef24cd2ff2f88b2a168633878"
   },
   {
@@ -2592,11 +2592,11 @@
    "eligibility": [
     "Mass communication majors from sophomore through graduate level with a minimum 3.0 GPA."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_0979aa2e86f9ef8e5a089f0b487e822ee3e738ded99406f28ba2a06a5ed4a981"
   },
   {
@@ -3233,7 +3233,7 @@
    "eligibility": [
     "First-generation nursing majors with financial need."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -3244,7 +3244,7 @@
    "awardMax": 2500,
    "award": "$2,500.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_4d752939fca1cce5d16e4afa089deb9c3ee1ab6a81b74cac076d487b31d47125"
   },
   {
@@ -3333,7 +3333,7 @@
    "eligibility": [
     "Full-time Kendall County residents with a GPA of at least 2.5 and financial need."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -3344,7 +3344,7 @@
    "awardMax": 1250,
    "award": "$1,250.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_0486e35c9e2190cab7ed4de802b934a04f693b70a3006bcfddd107430b5525b6"
   },
   {
@@ -3433,7 +3433,7 @@
    "eligibility": [
     "Students of African-American descent with financial need. Graduate high school with at least a 2.5 GPA or upload GED results meeting the sponsor’s score rules."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -3443,7 +3443,7 @@
    "awardMin": 1200,
    "awardMax": 1200,
    "award": "$1,200.00",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_e2fd7bb907e08f0fca1464b5819854cd77714d9a16229c9582dead2cf37513b8"
   },
   {
@@ -3507,7 +3507,7 @@
    "eligibility": [
     "Full-time high school graduates who have lived in the district for two years and have a 2.5 GPA and financial need."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -3518,7 +3518,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_014674aae3678e1b396b98de4464875a6ff625a84763f0f607bce8fa8cd5da31"
   },
   {
@@ -3532,7 +3532,7 @@
    "eligibility": [
     "Engineering and Applied Science undergraduates with at least a 3.5 GPA."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -3543,7 +3543,7 @@
    "awardMax": 10000,
    "award": "$10,000.00",
    "group": "uccs-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_8e52da87b4408978b8a909eb353cee6784c3c7c134d295fdbe780ba9eb620180"
   },
   {
@@ -3557,7 +3557,7 @@
    "eligibility": [
     "RN to BSN students, including dual enrollment, or registered nurses in graduate nurse practitioner study. Document need with FAFSA or CASFA for ASSET students by March 1. Preference for those living and practicing for at least a year after completion in an underserved rural area."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -3568,7 +3568,7 @@
    "awardMin": 10000,
    "awardMax": 10000,
    "award": "$10,000.00",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_4e054f5231bd9c4ab7edd333aac81a7a303b08b67cf8acb8fe2ce34ca0e9eff4"
   },
   {
@@ -3582,7 +3582,7 @@
    "eligibility": [
     "Students with a GPA of at least 3.0 studying computer science or computer, electrical, aerospace or mechanical engineering. April interviews are part of selection."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "awardKind": "fixed",
@@ -3590,7 +3590,7 @@
    "awardMax": 5000,
    "award": "$5,000.00",
    "group": "uccs-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_4d723f286a46d25ce5068add8340c988ac2436bf3b7e23de6bcd5da65f8b601a"
   },
   {
@@ -3604,7 +3604,7 @@
    "eligibility": [
     "Electrical engineering undergraduates with a GPA of 3.2 or higher."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -3615,7 +3615,7 @@
    "awardMax": 5000,
    "award": "$5,000.00",
    "group": "uccs-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_94c2d30a76865a025332ab337069c69d1871e1297d066b44cbea58c3e870bda9"
   },
   {
@@ -3629,7 +3629,7 @@
    "eligibility": [
     "Alumni of Otis High School. Continued funding depends on meeting renewal conditions."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "awardKind": "upTo",
@@ -3640,7 +3640,7 @@
    },
    "award": "up to $20,000 over a four-year period if renewal criteria are met",
    "group": "uccs-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_a72b313da0fb60c7298345e66d4407168c9147b4f90f214482c0897d5f04a450"
   },
   {
@@ -3654,7 +3654,7 @@
    "eligibility": [
     "Engineering and Applied Science undergraduates in computer science, electrical or computer engineering, data analytics and systems engineering, or game design and development."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -3669,7 +3669,7 @@
    "awardMax": 5000,
    "award": "$5,000.00",
    "group": "uccs-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_f137f637cbc543a53b688760fedde2be228228849edcca5532dae0417a174211"
   },
   {
@@ -3683,14 +3683,14 @@
    "eligibility": [
     "Full-time students in the final year of an RN, LPN/LVN, BSN or ADN program with at least a 2.75 cumulative GPA. File FAFSA to document need. New awards depend on available funding."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
    "awardMin": 5000,
    "awardMax": 5000,
    "award": "$5,000.00",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_78e2f61536d56d1c51af010598772515281906810a6fd0795e2dfaf0494d0cb9"
   },
   {
@@ -3704,7 +3704,7 @@
    "eligibility": [
     "Full-time Colorado residents pursuing a first undergraduate degree with a cumulative GPA of 2.5 or higher and demonstrated need. Submit FAFSA or, for ASSET students, CASFA. Plan for at least part-time work or review the exceptions."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -3718,7 +3718,7 @@
    "awardMin": 4000,
    "awardMax": 4000,
    "award": "$4,000.00",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_a8e2ee075e4609efc5182fb9e0cd0492b902dd33d62ab5c717d9db2623624631"
   },
   {
@@ -3732,7 +3732,7 @@
    "eligibility": [
     "Registered nurses in undergraduate or graduate nursing at Beth-El with a strong academic record."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -3744,7 +3744,7 @@
    "awardMax": 3000,
    "award": "Typical awards range from $1,000 to $3,000",
    "group": "uccs-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_f53c397b9e12f38af77b93131483e72b3fd63642fdce80dff561092b14fd5910"
   },
   {
@@ -3758,7 +3758,7 @@
    "eligibility": [
     "Continuing engineering students on active duty or veterans of the U.S. military."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -3766,7 +3766,7 @@
    "awardMax": 2500,
    "award": "$2,500.00",
    "group": "uccs-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_81b5f639da49c612639bc10aca74cfdec12aec0ebd8d3a69058c9c132f42ad24"
   },
   {
@@ -3780,7 +3780,7 @@
    "eligibility": [
     "Full-time College of Business undergraduates with at least a 3.3 cumulative GPA."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -3790,7 +3790,7 @@
    "awardMin": 2500,
    "awardMax": 2500,
    "award": "$2,500.00",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_87620653b67ce72705d030acd46e1538f5128787fde3bbdf0f1a1c022dd0bf43"
   },
   {
@@ -3804,7 +3804,7 @@
    "eligibility": [
     "Returning students who finished one year of ceramics courses at Waubonsee and plan a career in ceramics."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -3815,7 +3815,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_d9812d16cd81f826877c7f635923c467cf95d3f16d8ab53a63e6121d54fa8b36"
   },
   {
@@ -3829,7 +3829,7 @@
    "eligibility": [
     "Students taking or planning six or more credits in a career or technical education major with at least a 2.0 GPA."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -3840,7 +3840,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_6008a013a67f3b445490793785dcf541dd523ee60c111974ff96e46f278d1898"
   },
   {
@@ -3854,7 +3854,7 @@
    "eligibility": [
     "Waubonsee student athletes who demonstrate financial need."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -3865,7 +3865,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_5645e21c372d26d8650bb0a99e2b801ad8a1bba6ccf1e18799299369c1e0d2a8"
   },
   {
@@ -3980,7 +3980,7 @@
    "eligibility": [
     "Engineering science majors planning to transfer to a four-year school with at least a 3.0 GPA."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -3991,7 +3991,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_187fc3bfc4f906181fcb699b3825705c41a176b2778a6d00945b2cd10659e9da"
   },
   {
@@ -4105,14 +4105,14 @@
    "eligibility": [
     "Accounting majors with at least a 3.5 overall GPA."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "awardKind": "fixed",
    "awardMin": 2500,
    "awardMax": 2500,
    "award": "$2,500.00",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_6e561aa7827cae2a8ceeb746c987e82a84aca98faf5b3a777a9fb9df3e718972"
   },
   {
@@ -4126,7 +4126,7 @@
    "eligibility": [
     "Undergraduate nursing students at UCCS selected on academic merit."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -4137,7 +4137,7 @@
    "awardMax": 2000,
    "award": "$2,000.00",
    "group": "uccs-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_cc07901edcb69825d9e380e6436a12d7975ba1b9a4d4e0a0cb98b56bdb3a919a"
   },
   {
@@ -4151,14 +4151,14 @@
    "eligibility": [
     "Nursing students with at least a 3.0 GPA and financial need. File FAFSA or CASFA for ASSET students by March 1."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
    "awardMin": 2000,
    "awardMax": 2000,
    "award": "$2,000.00",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_83d658ac71bc29a3249943b8659e553296a1b6e06ecac23f9be2d58d96e87e79"
   },
   {
@@ -4172,7 +4172,7 @@
    "eligibility": [
     "Rising juniors and seniors studying electrical engineering, computer engineering or computer science with a 3.0 cumulative GPA or higher."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -4186,7 +4186,7 @@
    "awardMin": 1250,
    "awardMax": 1250,
    "award": "$1,250.00",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_85a38b51b36bbb013cd0933f03880e285b64595a833769b09548ca9668a0a50d"
   },
   {
@@ -4659,7 +4659,7 @@
    "eligibility": [
     "Dental hygiene students with a cumulative GPA of at least 2.5. Need is considered."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -4670,7 +4670,7 @@
    "awardMax": 2500,
    "award": "$2,500",
    "group": "lansing-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_dc25eb9a7eed879a0b2870173a7a2f72af210ccc9610f8b8f1564dd683e681d5"
   },
   {
@@ -4807,7 +4807,7 @@
    "eligibility": [
     "District residents in a four-year transfer program with six or more credits and at least a 2.5 cumulative GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -4818,7 +4818,7 @@
    "awardMin": 1500,
    "awardMax": 1500,
    "award": "$1,500",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_93e37e360434e1872f3dc7e825ade9e15a2f45747507ec1bf3e36a9ccdb451a9"
   },
   {
@@ -4832,7 +4832,7 @@
    "eligibility": [
     "Business students pursuing their first degree with six or more credits and at least a 2.5 cumulative GPA who live in Clinton, Eaton or Ingham County."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -4843,7 +4843,7 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_249ef9b049308d67b3bc28985ace9231bd37cb2422b8e36a27ad338a7e93fdaf"
   },
   {
@@ -4857,7 +4857,7 @@
    "eligibility": [
     "Automotive, aviation or heavy equipment maintenance students taking nine or more credits with a cumulative GPA of 2.0 or higher and pursuing a first degree or a new career. Need is considered."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -4867,7 +4867,7 @@
    "awardMin": 1500,
    "awardMax": 1500,
    "award": "$1,500",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_9475ffa40eaa6b5b6ea47424618a544824f5a774fd373aeead6c2572ec8e7783"
   },
   {
@@ -4881,7 +4881,7 @@
    "eligibility": [
     "Full- or part-time Arts and Sciences students with a cumulative GPA of at least 3.0 and strong volunteer service. K–12 teaching plans and district residency receive preference. Need is considered."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -4891,7 +4891,7 @@
    "awardMin": 1250,
    "awardMax": 1250,
    "award": "$1,250",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_9bdb08a8847455784e284240edf662146f0e501ae7d4a39e1b9f98ac51ef534a"
   },
   {
@@ -4905,7 +4905,7 @@
    "eligibility": [
     "District residents taking at least six credits per semester with a GPA of 2.0 or higher. Need is considered."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -4916,7 +4916,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_36baa6c73d58f9a308ec4fddbd3604a4fe8b43ec9e41810613567efba198ed97"
   },
   {
@@ -4979,7 +4979,7 @@
    "eligibility": [
     "Full-time nursing students. Shiawassee County residents receive preference. Need is considered."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -4990,7 +4990,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_2f42291c6cc55651d385a3c4450ea0c23bd3861f7a9a4f88742432733e477d13"
   },
   {
@@ -5004,7 +5004,7 @@
    "eligibility": [
     "Full-time nursing pre-admission students taking 12 billable hours with at least a 3.0 GPA. Preference for students starting the fall after high school. Need is considered."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5015,7 +5015,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_d6acb501bbe3f5ab578636366a921bda8c0b7b6e90029a4060962c7e86377d8d"
   },
   {
@@ -5029,7 +5029,7 @@
    "eligibility": [
     "First-generation students with six or more credits and a GPA of at least 2.5. Need is considered."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5040,7 +5040,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_67144207ce0a3080a17f991b3dfa0c40edee038f372647419e78b2eac6ed9f0a"
   },
   {
@@ -5104,7 +5104,7 @@
    "eligibility": [
     "Students on a business pathway with a cumulative GPA of at least 2.4 who have volunteered to help their community. Need is considered."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5115,7 +5115,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_84f4f2cf772d36cb66ea3ef79d85d16a51c609f9e8340a34799cd10e852bd5d0"
   },
   {
@@ -5204,7 +5204,7 @@
    "eligibility": [
     "In-district second-year nursing students taking at least nine credits with a GPA of 3.2 or higher. Clinton County residents preferred. Need is considered."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5215,7 +5215,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_79930de39b206742ed0bbd718269a3636a73bcbf9c8a54612dc88098591d526e"
   },
   {
@@ -5879,7 +5879,7 @@
    "eligibility": [
     "District residents in business or Technology Careers with at least a 2.5 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5890,7 +5890,7 @@
    "awardMax": 2500,
    "award": "$2,500",
    "group": "lansing-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_791a26ab41fa4aa9bf5f205791cad95364b72f3bb849099d199c8a70d218af85"
   },
   {
@@ -5904,7 +5904,7 @@
    "eligibility": [
     "District residents pursuing a certificate or associate degree at the Center for Manufacturing Excellence with six or more credits and a cumulative GPA of 2.0 or higher. Need is considered."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5915,7 +5915,7 @@
    "awardMax": 2000,
    "award": "$2,000",
    "group": "lansing-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_487ce11776d9a5fafadaff112ae214bd93c88e79bdcee3556510acebd25751c3"
   },
   {
@@ -5929,7 +5929,7 @@
    "eligibility": [
     "Clinton, Eaton or Ingham County residents at the Center for Manufacturing Excellence taking at least six credits per semester with a 2.7 GPA or higher. Lansing district students and graduates preferred. Need is considered."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5940,7 +5940,7 @@
    "awardMax": 2000,
    "award": "$2,000",
    "group": "lansing-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_4ba97ec2872bb25a661ddbfa320e13baf6cb17bfd9d832b29aa606d2b3134a70"
   },
   {
@@ -5954,7 +5954,7 @@
    "eligibility": [
     "Marketing or sales students pursuing a first degree with at least 12 credits and a minimum cumulative GPA of 2.5. Need is considered."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5965,7 +5965,7 @@
    "awardMax": 2000,
    "award": "$2,000",
    "group": "lansing-general",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_ea37426bd3771237009ec9c48286d8f9a53725962d013ff2b71f2943456fdb0a"
   },
   {
@@ -8424,7 +8424,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Professional applicants need certification or a direct transition from initial training and must have applied to or be attending an accredited degree or certificate program."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -8437,7 +8437,7 @@
     "Résumé or CV",
     "Financial information"
    ],
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_3d6a96bbfa85b01adba4daad7d5c4fdd012f86aa2042c1acf2af94fcd15b7172"
   },
   {
@@ -8454,7 +8454,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Entry-level applicants must have no primary registry exam pass, at least one semester of radiologic studies beyond prerequisites and a verified program GPA of 3.0 or higher by the deadline."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -8468,7 +8468,7 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_a56ff91dd46d3fed8b445b866777de448f2da15c944cf30fc22ee70b56433c52"
   },
   {
@@ -8485,7 +8485,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Professional applicants need certification or a direct transition from initial training and must have applied to or be attending an accredited degree or certificate program."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -8498,7 +8498,7 @@
     "Résumé or CV",
     "Financial information"
    ],
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_e10ef5e7999c06191cc4058f6b1a2fb751e295258f05de2dba456a413cfdae1d"
   },
   {
@@ -8515,7 +8515,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Entry-level applicants must have no primary registry exam pass, at least one semester of radiologic studies beyond prerequisites and a verified program GPA of 3.0 or higher by the deadline."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -8529,7 +8529,7 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_94868e54cac384546ca2c92d6b0ddfdd4c3fe199688e93a405b685134cc3c456"
   },
   {
@@ -8546,7 +8546,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Entry-level applicants must have no primary registry exam pass, at least one semester of radiologic studies beyond prerequisites and a verified program GPA of 3.0 or higher by the deadline."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -8560,7 +8560,7 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_9553e29a2db0d56604b9307b3ad3e1ea3fd0021aa4c2695ba8a7b495527428b6"
   },
   {
@@ -8863,7 +8863,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Entry-level applicants must have no primary registry exam pass, at least one semester of radiologic studies beyond prerequisites and a verified program GPA of 3.0 or higher by the deadline."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -8877,7 +8877,7 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_b55c1fa15cb92d1d8341d7f1046710fee77ab5c6e5885e6dc2e54c61149700bd"
   },
   {
@@ -10838,7 +10838,7 @@
    "deadlineTime": "3:00 PM CT",
    "deadlineTimeZone": "America/Chicago",
    "sourceUrl": "https://scholarshipamerica.org/scholarship/essentialvisionaries/",
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-19",
    "region": "US",
    "where": "United States",
@@ -10872,7 +10872,7 @@
     "text": "Up to four more years or a bachelor’s degree, whichever comes first. Remain in an eligible field with a cumulative GPA of at least 2.0."
    },
    "deadlineAt": "2027-01-11T21:00:00Z",
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_9a308b45efbd78f9ec99042e185214dcc71ace3ad4f170114e9af899fa851c2d"
   },
   {
@@ -12351,7 +12351,7 @@
     "Enroll in the UCCS College of Engineering. UCCS expects to select five students for an estimated $4,000 each.",
     "The current listing leaves its preference list blank. The engineering department mentions full-time undergraduate enrollment and financial need documented through FAFSA. Check with UCCS about these conditions."
    ],
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "award": "The anticipated scholarship amount is $4,000",
@@ -12362,7 +12362,7 @@
     "Sign in with your UCCS credentials and complete the General Application. UCCS automatically considers applicants for this award.",
     "Check your portal for additional requirements. Other awards on the same application may close earlier."
    ],
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_075fb5e54b41b41bbb6a0c2275b9ee2bfbffa2bf9d0b5739506b3f5fefe11bf0"
   },
   {
@@ -12374,7 +12374,7 @@
    "awardMax": 7500,
    "deadline": "2027-01-15",
    "sourceUrl": "https://caseytrees.org/urban-forestry-fellowship/",
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-19",
    "region": "US",
    "where": "United States",
@@ -12401,7 +12401,7 @@
     "kind": "conditional",
     "text": "Recipients can reapply for one more year."
    },
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_028bb6485f382dda76c2026e3d4f271d38cf1df2f69b3df2b9f7c3066a7cba2f"
   },
   {
@@ -12411,7 +12411,7 @@
    "deadline": "2027-03-31",
    "portalUrl": "https://automotivescholarships.com/apply-online",
    "sourceUrl": "https://automotivescholarships.com/",
-   "checkedAt": "2026-12-25T15:20:34Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-20",
    "region": "US",
    "where": "United States",
@@ -12438,7 +12438,7 @@
     "kind": "required",
     "note": "Write one page about your career goals. A video is optional."
    },
-   "expiresAt": "2027-01-02T15:20:34Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_b0c2723cb76b635cb4db87541d933f26a93ea52d8ac64451f2158ebfee29437d"
   },
   {
@@ -12452,7 +12452,7 @@
    "deadline": "2027-08-31",
    "portalUrl": "https://siniardlaw.com/2027-gravitate-scholarship/",
    "sourceUrl": "https://siniardlaw.com/2027-gravitate-scholarship/",
-   "checkedAt": "2026-12-26T00:00:00Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-26",
    "levels": [
     "hs",
@@ -12486,7 +12486,7 @@
    ],
    "where": "United States",
    "region": "US",
-   "expiresAt": "2027-01-03T00:00:00Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_79f95cf3a636b046aee11bd2d94326646c3e1affd0abcd6408e043c6f3dd2d16"
   },
   {
@@ -12499,7 +12499,7 @@
    "awardMax": 1500,
    "deadline": "2027-06-15",
    "sourceUrl": "https://blakefriedmanlaw.com/scholarship-application/",
-   "checkedAt": "2026-12-26T00:00:00Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-26",
    "levels": [
     "hs",
@@ -12531,7 +12531,7 @@
    ],
    "where": "United States",
    "region": "US",
-   "expiresAt": "2027-01-03T00:00:00Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_b9ddfc0e29466cf98a0169a7203a0ce26f24679327a74ebb49013b5d8e471c67"
   },
   {
@@ -12544,7 +12544,7 @@
    "awardMax": 500,
    "deadline": "2027-07-31",
    "sourceUrl": "https://philly-injury-law.com/scholarship",
-   "checkedAt": "2026-12-26T00:00:00Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-26",
    "levels": [
     "ug",
@@ -12570,7 +12570,7 @@
    ],
    "where": "United States",
    "region": "US",
-   "expiresAt": "2027-01-03T00:00:00Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_84b1f33cc83ded0455921058bb99a723d910b037ac07dde84d2c982240ebd515"
   },
   {
@@ -12584,7 +12584,7 @@
    "deadline": "2027-07-25",
    "portalUrl": "https://www.jonathanmfriedman.com/scholarship-application/",
    "sourceUrl": "https://www.jonathanmfriedman.com/scholarship-application/",
-   "checkedAt": "2026-12-26T00:00:00Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-26",
    "levels": [
     "ug",
@@ -12611,7 +12611,7 @@
    ],
    "where": "United States",
    "region": "US",
-   "expiresAt": "2027-01-03T00:00:00Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_bc04d2a3f752bbb0cc12709a8facc46c540ca4373293f54f90806000840d4dfe"
   },
   {
@@ -12626,7 +12626,7 @@
    "deadlineTime": "3:00 PM CT",
    "deadlineTimeZone": "America/Chicago",
    "sourceUrl": "https://scholarshipamerica.org/scholarship/sag/",
-   "checkedAt": "2026-12-26T00:00:00Z",
+   "checkedAt": "2026-12-28T15:17:20Z",
    "dateAdded": "2026-12-26",
    "levels": [
     "hs"
@@ -12661,7 +12661,7 @@
     "Allow time for a recommender to submit the online form within three business days after the application deadline."
    ],
    "deadlineAt": "2027-01-11T21:00:00Z",
-   "expiresAt": "2027-01-03T00:00:00Z",
+   "expiresAt": "2027-01-05T15:17:20Z",
    "imageKey": "cover_0e7e47426d7414e7187de4c87d99f59f71b08ed84290797976fe08bc84fafd2f"
   },
   {
@@ -13009,7 +13009,186 @@
    ],
    "expiresAt": "2027-01-04T00:00:00Z",
    "imageKey": "cover_e84d81ff61823b3208c0023f6aba69b8596058411da722bd1b5a60a11f6298d0"
+  },
+  {
+   "id": "hillman-entrepreneurs-2027",
+   "title": "Andrew J. Hillman Scholarship for Entrepreneurs",
+   "sponsor": "Andrew Jonathan Hillman",
+   "award": "$1,000",
+   "awardKind": "fixed",
+   "awardMin": 1000,
+   "awardMax": 1000,
+   "deadline": "2027-06-15",
+   "sourceUrl": "https://andrewhillmanscholarship.com/",
+   "checkedAt": "2026-12-28T00:00:00Z",
+   "dateAdded": "2026-12-28",
+   "levels": [
+    "cc",
+    "ug"
+   ],
+   "sensitive": false,
+   "whereNote": "Students anywhere in the U.S. can apply. The sponsor especially encourages future business leaders in Dallas, Texas.",
+   "eligibility": [
+    "Be an undergraduate at an accredited U.S. college or university. Any major is welcome. Explain how you would start or run a business.",
+    "Employees of Hillman Ventures and immediate family members of Andrew Hillman or any reviewer cannot apply."
+   ],
+   "renewal": {
+    "kind": "once",
+    "text": "One payment goes to your school for tuition and related costs."
+   },
+   "essay": {
+    "kind": "required",
+    "minWords": 1000,
+    "maxWords": 1000,
+    "prompt": "Pitch a business you want to build. Explain what it could change in its industry and how you plan to make it work.",
+    "note": "Write an original essay with clear headings. The sponsor may quote brief passages from the winning entry with credit."
+   },
+   "materials": [
+    "Name, phone number, mailing address and email",
+    "High school and graduation date, current school, major, GPA and a short biography"
+   ],
+   "steps": [
+    "Open How to apply and check the essay and personal details requested.",
+    "Email the essay and your details to the application address by the deadline. Use the sample subject line with your own name."
+   ],
+   "where": "United States",
+   "region": "US",
+   "expiresAt": "2027-01-05T00:00:00Z",
+   "imageKey": "cover_2b77fcdf2eb1ba964e2618e1f83ae8867d498a9f2797a3968f225e95e984ee31"
+  },
+  {
+   "id": "maschka-safety-advocate-2027",
+   "title": "2027 Safety Advocate Scholarship",
+   "sponsor": "Maschka Personal Injury Law",
+   "award": "$1,000",
+   "awardKind": "fixed",
+   "awardMin": 1000,
+   "awardMax": 1000,
+   "deadline": "2027-04-30",
+   "portalUrl": "https://mrr-law.com/2027-safety-advocate-scholarship/",
+   "sourceUrl": "https://mrr-law.com/2027-safety-advocate-scholarship/",
+   "checkedAt": "2026-12-28T00:00:00Z",
+   "dateAdded": "2026-12-28",
+   "levels": [
+    "hs",
+    "cc",
+    "ug",
+    "gr"
+   ],
+   "sensitive": true,
+   "levelText": "High school seniors, vocational, college and graduate students",
+   "whereNote": "Open in all 50 states and DC. Students from Minnesota or attending secondary school there receive preference.",
+   "eligibility": [
+    "Be a legal U.S. resident living in a state or DC. Enroll in vocational training or a two- or four-year postsecondary institution. High school seniors must provide college acceptance proof.",
+    "Have at least a 3.0 GPA and be in good academic standing.",
+    "Firm employees, their parents, children, siblings and spouses, and people in those households are excluded."
+   ],
+   "essay": {
+    "kind": "required",
+    "minWords": 750,
+    "maxWords": 1000,
+    "prompt": "Describe a step you took to improve safety in your community, or identify a local safety law that needs revising and explain how you advocate for change.",
+    "note": "The firm checks for AI writing and disqualifies entries it considers AI-written."
+   },
+   "materials": [
+    "Résumé covering work and education",
+    "Current transcript. First-year college students, graduate students and recent transfers need an unofficial current transcript and their latest official transcript from their previous school.",
+    "College or university acceptance evidence for high school students and applicants who have yet to enroll"
+   ],
+   "steps": [
+    "Find the scholarship form below the rules. Enter your contact and school details.",
+    "Upload the essay, résumé, transcripts and any required acceptance evidence before submitting."
+   ],
+   "where": "United States",
+   "region": "US",
+   "expiresAt": "2027-01-05T00:00:00Z",
+   "imageKey": "cover_62abbbd867e205604c211ae72da32f8a1fdc5b16ba4530ae1bc16a0a452c23d3"
+  },
+  {
+   "id": "klenk-community-leadership-2027",
+   "title": "Klenk Law Community Leadership Scholarship",
+   "sponsor": "Klenk Law",
+   "award": "$3,000.00 to be divided as the committee determines.",
+   "deadline": "2027-03-01",
+   "sourceUrl": "https://www.klenklaw.com/klenk-law-community-leadership-scholarship/",
+   "checkedAt": "2026-12-28T00:00:00Z",
+   "dateAdded": "2026-12-28",
+   "levels": [
+    "hs",
+    "cc",
+    "ug",
+    "gr"
+   ],
+   "sensitive": false,
+   "awardKind": "varies",
+   "term": "The committee splits the award pool. Individual amounts vary.",
+   "eligibility": [
+    "Study in an accredited U.S. undergraduate, graduate or professional program. Community college students are included. High school seniors and GED holders can apply with acceptance or enrollment in an accredited program.",
+    "Maintain a cumulative GPA of at least 3.0 and good academic standing.",
+    "Show how you have led efforts to improve a community. It can be a school, club or social group."
+   ],
+   "essay": {
+    "kind": "required",
+    "maxWords": 1000,
+    "prompt": "What moved you to lead in your community? Describe what you have changed since then and how your education will help you keep contributing."
+   },
+   "materials": [
+    "Current résumé",
+    "Current unofficial transcript"
+   ],
+   "steps": [
+    "Put your full name at the top of the essay and in each attachment name.",
+    "Email all three documents to the scholarship address under Application Instructions by the deadline."
+   ],
+   "where": "United States",
+   "region": "US",
+   "expiresAt": "2027-01-05T00:00:00Z",
+   "imageKey": "cover_2b1877a9dafcd31c22a76b7752d6bc72943ac8023c61426ef3a9e00237ccbe48"
+  },
+  {
+   "id": "rosen-ohr-2027",
+   "title": "2027 Rosen & Ohr Scholarship Program",
+   "sponsor": "Rosen & Ohr",
+   "award": "$2,000.00",
+   "awardKind": "fixed",
+   "awardMin": 2000,
+   "awardMax": 2000,
+   "deadline": "2027-04-16",
+   "sourceUrl": "https://www.rosenohrlaw.com/scholarship/",
+   "checkedAt": "2026-12-28T00:00:00Z",
+   "dateAdded": "2026-12-28",
+   "levels": [
+    "cc",
+    "ug",
+    "gr"
+   ],
+   "sensitive": true,
+   "region": "FL",
+   "where": "Florida",
+   "whereNote": "Live in Florida or attend a Florida school.",
+   "eligibility": [
+    "Be enrolled in community college, an undergraduate program or graduate school. Describe your financial need.",
+    "You must have experienced an injury in an accident or been personally affected by a serious accident involving a family member or close friend.",
+    "The winner must verify enrollment and use the money for education. The firm plans to share the winning essay and photo publicly."
+   ],
+   "essay": {
+    "kind": "required",
+    "minWords": 600,
+    "maxWords": 800,
+    "prompt": "Describe how the injury changed everyday life, relationships and finances. Explain how you grew from the experience and how it shaped your goals. Name your college and describe how you plan to pay for school.",
+    "note": "Use your own writing. The firm prohibits AI-generated essays and allows basic spelling and proofreading tools."
+   },
+   "materials": [
+    "Essay in Word format (.doc or .docx)",
+    "Optional personal photo in JPG or PNG format"
+   ],
+   "steps": [
+    "Include contact and school details in your email. Attach your essay and any optional photo.",
+    "Use the scholarship email listed under Application Requirements."
+   ],
+   "expiresAt": "2027-01-05T00:00:00Z",
+   "imageKey": "cover_70c0b10004b34b4a8e04a961c357c12a5e92e83ae5ecb53b5dbac69cca3a878f"
   }
  ],
- "coverCount": 424
+ "coverCount": 428
 }
