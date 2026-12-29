@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 1798471040,
- "generatedAt": "2026-12-28T15:17:20Z",
+ "revision": 1798526107,
+ "generatedAt": "2026-12-29T06:35:07Z",
  "config": {
   "adsOn": false,
   "adFirst": 3,
@@ -311,8 +311,8 @@
    "portalLogin": true,
    "sourceUrl": "https://apiascholars.org/scholarships/",
    "credit": "Lead from Open Scholarships by Grudged LLC (CC BY 4.0). Summary adapted from sponsor information.",
-   "checkedAt": "2026-12-26T06:33:01Z",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "dateAdded": "2026-12-17",
    "sensitive": true
   },
@@ -3258,7 +3258,7 @@
    "eligibility": [
     "Students participating in TRIO Student Support Services."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -3269,7 +3269,7 @@
    "awardMax": 2000,
    "award": "$2,000.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_12679c48c1126bac4989d43ca80061c31fc697c33bdb688df2d16b38104fb57b"
   },
   {
@@ -3283,7 +3283,7 @@
    "eligibility": [
     "Single or pregnant mothers aged 18–24 with children aged 0–4 and a GPA of at least 2.0. TRIO participation and financial need receive preference."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -3294,7 +3294,7 @@
    "awardMax": 1650,
    "award": "$1,650.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_5736ca7ddce74ae2451093fa4471f3fcb95bfca50a1cef3a4966f0dc84779c47"
   },
   {
@@ -3308,7 +3308,7 @@
    "eligibility": [
     "Automotive technology or auto body repair students who graduated from Kaneland High, belong to the Elburn Leo Club or have a parent or grandparent in the Elburn Lions Club."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -3319,7 +3319,7 @@
    "awardMax": 1500,
    "award": "$1,500.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_2af3f2b4b1c5ff6ddd1c588afd039f5c940ac93faa41dc6d3e10a9337029d89e"
   },
   {
@@ -3358,7 +3358,7 @@
    "eligibility": [
     "Returning U.S. citizens living in DuPage, Kane or Kendall County with financial need, a 2.75 GPA and the first nursing year completed by May. Single mothers receive preference."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -3369,7 +3369,7 @@
    "awardMax": 1250,
    "award": "$1,250.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_735c11951ea30c0ea1a9b4c53d31e30b6c1abd037b78cf97cccd217d6a073a92"
   },
   {
@@ -3383,7 +3383,7 @@
    "eligibility": [
     "Returning Latinx students with financial need and a GPA of 2.5 or higher. Extracurricular participation is preferred."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -3394,7 +3394,7 @@
    "awardMax": 1250,
    "award": "$1,250.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_b7ae5007a8869e764dd3719c71489685147c1098f04504549332c3925ee0842e"
   },
   {
@@ -3408,7 +3408,7 @@
    "eligibility": [
     "Students with financial need who are deaf, hard of hearing or have a physical disability."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -3419,7 +3419,7 @@
    "awardMax": 1200,
    "award": "$1,200.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_f68985044b04f03400dca61a9808471e17b9035832234bdcd59f18671e1086c9"
   },
   {
@@ -3457,7 +3457,7 @@
    "eligibility": [
     "Aurora residents who demonstrate financial need."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -3468,7 +3468,7 @@
    "awardMax": 1100,
    "award": "$1,100.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_774d70ccbc0160a21db90477cd3ce48fd5fb30ec0f6c33830850bcea0e7ec520"
   },
   {
@@ -3482,7 +3482,7 @@
    "eligibility": [
     "A GPA of 2.5 or higher is required. Preference goes to manufacturing majors and students with an interest in horticulture."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -3493,7 +3493,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_df32377de278acfbd98bffcb3326e9acbbfc0f21207c8274c6ec1d4ce06dd151"
   },
   {
@@ -3879,7 +3879,7 @@
    "eligibility": [
     "Returning women from Aurora majoring in communications, English or education."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -3890,7 +3890,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_811594841055f9f0a5bfebff494f7cf8724a81e3ac6b1a72a3cf808152c6aaa1"
   },
   {
@@ -3904,7 +3904,7 @@
    "eligibility": [
     "Graduating seniors from an Aurora high school entering Waubonsee as new students."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -3916,7 +3916,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_760238a42b6c370d8bcb51f518facf9855849448ef615566872a77ff2c040b84"
   },
   {
@@ -3930,7 +3930,7 @@
    "eligibility": [
     "Kendall County residents with at least a 2.5 GPA."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -3941,7 +3941,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_cec8293c2c35fba4dfb79d062df3a273e5b93b76d5c1ab0f2b96b13dc58da87e"
   },
   {
@@ -3955,7 +3955,7 @@
    "eligibility": [
     "Business or education majors. East Aurora and Aurora Central Catholic graduates receive preference."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -3966,7 +3966,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_abf2e9d84fcdcf89f898eaec63a16f04daaa9d87758b0476b9d0bbf741603e02"
   },
   {
@@ -4005,7 +4005,7 @@
    "eligibility": [
     "Returning full-time business students who are U.S. citizens, have a 3.0 GPA and financial need, and plan a four-year transfer."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -4016,7 +4016,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_e7cb583f2bfdb0d1a4964f33b5fee32a5b2838a340ec40a8cf4d7aac2ca8689b"
   },
   {
@@ -4030,7 +4030,7 @@
    "eligibility": [
     "Nursing majors with financial need and at least a 2.5 GPA."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -4041,7 +4041,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_4a768a60b2e54bb9a26616035dd6cb1f35dd77598078c7630c375d2c0538449f"
   },
   {
@@ -4055,7 +4055,7 @@
    "eligibility": [
     "Career and technical education students supporting dependent children and demonstrating need."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -4066,7 +4066,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_898d0a669d1944601220f8b323d41c631a5e1b3ac10afab89c28f40c4550b476"
   },
   {
@@ -4080,7 +4080,7 @@
    "eligibility": [
     "English or communications majors."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -4091,7 +4091,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_dca1b5336e84634647e006e51dd8724bd6d9fb5e064a250f5bdcb59286d6e01f"
   },
   {
@@ -4200,7 +4200,7 @@
    "eligibility": [
     "Visual Art students in Visual and Performing Arts selected on artistic merit. Women over 30 and applicants with financial need are encouraged."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "renewal": {
@@ -4215,7 +4215,7 @@
    "awardMin": 1000,
    "awardMax": 1000,
    "award": "$1,000.00",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_bec3818074d81b12cc8ee99af7a24ef2ad9aaca96b68d8ece5bfe10b11ff2818"
   },
   {
@@ -4334,7 +4334,7 @@
    "eligibility": [
     "Fire science, EMT or paramedic, and law enforcement majors."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -4345,7 +4345,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_46b48bb761e461d86d66df76744e6e5982e802546040682a508090ba52212ff7"
   },
   {
@@ -4359,7 +4359,7 @@
    "eligibility": [
     "Returning criminal justice students living in the Waubonsee district with at least a 3.0 GPA."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -4370,7 +4370,7 @@
    "awardMax": 700,
    "award": "$700.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_78443aed59bcabe1e891aa9fa962c57a8a7e404dd3e33469bda1e8014352b049"
   },
   {
@@ -4384,7 +4384,7 @@
    "eligibility": [
     "Single mothers returning to Waubonsee with a GPA of 3.0 or higher."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -4395,7 +4395,7 @@
    "awardMax": 600,
    "award": "$600.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_d935fc8e920c4c58c34c0a39963149e80dcd8c6d73c3abe92e1cf111e8872281"
   },
   {
@@ -4459,7 +4459,7 @@
    "eligibility": [
     "Returning students planning full-time study and a four-year transfer with at least a 2.5 GPA and participation in student government, clubs or outside groups. Need and student leadership participation are preferred."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -4470,7 +4470,7 @@
    "awardMax": 500,
    "award": "$500.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_6a6f1d71f963ead52cb7097f44b6d8f42f2541b224085af2ba51cfe530d78efa"
   },
   {
@@ -4484,7 +4484,7 @@
    "eligibility": [
     "Students who identify as Hispanic or Latinx and have financial need."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -4495,7 +4495,7 @@
    "awardMax": 500,
    "award": "$500.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_33d6542f8ed178a8c0c332d990e6a5edf8bf69db2f5289da5087f3b0cf43ef34"
   },
   {
@@ -4509,7 +4509,7 @@
    "eligibility": [
     "Women of Latin American or African American descent living in Kendall County and pursuing education or STEM. Preference for a GPA of at least 2.0 and for 10 or more community service hours."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -4520,7 +4520,7 @@
    "awardMax": 500,
    "award": "$500.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_9c6920b736b96dd83ddd09d34da032e89851ae81fd1db481ca66dfb51f41ee47"
   },
   {
@@ -4534,7 +4534,7 @@
    "eligibility": [
     "Engineering or nursing majors planning a transfer to a four-year institution."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -4545,7 +4545,7 @@
    "awardMax": 500,
    "award": "$500.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_884c829ae548598c6bcaf279841c7dc866f5c5e9a26676d6cd9223bfbe304247"
   },
   {
@@ -4584,7 +4584,7 @@
    "eligibility": [
     "Local district high school seniors graduating or returning Waubonsee students with need and a GPA of at least 2.0. Preference for Black or African American students. Campus service is considered."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -4595,7 +4595,7 @@
    "awardMax": 250,
    "award": "$250.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_85281fa00c000f50e6c9f00ab3310da7ed715f02f709b5424d0ce555f133df3a"
   },
   {
@@ -5329,7 +5329,7 @@
    "eligibility": [
     "Education majors who plan to transfer to a four-year institution."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -5340,7 +5340,7 @@
    "awardMax": 2500,
    "award": "$2,500.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_8203c362b0faaaca6363da599ace0cf3466452e0694b24556c11a5752db806c4"
   },
   {
@@ -5404,7 +5404,7 @@
    "eligibility": [
     "Residents of the Waubonsee district."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -5415,7 +5415,7 @@
    "awardMax": 1925,
    "award": "$1,925.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_273690ad2be04669bab74befae77865eea33a7a781d2a114c06ea98ca2470013"
   },
   {
@@ -5429,7 +5429,7 @@
    "eligibility": [
     "Nursing students with a cumulative GPA of 3.4 or higher. Service and extracurricular involvement are considered."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -5440,7 +5440,7 @@
    "awardMax": 1900,
    "award": "$1,900.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_2454d077301a1466f69e722118dc5e8ed2be49554aa2d5d5ae8a8e09d660bacb"
   },
   {
@@ -6054,7 +6054,7 @@
    "eligibility": [
     "District residents in the transfer program pursuing a first degree with at least 12 credits and a 3.0 cumulative GPA or higher. Need is considered."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6064,7 +6064,7 @@
    "awardMin": 2000,
    "awardMax": 2000,
    "award": "$2,000",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_18e29ce02862bc00eb5932303d817b21a1ef6d1f2e793d35222cd6ab6e1dd5e3"
   },
   {
@@ -6793,7 +6793,7 @@
    "eligibility": [
     "Students with at least six credits and a minimum cumulative 2.0 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6804,7 +6804,7 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_5742dbe540dddcc3db1fbee84f41245afaea7921231e2a575ad2f195a1e80780"
   },
   {
@@ -6843,7 +6843,7 @@
    "eligibility": [
     "Business or finance students living in the district with at least 12 credits and a GPA of 2.75 or higher. Need is considered."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6854,7 +6854,7 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_e6d78d6d1cdfbc6004a58115898f715e5495c181f12c12cc13c2b55794f8bb7c"
   },
   {
@@ -6893,7 +6893,7 @@
    "eligibility": [
     "Nursing degree students with a minimum 3.0 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6904,7 +6904,7 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_7d97dbdebcbb00e50a5738a2d10b2cbcfac1bc7f9d14e009e073370db58aa688"
   },
   {
@@ -6918,7 +6918,7 @@
    "eligibility": [
     "In-district criminal justice or law enforcement students with at least 12 credits and a minimum 3.0 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6929,7 +6929,7 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_2e7902ce5f9c306191bd57c458a8b3d464e71a5758ee8df39d8d3318f7d0c24b"
   },
   {
@@ -6993,7 +6993,7 @@
    "eligibility": [
     "Graduating Holt High seniors in criminal justice or the Mid-Michigan Police Academy taking at least 12 credits with a cumulative GPA of 3.0 or higher. Need is considered."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7004,7 +7004,7 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_bd9926923b44308f549bf354f0dca42dc064328dfe34ef862bf63bc19f39733c"
   },
   {
@@ -7018,7 +7018,7 @@
    "eligibility": [
     "Manufacturing, engineering or health care students taking at least six credits with a minimum 2.5 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7029,7 +7029,7 @@
    "awardMax": 1500,
    "award": "$1,500",
    "group": "lansing-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_0b01934b12b0561ee3cd181d8ade9c4d269c75c32118c72c5699aa54a3dd71a5"
   },
   {
@@ -7092,7 +7092,7 @@
    "eligibility": [
     "Accounting students with six or more credits and a minimum GPA of 2.5. Need is considered."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7103,7 +7103,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_b334476e31a153c34a31bb7756c250f102996f11a52bd7dffcebd45b5f102b48"
   },
   {
@@ -7216,7 +7216,7 @@
    "eligibility": [
     "Business students taking six or more credits with at least a 2.5 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7227,7 +7227,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_ee3c0893f3ba0aac70eb846eada821cde201a7c23f0c35d92510c78737885a65"
   },
   {
@@ -7649,7 +7649,7 @@
    "eligibility": [
     "In-state nursing students with at least a 3.0 GPA. Hospice or end-of-life care interests preferred. Need is considered."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7659,7 +7659,7 @@
    "awardMin": 1000,
    "awardMax": 1000,
    "award": "$1,000",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_bdbbfea6d13227d72411db1246d47a291287a3ab8e4614ed0b05422bdeac491b"
   },
   {
@@ -7673,7 +7673,7 @@
    "eligibility": [
     "District residents studying accounting with at least 12 credits and a minimum cumulative GPA of 3.0. Preference for applicants from minority backgrounds."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7683,7 +7683,7 @@
    "awardMin": 1000,
    "awardMax": 1000,
    "award": "$1,000",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_849caa83aa4e91013e32f1d04c17fa3a928409b196889f90cef38d5816e16868"
   },
   {
@@ -7721,7 +7721,7 @@
    "eligibility": [
     "EMS, paramedic or Fire Academy students with six or more credits. Second semester or later except for fire students. A direct patient care program may qualify if no primary candidates do. Need is considered."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7732,7 +7732,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_560ae6dca9b9f98166e54662c0377e23327a159e3f290aa64020b6966cd6b6c9"
   },
   {
@@ -7771,7 +7771,7 @@
    "eligibility": [
     "Mason High graduates in business, criminal justice, law, political science or health and public service with at least 12 credits and a minimum 2.5 GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7782,7 +7782,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_71a7017089ffde79b03218332d5834e5c96c5c9606dc89b93754ac0df482e506"
   },
   {
@@ -7796,7 +7796,7 @@
    "eligibility": [
     "Full- or part-time international students with at least a 2.0 GPA. Other students studying international business may qualify if no international applicant is eligible. Need is considered."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7807,7 +7807,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_b784327588932bd2b5027dd66b39e5ccdb9b1c56f63323929b98a90785d0d661"
   },
   {
@@ -8895,7 +8895,7 @@
     "Entry-level applicants must have no primary registry exam pass, at least one semester of radiologic studies beyond prerequisites and a verified program GPA of 3.0 or higher by the deadline.",
     "Professional applicants need certification or a direct transition from initial training and must have applied to or be attending an accredited degree or certificate program."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -8912,7 +8912,7 @@
    "levels": [
     "ug"
    ],
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_d9736649764cfe8a2cadc40a5a5b11bde902b92a4d5eb64b78eed40cf07e8f33"
   },
   {
@@ -8929,7 +8929,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Professional applicants need certification or a direct transition from initial training and must have applied to or be attending an accredited degree or certificate program."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -8945,7 +8945,7 @@
    "levels": [
     "gr"
    ],
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_c470f603aacec8db0fe4d114326c9619b4dce6473af1d54f082412c2970bbff8"
   },
   {
@@ -8962,7 +8962,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Professional applicants need certification or a direct transition from initial training and must have applied to or be attending an accredited degree or certificate program."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -8975,7 +8975,7 @@
     "Résumé or CV",
     "Financial information"
    ],
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_53f4c3be253aa827686c0ae624b83f34187995db622492ffd24a207c9cd3215a"
   },
   {
@@ -8992,7 +8992,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Professional applicants need certification or a direct transition from initial training and must have applied to or be attending an accredited degree or certificate program."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -9005,7 +9005,7 @@
     "Résumé or CV",
     "Financial information"
    ],
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_e5aa810ce36f0d5c79625cc31458f60e5ccacf435fbf76a1eb88ffb58c2cf9d7"
   },
   {
@@ -9022,7 +9022,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Professional applicants need certification or a direct transition from initial training and must have applied to or be attending an accredited degree or certificate program."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -9035,7 +9035,7 @@
     "Résumé or CV",
     "Financial information"
    ],
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_490ad0d3984e8cb4dd0e95e23e9f33d62bc2b66924e2676ef81c96b838765dfa"
   },
   {
@@ -9052,7 +9052,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Entry-level applicants must have no primary registry exam pass, at least one semester of radiologic studies beyond prerequisites and a verified program GPA of 3.0 or higher by the deadline."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -9066,7 +9066,7 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_536b0efadb2698b86b10f06dc78056483d60df12d808216d67a3822c7a339894"
   },
   {
@@ -9083,7 +9083,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Entry-level applicants must have no primary registry exam pass, at least one semester of radiologic studies beyond prerequisites and a verified program GPA of 3.0 or higher by the deadline."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -9097,7 +9097,7 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_6a1f139f36ae99e80a3e658034adf52e750275423a6d63347db6072a45b1cd9c"
   },
   {
@@ -9114,7 +9114,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Professional applicants need certification or a direct transition from initial training and must have applied to or be attending an accredited degree or certificate program."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -9127,7 +9127,7 @@
     "Résumé or CV",
     "Financial information"
    ],
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_070c1bcf580dd8923ff9a7cf63a800919232d8fbb58789d2ea60894037e2feb9"
   },
   {
@@ -9144,7 +9144,7 @@
     "ASRT and Foundation board members, ASRT staff and their immediate families are excluded.",
     "Professional applicants need certification or a direct transition from initial training and must have applied to or be attending an accredited degree or certificate program."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -9157,7 +9157,7 @@
     "Résumé or CV",
     "Financial information"
    ],
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_0424969487bf26fc30c94847c11f29706c19f61db3896cc4d9c9ed557856338d"
   },
   {
@@ -9175,7 +9175,7 @@
     "Entry-level applicants must have no primary registry exam pass, at least one semester of radiologic studies beyond prerequisites and a verified program GPA of 3.0 or higher by the deadline.",
     "Professional applicants need certification or a direct transition from initial training and must have applied to or be attending an accredited degree or certificate program."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -9189,7 +9189,7 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_febf62bb99d8a56cd2433733111b167305b562219b257998b25a054255d771e5"
   },
   {
@@ -9207,7 +9207,7 @@
     "Entry-level applicants must have no primary registry exam pass, at least one semester of radiologic studies beyond prerequisites and a verified program GPA of 3.0 or higher by the deadline.",
     "Professional applicants need certification or a direct transition from initial training and must have applied to or be attending an accredited degree or certificate program."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -9221,7 +9221,7 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_a91606a6ab0c3f1567ab5490ed87d16e560e4aa9345692198a26b8f775bf966e"
   },
   {
@@ -9239,7 +9239,7 @@
     "Entry-level applicants must have no primary registry exam pass, at least one semester of radiologic studies beyond prerequisites and a verified program GPA of 3.0 or higher by the deadline.",
     "Professional applicants need certification or a direct transition from initial training and must have applied to or be attending an accredited degree or certificate program."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "awardKind": "fixed",
@@ -9253,7 +9253,7 @@
     "Financial information",
     "GPA verifier contact for entry-level applicants"
    ],
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_9b27dfb993bec70a18e4df0583b22e045f88747af0fa5a3108e18f116bbc24ac"
   },
   {
@@ -9331,7 +9331,7 @@
    "sourceUrl": "https://www.thedream.us/scholarships/opportunity-scholarship/",
    "portalUrl": "https://dream.applyists.net/dreamopportunity",
    "deadline": "2027-01-31",
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -9355,7 +9355,7 @@
     "text": "Renew each summer for up to four years while meeting the full-time enrollment and other requirements."
    },
    "deadlineAt": "2027-02-01T07:59:00Z",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_8c95f8badb45adadbdee1a4b516915bf9b6f3e4a6ecd856143ac34ad14b826dc"
   },
   {
@@ -10436,7 +10436,7 @@
    "title": "Lawrence S. and Mabel Cooke Scholarship",
    "sponsor": "National Eagle Scout Association",
    "deadline": "2027-02-01",
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://nesa.org/scholarships/",
    "eligibility": [
@@ -10474,7 +10474,7 @@
    "deadlineTimeZone": "America/Chicago",
    "deadlineTime": "11:59 p.m. CST",
    "deadlineAt": "2027-02-02T05:59:00Z",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_94dbf428c65b6e7a1b40532f990fd6d5d09e062445ef13283e5ecea3aea91031"
   },
   {
@@ -10482,7 +10482,7 @@
    "title": "Hansen & Mary Hall Scholarship",
    "sponsor": "National Eagle Scout Association",
    "deadline": "2027-02-01",
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://nesa.org/scholarships/",
    "eligibility": [
@@ -10505,7 +10505,7 @@
    "deadlineTimeZone": "America/Chicago",
    "deadlineTime": "11:59 p.m. CST",
    "deadlineAt": "2027-02-02T05:59:00Z",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_4c44914afe10f11ec40126d538918ef9923af44492acf0c3f0e5ef9d5364ef2d"
   },
   {
@@ -10513,7 +10513,7 @@
    "title": "National Eagle Scout Association Scholarship Endowment",
    "sponsor": "National Eagle Scout Association",
    "deadline": "2027-02-01",
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://nesa.org/scholarships/",
    "eligibility": [
@@ -10536,7 +10536,7 @@
    "deadlineTimeZone": "America/Chicago",
    "deadlineTime": "11:59 p.m. CST",
    "deadlineAt": "2027-02-02T05:59:00Z",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_d8b15e07a69cf4a995247fc78f06a35ba2beff24e064e9b30e807a4203a97647"
   },
   {
@@ -10544,7 +10544,7 @@
    "title": "Tappan Scholarship",
    "sponsor": "National Eagle Scout Association",
    "deadline": "2027-02-01",
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://nesa.org/scholarships/",
    "eligibility": [
@@ -10567,7 +10567,7 @@
    "deadlineTimeZone": "America/Chicago",
    "deadlineTime": "11:59 p.m. CST",
    "deadlineAt": "2027-02-02T05:59:00Z",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_0b610c624b06928486d152ae090eaa6dc78026399fe5186caa0d0e35f8606c81"
   },
   {
@@ -10575,7 +10575,7 @@
    "title": "Ross Hutchinson NESA Scholarship",
    "sponsor": "National Eagle Scout Association",
    "deadline": "2027-02-01",
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://nesa.org/scholarships/",
    "eligibility": [
@@ -10598,7 +10598,7 @@
    "deadlineTimeZone": "America/Chicago",
    "deadlineTime": "11:59 p.m. CST",
    "deadlineAt": "2027-02-02T05:59:00Z",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_811748cd2682a943e903fdba6db0eb7874b12694e0656e4d2742199dbb6b7cca"
   },
   {
@@ -10606,7 +10606,7 @@
    "title": "2027 Society of Women Engineers Collegiate/Graduate Scholars Application",
    "sponsor": "Society of Women Engineers",
    "sourceUrl": "https://apply.mykaleidoscope.com/program/SWECollegiateApp27",
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "deadline": "2027-02-01",
    "dateAdded": "2026-12-18",
    "eligibility": [
@@ -10630,7 +10630,7 @@
     "Transcript in English from the most recent institution"
    ],
    "deadlineAt": "2027-02-01T23:00:00Z",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_b73ae049bcdee5c4315166eb8debbb7ce2b6efca0dd873d56dbf384ad342f78e"
   },
   {
@@ -10677,7 +10677,7 @@
     "New and continuing Macomb Community College students enrolled in Global Supply Chain Management. Maintain a GPA of at least 2.5 and take at least six credits each semester of the award.",
     "For winter 2027, check that funds remain before applying."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-17",
    "sensitive": false,
    "portalLogin": true,
@@ -10691,7 +10691,7 @@
     "kind": "conditional",
     "text": "Reapply each year. Renewal depends on continued eligibility and available funding."
    },
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_c6ffb43317d061e3c8d82f0df059df0caab7eb0a9c674085786ab076ee56bebc"
   },
   {
@@ -11011,7 +11011,7 @@
    "deadline": "2027-01-15",
    "portalUrl": "https://form.jotform.com/262585561312154",
    "sourceUrl": "https://www.pollinator.org/gca-fellowship",
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-19",
    "region": "US",
    "where": "United States",
@@ -11037,7 +11037,7 @@
    "essay": {
     "kind": "statement"
    },
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_e6d27a7c156cf7e40cc7b38b413945ade804256f17c11da4439a019f93c11a8b"
   },
   {
@@ -11344,7 +11344,7 @@
    "deadlineTimeZone": "America/New_York",
    "portalUrl": "https://tdc.org/scholarship/application/",
    "sourceUrl": "https://tdc.org/scholarship/",
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-21",
    "levels": [
     "ug"
@@ -11372,7 +11372,7 @@
     "note": "Submit work in typography, lettering or type design. The form also asks for written responses."
    },
    "deadlineAt": "2027-02-13T04:59:00Z",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_68ea2af104f5bfcb72c67d801ce4eb2ae524fa30850cd9ef2f7e7eaae268d092"
   },
   {
@@ -11388,7 +11388,7 @@
    "deadlineTimeZone": "America/New_York",
    "portalUrl": "https://tdc.org/scholarship/application/",
    "sourceUrl": "https://tdc.org/scholarship/",
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-21",
    "levels": [
     "cc",
@@ -11418,7 +11418,7 @@
     "note": "Submit work in typography, lettering or type design. The form also asks for written responses."
    },
    "deadlineAt": "2027-02-13T04:59:00Z",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_4d12c34ffb0aca1654d0fbdd0fc9813735e51e526b365c9424ab39db1b605d2a"
   },
   {
@@ -11434,7 +11434,7 @@
    "deadlineTimeZone": "America/New_York",
    "portalUrl": "https://tdc.org/scholarship/application/",
    "sourceUrl": "https://tdc.org/scholarship/",
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-21",
    "levels": [
     "ug"
@@ -11462,7 +11462,7 @@
     "note": "Submit work in typography, lettering or type design. The form also asks for written responses."
    },
    "deadlineAt": "2027-02-13T04:59:00Z",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_834534f603efe5cda3508a3b20ca744dbfc5da42431bbb7e016fbd0c5a6c4918"
   },
   {
@@ -11478,7 +11478,7 @@
    "deadlineTimeZone": "America/New_York",
    "portalUrl": "https://press.secure-platform.com/site/solicitations/102006/home",
    "sourceUrl": "https://www.pressclubinstitute.org/national-press-club-scholarship-opportunities/",
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-21",
    "levels": [
     "hs"
@@ -11511,7 +11511,7 @@
     "text": "Renewable for up to three additional years, with a total limit of $20,000."
    },
    "deadlineAt": "2027-03-16T03:59:00Z",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_9b621bd28e8bd2a034ad6766b4e8ddad250a67e40a4aa34289c2b269faa2ecbe"
   },
   {
@@ -11527,7 +11527,7 @@
    "deadlineTimeZone": "America/New_York",
    "portalUrl": "https://press.secure-platform.com/site/solicitations/102006/home",
    "sourceUrl": "https://www.pressclubinstitute.org/national-press-club-scholarship-opportunities/",
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-21",
    "levels": [
     "hs"
@@ -11559,7 +11559,7 @@
     "text": "One award payment."
    },
    "deadlineAt": "2027-03-16T03:59:00Z",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_644315cacbc619131e89c1e8977ad12829c98211e9d4e79d2d469cf9dc2e787a"
   },
   {
@@ -11575,7 +11575,7 @@
    "deadlineTimeZone": "America/New_York",
    "portalUrl": "https://press.secure-platform.com/site/solicitations/102006/home",
    "sourceUrl": "https://www.pressclubinstitute.org/national-press-club-scholarship-opportunities/",
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-21",
    "levels": [
     "hs",
@@ -11612,7 +11612,7 @@
    },
    "levelText": "Broadcast journalism degree applicants and students",
    "deadlineAt": "2027-03-16T03:59:00Z",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_9dd742b14624e84d27b0c51582714e7c396c8570509bd08af81e2e120f34a53a"
   },
   {
@@ -11625,7 +11625,7 @@
    "deadlineTimeZone": "America/New_York",
    "portalUrl": "https://press.secure-platform.com/site/solicitations/102006/home",
    "sourceUrl": "https://www.pressclubinstitute.org/national-press-club-scholarship-opportunities/",
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-21",
    "levels": [
     "ug"
@@ -11655,7 +11655,7 @@
    "awardKind": "varies",
    "term": "Summer housing plus $1,000 each month during the internship, usually for four months. The estimate includes housing.",
    "deadlineAt": "2027-03-16T03:59:00Z",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_8c568154eedee166cc90f3c5f70018ef02f870266c730185626b81953894ca3b"
   },
   {
@@ -11671,7 +11671,7 @@
    "deadlineTimeZone": "America/New_York",
    "portalUrl": "https://press.secure-platform.com/site/solicitations/102006/home",
    "sourceUrl": "https://www.pressclubinstitute.org/national-press-club-scholarship-opportunities/",
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-21",
    "levels": [
     "ug"
@@ -11703,7 +11703,7 @@
     "text": "One award payment."
    },
    "deadlineAt": "2027-03-16T03:59:00Z",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_9952ec25ad55dc427cd1926450264d79558689dedb18e6c37dae137d7a7a3fc9"
   },
   {
@@ -11719,7 +11719,7 @@
    "deadlineTimeZone": "America/New_York",
    "portalUrl": "https://press.secure-platform.com/site/solicitations/102006/home",
    "sourceUrl": "https://www.pressclubinstitute.org/national-press-club-scholarship-opportunities/",
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-21",
    "levels": [
     "gr"
@@ -11751,7 +11751,7 @@
    },
    "term": "One-time stipend toward tuition.",
    "deadlineAt": "2027-03-16T03:59:00Z",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_1a41fb8d4a3fa81edc9ad12b8bd5cf3adb3bb0a818ed0f8ff8c429cb36d69d51"
   },
   {
@@ -12085,7 +12085,7 @@
     "Show a commitment to helping others. Stay in good academic standing with a cumulative GPA of at least 2.00.",
     "The form says the winner must provide a Social Security number for tax reporting before payment. It also allows the firm to publish the winning essay."
    ],
-   "checkedAt": "2026-12-26T06:33:01Z",
+   "checkedAt": "2026-12-29T06:35:07Z",
    "dateAdded": "2026-12-24",
    "region": "US",
    "where": "United States",
@@ -12112,7 +12112,7 @@
     "One essay of up to 1,000 words"
    ],
    "deadlineAt": "2027-02-28T04:59:00Z",
-   "expiresAt": "2027-01-03T06:33:01Z",
+   "expiresAt": "2027-01-06T06:35:07Z",
    "imageKey": "cover_c8808a2f60058b1ae4ea1b4d92a2b525c611a4872cc67aa529fe54f329b5febd"
   },
   {
