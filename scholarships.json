@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 1798557417,
- "generatedAt": "2026-12-29T15:16:57Z",
+ "revision": 1798612533,
+ "generatedAt": "2026-12-30T06:35:33Z",
  "config": {
   "adsOn": false,
   "adFirst": 3,
@@ -447,8 +447,8 @@
    "portalUrl": "https://dar.academicworks.com/",
    "portalLogin": true,
    "sourceUrl": "https://dar.academicworks.com/opportunities/1205",
-   "checkedAt": "2026-12-27T06:32:55Z",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "dateAdded": "2026-12-17",
    "sensitive": true
   },
@@ -514,8 +514,8 @@
    "portalUrl": "https://dar.academicworks.com/",
    "portalLogin": true,
    "sourceUrl": "https://dar.academicworks.com/opportunities/1230",
-   "checkedAt": "2026-12-27T06:32:55Z",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "dateAdded": "2026-12-17",
    "sensitive": true
   },
@@ -1060,7 +1060,7 @@
     "American Indian students with documented tribal affiliation, financial need and a 3.25 GPA. Includes vocational programs.",
     "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -1084,7 +1084,7 @@
     "text": "One-time award."
    },
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_ed72ed376c928b276dc5421919ade4846342b28588cd3722c2fe6c0e270ad0c7"
   },
   {
@@ -1168,7 +1168,7 @@
     "Nursing students with financial need. Include acceptance or enrollment records.",
     "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -1187,7 +1187,7 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_fe4bdf8f9e67344c4dc253c2a5dbff58d6bcd323e1c8c56946c23d24c631404e"
   },
   {
@@ -1249,7 +1249,7 @@
     "Undergraduate or graduate music students with at least a 3.0 GPA and a personal statement about service.",
     "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -1272,7 +1272,7 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_cb7c24bc2afe5d2dfea017ab986f7adb57b0c46617cd251ef5fb853087cbd85d"
   },
   {
@@ -1292,7 +1292,7 @@
     "Students with financial need in eligible therapy programs, including physical or occupational therapy.",
     "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -1311,7 +1311,7 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_56f630de4a3d1afcb35d28f4b2e1605b3cbdc26fbbaee1b0bdc66abee90e603b"
   },
   {
@@ -1331,7 +1331,7 @@
     "Business-related majors or graduating seniors planning an eligible major. Minimum 3.25 unweighted GPA and 40 documented service hours in the prior 12 months.",
     "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -1353,7 +1353,7 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_b9daf1165173791c703ccb75e951e073f4cd1017583b44ef4a7c5c7d8c118a4c"
   },
   {
@@ -1373,7 +1373,7 @@
     "Tennessee high school graduates entering college. Minimum 3.25 unweighted GPA and 40 documented volunteer hours in the prior 12 months.",
     "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -1394,7 +1394,7 @@
     "text": "One-time award."
    },
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_b3cc821af2990e070dfdff32da6cbfc02b729f5237c62275ce234de456afd10d"
   },
   {
@@ -1414,7 +1414,7 @@
     "Seniors planning at least 24 undergraduate credits in American history or American government.",
     "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -1436,7 +1436,7 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_a83fc8bab4c17b0219f332a4e6813791ea3c031e383e3a032f5e7fbe2432eb26"
   },
   {
@@ -1456,7 +1456,7 @@
     "Students admitted to or pursuing an MD or DO degree. Pre-med is excluded.",
     "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -1478,7 +1478,7 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_e9f6b133c34fe862fda8507e8d3a7e6464d023062d680e2fc3bacb6cdf69aa4c"
   },
   {
@@ -1498,7 +1498,7 @@
     "U.S. citizenship and attendance or planned study at an accredited U.S. college or university.",
     "At least a college sophomore."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -1517,7 +1517,7 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_685e251b1db0a5b10c8f8edf014e7e5418c98580741ce0c4741a8a5c9a7df371"
   },
   {
@@ -1576,7 +1576,7 @@
     "College juniors or seniors majoring in government, political science, history or economics.",
     "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -1595,7 +1595,7 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_2c00d21e6d59021f0f3bf0a0b73f8a5b566a0e196214eb98a57f3f0d81103a3b"
   },
   {
@@ -1612,7 +1612,7 @@
     "Full-time American Indian undergraduates at two- or four-year schools. Tribal documentation required.",
     "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -1634,7 +1634,7 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_9a984354e89935b2084871c5d2384d0e4ea57cac2833784b8b772cdad4f3f7ee"
   },
   {
@@ -1654,7 +1654,7 @@
     "Future MDs or DOs and graduate students in psychiatric nursing.",
     "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -1676,7 +1676,7 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_b64bea3eabed6bd0797057a3cea157a373d7a524d153f0274a1d9fe8822a51ab"
   },
   {
@@ -1735,7 +1735,7 @@
     "Children and stepchildren of current dues-paying DAR members. Membership number required.",
     "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -1754,7 +1754,7 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_c93767e5d13acc8222831990e0b59b2f744fbfc12fb484081ea4cabe9d7099bb"
   },
   {
@@ -1774,7 +1774,7 @@
     "Admitted or enrolled nursing students who meet DAR membership, descent or eligibility requirements.",
     "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -1793,7 +1793,7 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_cc80a11aa3847e23277097b34d79103e7d6a8932b458f83123e2fa368d2c8c38"
   },
   {
@@ -1851,7 +1851,7 @@
     "Third-year undergraduates or graduate students with a 3.0 GPA. The preferred field rotates by year.",
     "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -1874,7 +1874,7 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_80d11992d7e43d0a65beee60a4d5f06e35e2aad30def775a7288411f3b626a02"
   },
   {
@@ -1932,7 +1932,7 @@
     "Music students concentrating on voice or piano.",
     "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -1951,7 +1951,7 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_aa2e372a487258ada06fb3383751ba280971433a5612e49047b8a1f74c7444dd"
   },
   {
@@ -1971,7 +1971,7 @@
     "Graduating high school students entering American Studies with a 4.0 GPA or equivalent.",
     "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -1993,7 +1993,7 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_1d5affc39c664dba48f435bddb5a57c5986509617c31403089cfdf60f90ce724"
   },
   {
@@ -2083,7 +2083,7 @@
     "Graduating seniors planning college history studies with a GPA of at least 3.25.",
     "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -2105,7 +2105,7 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_235a398000ce5641aa63f451b84c63e45a0b96954af88e2802818cb50e0787f3"
   },
   {
@@ -2156,7 +2156,7 @@
     "Full-time chemistry graduate students with a 3.25 GPA or above.",
     "U.S. citizenship and attendance or planned study at an accredited U.S. college or university."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-17",
    "sensitive": true,
    "portalLogin": true,
@@ -2178,7 +2178,7 @@
    },
    "region": "US",
    "deadlineAt": "2027-02-01T09:59:00Z",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_75e0d18d7873d9da970029384d3635e5e7e2a36036d29f4f376b9ba632543efc"
   },
   {
@@ -5544,7 +5544,7 @@
    "eligibility": [
     "Students who can show financial need and a GPA of 3.0 or higher."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5555,7 +5555,7 @@
    "awardMax": 1500,
    "award": "$1,500.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_371f254e9ac59eb0475f15e2f04769e5e2c8de732f3910158c6a37026f7050d5"
   },
   {
@@ -5594,7 +5594,7 @@
    "eligibility": [
     "Graduates of Oswego High School or Oswego East High School."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -5605,7 +5605,7 @@
    "awardMax": 1500,
    "award": "$1,500.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_a59ddb408c3ae37cfc00aa20a8d9ca7cfa0c942e80e60beb79e80b2341a2a1d0"
   },
   {
@@ -5619,7 +5619,7 @@
    "eligibility": [
     "Yorkville, Illinois residents who graduated from a public or private school in the Yorkville district area or were homeschooled within city limits. Minimum 2.5 GPA and demonstrated need. Service is considered."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5630,7 +5630,7 @@
    "awardMax": 1500,
    "award": "$1,500.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_4f3201cdfec133b77ad836de1338b2667b49fb8a2101c47d31eaf40234eec6b0"
   },
   {
@@ -5644,7 +5644,7 @@
    "eligibility": [
     "Returning nursing majors. Veterans and children of veterans receive preference with DD214 documentation."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5655,7 +5655,7 @@
    "awardMax": 1375,
    "award": "$1,375.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_f37b1c19c5a5e573b58705ec0be11a47d83a51ec67d6aadd6721511a4bf1e4d2"
   },
   {
@@ -5669,7 +5669,7 @@
    "eligibility": [
     "Returning elementary education majors planning a transfer to a four-year institution."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -5680,7 +5680,7 @@
    "awardMax": 1350,
    "award": "$1,350.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_7948d048295cb5fc9cf4d6034f2705d99eddfefd7494797d9f4423b8cf0a517c"
   },
   {
@@ -5694,7 +5694,7 @@
    "eligibility": [
     "New Waubonsee students with financial need."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -5705,7 +5705,7 @@
    "awardMax": 1350,
    "award": "$1,350.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_9ac36ffa40417f5e84db06e7eba47ce5ae93a73c3f8381392f9119db28280715"
   },
   {
@@ -5719,7 +5719,7 @@
    "eligibility": [
     "Returning science or technology majors pursuing a transfer degree with a GPA of at least 3.0."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -5730,7 +5730,7 @@
    "awardMax": 1350,
    "award": "$1,350.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_dc25237c5624293545edde44972286a8725bd8252ae12fa55fcf24329304608c"
   },
   {
@@ -6043,7 +6043,7 @@
    "eligibility": [
     "New students graduating from Kaneland High School with a minimum 3.25 GPA."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6055,7 +6055,7 @@
    "awardMax": 1350,
    "award": "$1,350.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_2b70eca5bcad01781c31128948c6e72198cec50d9e4fe27b88f255a05977359a"
   },
   {
@@ -6069,7 +6069,7 @@
    "eligibility": [
     "U.S. citizens with a GPA of at least 2.0 majoring in political science, history or mass communications or aiming for a career in politics or manufacturing. Civic involvement preferred."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6079,7 +6079,7 @@
    "awardMin": 1350,
    "awardMax": 1350,
    "award": "$1,350.00",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_da5dc15d48b8e4da9ec31f4cea673442f7466ac67bd23d5a4cd7bc68d11eaa6d"
   },
   {
@@ -6093,7 +6093,7 @@
    "eligibility": [
     "Returning students with a GPA of at least 3.5 taking or having completed upper-level math at Waubonsee."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6104,7 +6104,7 @@
    "awardMax": 1350,
    "award": "$1,350.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_600670b027f215bf8d804a84129540d493dcbdfaa20f68d3a10d33a330f2f7df"
   },
   {
@@ -6168,7 +6168,7 @@
    "eligibility": [
     "Students with financial need. Participation in Waubonsee sports or other activities is considered."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6179,7 +6179,7 @@
    "awardMax": 1200,
    "award": "$1,200.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_be37c8979d9ed7832ea7cabb354d2deed904db74671996dcdc80aa364a91f807"
   },
   {
@@ -6193,7 +6193,7 @@
    "eligibility": [
     "Illinois residents studying STEM or manufacturing with at least a 2.5 GPA and experience overcoming obstacles. HFR Precision Machining employees preferred."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6204,7 +6204,7 @@
    "awardMax": 1150,
    "award": "$1,150.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_a6cea6613071d35c59093c38a6f8974c8ca5b2db7b48c6c0c7631facfa5b5324"
   },
   {
@@ -6268,7 +6268,7 @@
    "eligibility": [
     "Returning full-time men under 21 from the district who recently graduated from Hinckley-Big Rock High School and have a 3.0 GPA."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6279,7 +6279,7 @@
    "awardMax": 1100,
    "award": "$1,100.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_7a79615909b27e129442483a07d7ac774a5b47e2580e39d8d603b40fc3c7dd76"
   },
   {
@@ -6293,7 +6293,7 @@
    "eligibility": [
     "Students in CNA, patient care technician, human services or nursing programs with at least a 2.0 GPA."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6309,7 +6309,7 @@
     "maxWords": 500,
     "prompt": "Explain the importance of patient-centered care, particularly for older adults or people needing long-term care."
    },
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_0f0780ba069c00dc149300a8379e8b164dbcc624d6812760af8fb1534d917d5d"
   },
   {
@@ -6323,7 +6323,7 @@
    "eligibility": [
     "Students with physical disabilities and a GPA of 3.0 or higher. Preference for Aurora, Illinois residents."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6334,7 +6334,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_e0377fa04a647947d76a11c3434f925b0c2ce243a5323525b084ebb12be620c7"
   },
   {
@@ -6348,7 +6348,7 @@
    "eligibility": [
     "District residents accepted to Waubonsee nursing with financial need and community involvement."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6359,7 +6359,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_ce5104e5f398d46b4caa2af9f26616b6b710799370925815c86b1ccd58ad9103"
   },
   {
@@ -6398,7 +6398,7 @@
    "eligibility": [
     "Cybersecurity or accounting majors. Residents of Sandwich or Yorkville receive preference."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6414,7 +6414,7 @@
     "maxWords": 750,
     "prompt": "Discuss a difficult decision or problem, how you handled it and what it shows about your skills, ethics and future plans."
    },
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_776488225802b439b54b0a67396a30b825cca73585b961e716f67825073ca7af"
   },
   {
@@ -6428,7 +6428,7 @@
    "eligibility": [
     "Oswego residents studying business or entrepreneurship."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -6439,7 +6439,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_8673eb940d84cd84a5162a870bb5b4e4bd7e421c441e0c3b7116a543cb2b2e97"
   },
   {
@@ -6453,7 +6453,7 @@
    "eligibility": [
     "Women over 25 seeking a career change or a degree to enter the workforce."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -6464,7 +6464,7 @@
    "awardMax": 1000,
    "award": "$1,000.00",
    "group": "waub-general",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_e3644a2fb11b8c5db701e837a9120fd617baca3dd9c3d059bd2b529dfbae5bf7"
   },
   {
@@ -7786,7 +7786,7 @@
    "eligibility": [
     "Students taking six or more credits with a GPA of at least 2.0. Need is considered."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7797,7 +7797,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_dd13075f401df22c77d60b34ac6cd3e5c32b0eed799b317900b6324d34c67a09"
   },
   {
@@ -7811,7 +7811,7 @@
    "eligibility": [
     "Kinesiology or Professional Fitness Leader students with at least six credits, a GPA of at least 2.5 and a PFKN 170 grade of 2.5 or better. Need is considered."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7822,7 +7822,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_8a44b2aa9d4cd33886638034a74f6fde8f742d6854a791ddb5ab6aef4851dd3a"
   },
   {
@@ -7861,7 +7861,7 @@
    "eligibility": [
     "Marketing or sales students with at least six credits per semester and a GPA of 2.0 or higher. Need is considered."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7872,7 +7872,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_515feb2afc1f302e30fee9464da284b05e6d560e516b4679deb7c10103b8d402"
   },
   {
@@ -7886,7 +7886,7 @@
    "eligibility": [
     "District residents in engineering pursuing a first degree with six or more credits and a GPA of at least 3.0."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -7897,7 +7897,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_a802a43efd3e123546967f5a9f39c4e9e99061bec55cd8038963366673504cfc"
   },
   {
@@ -7911,7 +7911,7 @@
    "eligibility": [
     "Full- or part-time sociology students with a GPA of at least 3.5. Need is considered."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7922,7 +7922,7 @@
    "awardMax": 1000,
    "award": "$1,000",
    "group": "lansing-general",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_70d4898e80db28bc0a7a6472702229f27630fc7f2f1b4c76ba7db2b75f41fd09"
   },
   {
@@ -7961,7 +7961,7 @@
    "eligibility": [
     "District residents in art, dance, music or theater with at least six credits and a minimum 2.0 cumulative GPA. Need is considered."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -7972,7 +7972,7 @@
    "awardMax": 500,
    "award": "$500",
    "group": "lansing-general",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_9a3ce57e1ff253c2f05f2f71edb92741be69cadaf19a9bf435dbc9f2b0663ce2"
   },
   {
@@ -8086,7 +8086,7 @@
    "eligibility": [
     "District residents studying business with at least six credits, a 3.0 GPA and at least a year of high achievement. Need is considered."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -8097,7 +8097,7 @@
    "awardMax": 500,
    "award": "$500",
    "group": "lansing-general",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_7a380acf8f97bacfb7705fe20146b56623ada90ca8d2654d85aaf7ff5ad84184"
   },
   {
@@ -8185,7 +8185,7 @@
    "eligibility": [
     "Full- or part-time students in sciences, health services, performing arts or electrical technology with a 2.5 GPA. Any residency status. Need is considered."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -8196,7 +8196,7 @@
    "awardKind": "range",
    "awardMin": 2000,
    "awardMax": 5000,
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_b3381a26805f7f487da43c012a17d46d6f4eb2c709e6de94917d01b2efdf8f1e"
   },
   {
@@ -8210,7 +8210,7 @@
    "eligibility": [
     "Graduating high school seniors living in the district with career plans in communications or telecommunications. Study communications, computer science or digital media with at least 12 credits and a cumulative GPA of at least 2.6. Need is considered."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -8222,7 +8222,7 @@
    "awardKind": "range",
    "awardMin": 2000,
    "awardMax": 4500,
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_a68874bbc62aa7b1b41dd6c10004ed851698e2625b1c264f253e21d2debadf37"
   },
   {
@@ -8236,7 +8236,7 @@
    "eligibility": [
     "District residents studying education, health services, science, business, communication or engineering with at least 12 credits and a minimum GPA of 2.5. Need is considered."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": true,
    "levels": [
@@ -8247,7 +8247,7 @@
    "awardKind": "range",
    "awardMin": 2000,
    "awardMax": 4000,
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_0a5e1376771d0f0ac0d85b313d4501ae39d7f8b4cd81a5142d253968ccfbcba7"
   },
   {
@@ -8311,7 +8311,7 @@
    "eligibility": [
     "Business students with six or more credits and a minimum GPA of 2.0. Marketing preferred. Student Marketing Association involvement is encouraged."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sensitive": false,
    "levels": [
@@ -8322,7 +8322,7 @@
    "awardKind": "range",
    "awardMin": 1500,
    "awardMax": 3500,
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_932515053092908f0d8531bd79f50142f1801c7f632dd826c61934fe4b6bede2"
   },
   {
@@ -9366,7 +9366,7 @@
    "title": "David H. Clift Scholarship",
    "sponsor": "American Library Association",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.ala.org/scholarships/david-h-clift-scholarship",
    "eligibility": [
@@ -9395,7 +9395,7 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_5cb5cc2ccc42a9ac2fa7e7d692c8e03f28e5fcdbcecd8853c803af9c6f24f507"
   },
   {
@@ -9403,7 +9403,7 @@
    "title": "Tom and Roberta Drewes Scholarship",
    "sponsor": "American Library Association",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.ala.org/scholarships/tom-and-roberta-drewes-scholarship",
    "eligibility": [
@@ -9433,7 +9433,7 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_451c75ab2c4d28650291a260980f15fdf965df68e584c34fceee7234f40cdd95"
   },
   {
@@ -9441,7 +9441,7 @@
    "title": "Mary V. Gaver Scholarship",
    "sponsor": "American Library Association",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.ala.org/scholarships/mary-v-gaver-scholarship",
    "eligibility": [
@@ -9471,7 +9471,7 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_6b7f39a2aca58887bce73c955cda703563abca8f658a7c80a1ae3b85b26f9a55"
   },
   {
@@ -9479,7 +9479,7 @@
    "title": "Miriam L. Hornback Scholarship",
    "sponsor": "American Library Association",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.ala.org/scholarships/miriam-l-hornback-scholarship",
    "eligibility": [
@@ -9509,7 +9509,7 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_173c9de335770599d7f12d6592bd053ae18b3925137a5d919fc626c3b7a839b5"
   },
   {
@@ -9517,7 +9517,7 @@
    "title": "Christopher Hoy Scholarship",
    "sponsor": "American Library Association",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.ala.org/scholarships/christopher-hoy-scholarship",
    "eligibility": [
@@ -9546,7 +9546,7 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_6d84515b79207ccac7ea624cc1c8c4005c3e7ed496694f9be59e56d3535458c2"
   },
   {
@@ -9554,7 +9554,7 @@
    "title": "Tony B. Leisner Scholarship",
    "sponsor": "American Library Association",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.ala.org/scholarships/tony-b-leisner-scholarship",
    "eligibility": [
@@ -9584,7 +9584,7 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_887cda7119c34826ca570d64fb70b7ed96a97d557aae9dc9eb88df156cfa910e"
   },
   {
@@ -9592,7 +9592,7 @@
    "title": "Peter Lyman Memorial/SAGE Scholarship in New Media",
    "sponsor": "American Library Association",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.ala.org/scholarships/peter-lyman-memorialsage-scholarship-new-media",
    "eligibility": [
@@ -9618,7 +9618,7 @@
     "Three professional references",
     "Sealed official transcripts by mail, received by March 1"
    ],
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_e99cc1044b45a506d59cb2d4013c5eb87f469426e1b77bc98eda23ea671a17b4"
   },
   {
@@ -9626,7 +9626,7 @@
    "title": "ALA Century Scholarship",
    "sponsor": "American Library Association",
    "deadline": "2027-03-01",
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://www.ala.org/scholarships/ala-century-scholarship",
    "eligibility": [
@@ -9656,7 +9656,7 @@
     "Sealed official transcripts by mail, received by March 1",
     "Medical documentation of disability and required services"
    ],
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_faad09dd45be92e01411b6072de7886fe3e39f3ddcc15c379fd793403ba5a48b"
   },
   {
@@ -9777,7 +9777,7 @@
    "title": "Yann Weymouth Graduate Scholarship",
    "sponsor": "Architects Foundation",
    "deadline": "2027-01-15",
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-18",
    "sourceUrl": "https://architectsfoundation.org/scholarships/yann-weymouth-graduate-scholarship/",
    "eligibility": [
@@ -9804,7 +9804,7 @@
     "Two recommendations addressed to the 2027 Selection Committee",
     "Portfolio of 5–15 files addressing the AIA design framework"
    ],
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_3bddd3be605aeac5016ebee7bf9097fe9176cfd1f8bf3d128b2aa9da730e6f23"
   },
   {
@@ -11736,7 +11736,7 @@
     "U.S. citizens, nationals and lawful permanent residents can apply. The environmental track is open across majors. Tribal policy and Native health care tracks require enrollment in a federally recognized Tribe.",
     "You may apply at most twice. Check the FAQ for special rules on second degrees and five-year programs."
    ],
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-22",
    "region": "US",
    "where": "United States",
@@ -11763,7 +11763,7 @@
     "Proof of Tribal enrollment for the policy and Native health care tracks. Permanent residents need a copy of their card and a letter stating their intention to become a U.S. citizen."
    ],
    "deadlineAt": "2027-03-05T06:59:00Z",
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_ba8d98f77eab3583411a6dc61605cac4e5726895e96912b7ebc0afd4fbdf53b6"
   },
   {
@@ -12225,7 +12225,7 @@
    "awardMax": 1000,
    "deadline": "2027-04-30",
    "sourceUrl": "https://www.dispartilaw.com/service-to-humanity-scholarship",
-   "checkedAt": "2026-12-27T06:32:55Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-25",
    "levels": [
     "cc",
@@ -12256,7 +12256,7 @@
    "region": "US",
    "where": "United States",
    "sensitive": false,
-   "expiresAt": "2027-01-04T06:32:55Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_6481a73f2f1b7f02bb1be3bd01abb2c41a020b33b0c8083a617856dfa73ac035"
   },
   {
@@ -12769,7 +12769,7 @@
    "deadline": "2027-03-12",
    "portalUrl": "https://nfsf.nawic.org/",
    "sourceUrl": "https://nfsf.nawic.org/",
-   "checkedAt": "2026-12-27T00:00:00Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-27",
    "levels": [
     "cc",
@@ -12797,7 +12797,7 @@
    ],
    "where": "United States",
    "region": "US",
-   "expiresAt": "2027-01-04T00:00:00Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_cd74390d8bf598fd631220339283e0dcf88dd29fa9769ab57496b9b5faef56d7"
   },
   {
@@ -12808,7 +12808,7 @@
    "deadline": "2027-03-12",
    "portalUrl": "https://nfsf.nawic.org/",
    "sourceUrl": "https://nfsf.nawic.org/",
-   "checkedAt": "2026-12-27T00:00:00Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-27",
    "levels": [
     "hs",
@@ -12834,7 +12834,7 @@
    ],
    "where": "United States",
    "region": "US",
-   "expiresAt": "2027-01-04T00:00:00Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_7ea738e42c78e89a3b9bc9a86726941ab52b59a7b5f645b409f6e78c6e239d1d"
   },
   {
@@ -12847,7 +12847,7 @@
    "awardMax": 1000,
    "deadline": "2027-08-26",
    "sourceUrl": "https://victoryinjurylaw.com/scholarship/",
-   "checkedAt": "2026-12-27T00:00:00Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-27",
    "levels": [
     "hs",
@@ -12876,7 +12876,7 @@
    ],
    "where": "United States",
    "region": "US",
-   "expiresAt": "2027-01-04T00:00:00Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_5b717ac88fef68ca3c14ebd79e38a603408ef196cec8add4ae480ab87a5798d1"
   },
   {
@@ -12890,7 +12890,7 @@
    "deadline": "2027-03-15",
    "portalUrl": "https://www.envisionfamilylaw.com/scholarship/",
    "sourceUrl": "https://www.envisionfamilylaw.com/scholarship/",
-   "checkedAt": "2026-12-27T00:00:00Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-27",
    "levels": [
     "cc",
@@ -12920,7 +12920,7 @@
    ],
    "where": "United States",
    "region": "US",
-   "expiresAt": "2027-01-04T00:00:00Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_b387dc6dd87d7d9490d8b79e1eefe3fc43c734c43c3fff2472a42c6237c0da98"
   },
   {
@@ -12931,7 +12931,7 @@
    "deadline": "2027-01-31",
    "portalUrl": "https://hydrofoundation.org/students/mhug-scholarship/",
    "sourceUrl": "https://hydrofoundation.org/students/mhug-scholarship/",
-   "checkedAt": "2026-12-27T00:00:00Z",
+   "checkedAt": "2026-12-30T06:35:33Z",
    "dateAdded": "2026-12-27",
    "levels": [
     "hs",
@@ -12972,7 +12972,7 @@
     "Choose the two-year or four-year application on the scholarship page. Include your work experience and personal statement.",
     "Email your transcripts to the address in the instructions. Send the appraisal link to your reference. All three parts must arrive by the deadline."
    ],
-   "expiresAt": "2027-01-04T00:00:00Z",
+   "expiresAt": "2027-01-07T06:35:33Z",
    "imageKey": "cover_e84d81ff61823b3208c0023f6aba69b8596058411da722bd1b5a60a11f6298d0"
   },
   {
